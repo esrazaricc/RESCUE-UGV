@@ -29,6 +29,36 @@ raporlaması hedeflenmektedir.
 Sistem ROS 2 Jazzy ve Gazebo Harmonic tabanlı fiziksel
 simülasyon ortamında geliştirilmektedir.
 
+## T3 Gemstone Challenge – Edge AI
+
+RESCUE-UGV projesi, Türkiye Teknoloji Takımı Vakfı
+(T3 Vakfı) tarafından düzenlenen **T3 Gemstone Challenge – Edge AI**
+yarışması kapsamında geliştirilmektedir.
+
+Proje ile yarışmaya başvuru gerçekleştirilmiştir.
+
+Proje kapsamında aşağıdaki bileşenlerin T3 Gemstone O1
+geliştirme kartına entegre edilmesi hedeflenmektedir:
+
+- Vision-Language-Action (VLA) tabanlı karar mekanizması
+- RGB, termal ve derinlik sensör füzyonu
+- Gerçek zamanlı kazazede tespiti
+- Semantik aday hafızası
+- Aktif algılama ve otonom görev yönetimi
+- Edge AI tabanlı yerel model çıkarımı
+
+Temel hedef, afet sonrası enkaz ortamlarında bulut
+bağlantısına ihtiyaç duymadan çevresini algılayabilen,
+karar üretebilen ve otonom arama gerçekleştirebilen
+bir insansız kara aracı geliştirmektir.
+
+Mevcut geliştirme ve doğrulama çalışmaları ROS 2 ve
+Gazebo simülasyon ortamında sürdürülmektedir.
+
+T3 Gemstone O1 üzerinde model optimizasyonu, donanım
+entegrasyonu ve performans doğrulaması sonraki
+geliştirme aşamalarını oluşturmaktadır.
+
 ## Projenin Amacı
 
 - Doğal dil koşullu otonom robot kontrolü
