@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-10-19T20:04:47Z</created>
+    <modified>2026-10-19T20:04:47Z</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="concrete_effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.43 0.42 0.4 1.0</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="concrete_material">
+      <instance_effect url="#concrete_effect" />
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="mesh_geometry">
+      <mesh>
+        <source id="positions">
+          <float_array id="positions_array" count="24">-0.50000000 -0.48000000 -0.45000000 0.48000000 -0.43000000 -0.45000000 0.45000000 0.46000000 -0.45000000 -0.43000000 0.43000000 -0.45000000 -0.35000000 -0.34000000 0.50000000 0.40000000 -0.30000000 0.25000000 0.32000000 0.36000000 0.42000000 -0.28000000 0.40000000 0.32000000</float_array>
+          <technique_common>
+            <accessor source="#positions_array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="normals">
+          <float_array id="normals_array" count="36">0.00000000 0.00000000 -1.00000000 0.00000000 0.00000000 -1.00000000 0.31942427 -0.19987258 0.92629320 -0.14329437 0.24668941 0.95844199 0.05004665 -0.98091432 0.18788942 0.09605014 -0.98681648 0.13025978 0.98790453 0.03330015 0.15144552 0.99083732 0.09550239 0.09550239 -0.03403579 0.99838306 0.04552839 0.04596605 0.99160643 0.12084624 -0.98657688 0.07589053 0.14459143 -0.97096446 0.13917616 0.19457137</float_array>
+          <technique_common>
+            <accessor source="#normals_array" count="12" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices">
+          <input semantic="POSITION" source="#positions" />
+        </vertices>
+        <triangles count="12" material="concrete_symbol">
+          <input semantic="VERTEX" source="#vertices" offset="0" />
+          <input semantic="NORMAL" source="#normals" offset="1" />
+          <p>0 0 3 0 2 0 0 1 2 1 1 1 4 2 5 2 6 2 4 3 6 3 7 3 0 4 1 4 5 4 0 5 5 5 4 5 1 6 2 6 6 6 1 7 6 7 5 7 2 8 3 8 7 8 2 9 7 9 6 9 3 10 0 10 4 10 3 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="MeshNode">
+        <instance_geometry url="#mesh_geometry">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="concrete_symbol" target="#concrete_material" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

@@ -1,0 +1,17 @@
+# B1 Gazebo materials
+
+newmtl concrete
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.1 0.1 0.1
+d 1.0
+illum 2
+map_Kd ../textures/Image_0.png
+
+newmtl rusty_metal
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.1 0.1 0.1
+d 1.0
+illum 2
+map_Kd ../textures/Image_3.png

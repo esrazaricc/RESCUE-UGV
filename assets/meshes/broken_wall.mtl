@@ -1,0 +1,7 @@
+newmtl concrete
+Ka 0.52 0.5 0.47
+Kd 0.52 0.5 0.47
+Ks 0.02 0.02 0.02
+Ns 8
+d 1.0
+illum 2

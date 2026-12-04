@@ -1,0 +1,449 @@
+# RESCUE-UGV
+
+### Vision-Language-Action Tabanlı Otonom Arama ve Kurtarma Robotu
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-blue)
+![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-orange)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-green)
+![CUDA](https://img.shields.io/badge/NVIDIA-CUDA-76B900)
+![Status](https://img.shields.io/badge/Durum-Geliştirme_Aşamasında-yellow)
+
+## Proje Hakkında
+
+RESCUE-UGV, afet sonrası enkaz ortamlarında otonom keşif,
+kazazede tespiti ve konumlandırma gerçekleştirmek amacıyla
+geliştirilen yapay zekâ tabanlı bir insansız kara aracı
+(Unmanned Ground Vehicle) projesidir.
+
+Proje, Vision-Language-Action (VLA) yaklaşımını robotik
+navigasyon, çoklu sensör füzyonu, bilgisayarlı görü ve aktif
+algılama yöntemleriyle birleştirmektedir.
+
+Robotun önceden bilinmeyen bir ortamda doğal dilde verilen
+görev komutlarına göre hareket etmesi, çevresini haritalaması,
+potansiyel kazazedeleri araştırması ve elde ettiği kanıtları
+raporlaması hedeflenmektedir.
+
+Sistem ROS 2 Jazzy ve Gazebo Harmonic tabanlı fiziksel
+simülasyon ortamında geliştirilmektedir.
+
+## Projenin Amacı
+
+- Doğal dil koşullu otonom robot kontrolü
+- Bilinmeyen enkaz ortamlarının sistematik keşfi
+- RGB, termal kamera ve derinlik verilerinin füzyonu
+- Yerde yatan ve kısmen örtülmüş kazazedelerin tespiti
+- Kazazede adaylarının üç boyutlu konumlandırılması
+- Semantik aday hafızasının oluşturulması
+- Aktif algılama ve güvenli gözlem noktası seçimi
+- Engel farkındalığı ve güvenli otonom navigasyon
+- Farklı enkaz senaryolarına genellenebilir arama sistemi
+
+## Sistem Mimarisi
+
+```mermaid
+flowchart TD
+    A[Doğal Dil Görev Komutu] --> B[VLA Modeli]
+
+    C[RGB Kamera] --> D[Rotation-Aware YOLO]
+    E[Termal Kamera] --> F[Termal Aday Tespiti]
+    G[Depth Kamera] --> H[Derinlik Analizi]
+
+    D --> I[Multimodal Sensor Fusion]
+    F --> I
+    H --> I
+
+    I --> J[Semantik Aday Hafızası]
+    I --> K[3B Konumlandırma]
+
+    L[360 Derece LiDAR] --> M[SLAM ve Costmap]
+
+    B --> N[Otonom Görev Yöneticisi]
+    J -. Geliştirme .-> N
+    K -. Geliştirme .-> N
+    M --> N
+
+    N --> O[Frontier Exploration]
+    N --> P[Panorama Scanner]
+    N -. Geliştirme .-> Q[Active View Planning]
+
+    O --> R[Nav2 ve MPPI]
+    P --> R
+    Q --> R
+
+    R --> S[Collision Monitor]
+    S --> T[Safety Watchdog]
+    T --> U[RESCUE-UGV]
+
+    K --> V[Kazazede Konum Raporu]
+```
+
+## Temel Bileşenler
+
+### 1. Vision-Language-Action (VLA)
+
+Görsel bilgiler, doğal dilde verilen görev komutları ve çevre
+durumu kullanılarak hareket kararları üretilmektedir.
+
+Mevcut VLA mimarisi:
+
+- Görsel özellik çıkarımı
+- Dil koşullu görev niyeti analizi
+- Çevre durumunun değerlendirilmesi
+- Hareket aksiyonu tahmini
+- Nav2 hedef seçimine yönsel katkı
+
+Mevcut aksiyon uzayı:
+
+| Aksiyon | Açıklama |
+|---|---|
+| ILERI | İleri yönde keşif tercihi |
+| SOLA | Sol yönde keşif tercihi |
+| SAGA | Sağ yönde keşif tercihi |
+| DUR | Hareketi durdurma ve yeniden değerlendirme |
+
+Örnek görev komutu:
+
+> Enkaz alanında kazazede ara.
+
+VLA modeli doğrudan motor hızlarını kontrol etmemektedir.
+Üretilen kararlar navigasyon ve güvenlik katmanları üzerinden
+değerlendirilmektedir.
+
+Üst seviye semantik görev muhakemesi geliştirme aşamasındadır.
+
+### 2. Rotation-Aware YOLO
+
+Standart insan tespit modellerinin yerde yatan kazazedeleri
+algılamada yaşayabileceği sorunları azaltmak amacıyla çok açılı
+görüntü çıkarımı uygulanmaktadır.
+
+Görüntüler aşağıdaki açılarda analiz edilmektedir:
+
+- 0 derece
+- 90 derece
+- 270 derece
+
+Tespit edilen bounding box koordinatları orijinal görüntü
+referansına dönüştürülmekte ve örtüşen tespitler IoU tabanlı
+birleştirme yöntemiyle filtrelenmektedir.
+
+YOLO11n modeli ve CUDA hızlandırmalı çıkarım kullanılmaktadır.
+
+### 3. Termal Görüntü İşleme
+
+Termal kamera verileri kullanılarak insan vücut sıcaklığıyla
+uyumlu potansiyel kazazede adayları belirlenmektedir.
+
+Uygulanan yöntemler:
+
+- 16-bit termal görüntü işleme
+- Sıcaklık eşikleme
+- Morfolojik filtreleme
+- Connected Component Analysis
+- Termal bölge segmentasyonu
+- Zamansal aday takibi
+- RGB tespitleriyle geometrik eşleştirme
+
+Termal tespitler tek başına kesin kazazede doğrulaması olarak
+kabul edilmemektedir.
+
+### 4. RGB-D ve Termal Sensör Füzyonu
+
+RGB, termal ve derinlik kameralarından elde edilen bilgiler
+zaman damgaları üzerinden eşleştirilmektedir.
+
+Kazazede adayları aşağıdaki kanıtlarla değerlendirilmektedir:
+
+- RGB insan tespit güven skoru
+- Termal sıcaklık dağılımı
+- Bounding box örtüşme oranı
+- Ardışık karelerde tespit tutarlılığı
+- Geçerli derinlik piksel oranı
+- Derinlik dağılımının güvenilirliği
+
+Güvenilir olmayan derinlik ölçümleri kesin kazazede mesafesi
+olarak kullanılmamaktadır.
+
+### 5. Üç Boyutlu Kazazede Konumlandırması
+
+Kamera iç parametreleri ve derinlik bilgisi kullanılarak
+termal adayların üç boyutlu konumları hesaplanmaktadır.
+
+Koordinat dönüşüm zinciri:
+
+```text
+Görüntü piksel koordinatları
+             |
+             v
+Kamera iç parametreleri + Derinlik
+             |
+             v
+Kamera referansında 3B koordinat
+             |
+             v
+Robot referans sistemi
+             |
+             v
+TF2 koordinat dönüşümü
+             |
+             v
+SLAM harita referansında 3B konum
+```
+
+Konumlandırma mekanizması kontrollü simülasyon senaryosunda
+test edilmiştir. Farklı senaryolardaki mutlak konum hatasının
+ölçülmesi devam etmektedir.
+
+### 6. Semantic Memory
+
+Robotun hareket sırasında gördüğü termal adayların kamera
+görüşünden çıktıktan sonra da saklanabilmesi için konumsal
+aday hafızası geliştirilmiştir.
+
+Hafızada saklanan bilgiler:
+
+- Kalıcı aday kimliği
+- Gözlem anındaki robot konumu
+- Harita referansında aday görüş yönü
+- Termal sıcaklık
+- Görsel tespit güven skoru
+- Derinlik kanıtı
+- Gözlem sayısı
+- Aday doğrulama durumu
+
+Mevcut sürüm gözlemlerin kaydedilmesini sağlamaktadır.
+Hafıza tabanlı aktif navigasyon entegrasyonu devam etmektedir.
+
+### 7. Active Perception ve Panorama Scanner
+
+Robotun yalnızca hareket ettiği yönü değil, çevresindeki
+farklı görüş açılarını da inceleyebilmesi amacıyla sistematik
+panorama tarama mekanizması geliştirilmektedir.
+
+- 45 derecelik gözlem adımları
+- Sekiz farklı kamera görüş yönü
+- Senkronize RGB-D ve termal gözlemler
+- LiDAR tabanlı dönüş güvenliği
+- Görsel kapsama haritası
+- Next Best View yaklaşımı
+- Kazazede adayına yönelik aktif gözlem
+
+İlk panorama gözlemi doğrulanmış olup tam 360 derece
+taramanın bütünleşik testleri devam etmektedir.
+
+### 8. Otonom Navigasyon
+
+ROS 2 Nav2 navigasyon altyapısı kullanılmaktadır.
+
+Navigasyon bileşenleri:
+
+- SLAM Toolbox
+- Frontier Exploration
+- Nav2 Global Planner
+- MPPI Controller
+- Global ve Local Costmap
+- Velocity Smoother
+- Collision Monitor
+- Görsel bilgi kazancı tabanlı hedef seçimi
+- Rota boyunca engel açıklığı kontrolü
+
+Hedef seçimi sırasında bilinmeyen alan kazancı, görsel
+bilgi kazancı, hedef mesafesi, ziyaret geçmişi ve VLA
+yön tercihleri değerlendirilmektedir.
+
+### 9. Güvenlik ve Recovery Mekanizmaları
+
+Robotun hareket sırasında güvenliğini sağlamak amacıyla
+çok katmanlı bir kontrol mimarisi geliştirilmiştir.
+
+- Tahminli çarpışma kontrolü
+- Robot gövde geometrisi tabanlı hareket denetimi
+- Sensör güncelliği kontrolü
+- ROS 2 bağlantı doğrulaması
+- Güvenli hız sınırlaması
+- Kontrollü geri çekilme
+- Küçük açılı dönüşlerle recovery
+- Alternatif rota üretimi
+- Güvenli duruşun odometri ile doğrulanması
+
+Bu mekanizmalar deneysel simülasyon güvenlik katmanlarıdır.
+Gerçek donanım üzerinde güvenlik doğrulaması yapılmamıştır.
+
+## Kullanılan Teknolojiler
+
+| Teknoloji | Kullanım Alanı |
+|---|---|
+| Python | Yapay zekâ ve görev kontrolü |
+| ROS 2 Jazzy | Robotik yazılım altyapısı |
+| Gazebo Harmonic | Fiziksel simülasyon |
+| PyTorch | Derin öğrenme ve VLA |
+| Ultralytics YOLO | İnsan tespiti |
+| OpenCV | Görüntü işleme |
+| NumPy | Sayısal hesaplama |
+| NVIDIA CUDA | GPU hızlandırma |
+| Nav2 | Otonom navigasyon |
+| MPPI | Yerel hareket kontrolü |
+| SLAM Toolbox | Haritalama |
+| TF2 | Koordinat dönüşümleri |
+| URDF / SDF | Robot ve ortam modelleme |
+| Linux / WSL2 | Geliştirme ortamı |
+
+## Simülasyon Ortamı
+
+Sistem, afet sonrası enkaz ortamlarını temsil eden Gazebo
+dünyalarında geliştirilmektedir.
+
+Simülasyon bileşenleri:
+
+- Enkaz yığınları
+- Yıkılmış yapı modelleri
+- Dar geçiş alanları
+- Fiziksel engeller
+- Yerde yatan kazazede modelleri
+- Termal özellikleri tanımlanmış nesneler
+- İnsansız kara aracı
+- RGB, Depth, termal kamera ve 360 derece LiDAR
+
+Kazazedelerin gerçek dünya koordinatlarının arama
+algoritmasına verilmemesi temel tasarım ilkelerindendir.
+
+## Deneysel Sonuçlar
+
+### Kontrollü Kazazede Algılama Testi
+
+| Performans Metriği | Sonuç |
+|---|---:|
+| YOLO tespit güven skoru | %81,08 |
+| Termal-RGB bounding box IoU | %88 |
+| Ölçülen medyan sıcaklık | 35,25 °C |
+| Sensör zaman farkı | 0 ms |
+| Zamansal doğrulama | 8/8 kare |
+| Geçerli derinlik piksel oranı | %99,6 |
+| Termal maskeli medyan derinlik | 2,43 m |
+
+### Otonom Navigasyon Testi
+
+| Performans Metriği | Sonuç |
+|---|---:|
+| Kat edilen toplam yol | 20,898 m |
+| Başarıyla tamamlanan hedefler | 10/12 |
+| Hedef tamamlama oranı | %83,33 |
+| Kontrollü geri çekilme | 25,6 cm |
+| Güvenli duruş doğrulaması | Başarılı |
+
+Bu sonuçlar belirli simülasyon deneylerinden elde edilmiştir.
+Genel model doğruluğu veya tüm senaryolardaki görev başarı
+oranı olarak değerlendirilmemelidir.
+
+Tam enkaz ortamında uçtan uca otonom kazazede bulma henüz
+başarıyla doğrulanmamıştır.
+
+## Proje Dizin Yapısı
+
+```text
+RESCUE-UGV/
+├── rescue_final_integration/
+│   ├── victim_detector_live.py
+│   ├── rotation_detector.py
+│   ├── victim_fusion_gate.py
+│   ├── victim_depth_evidence.py
+│   ├── thermal_detector.py
+│   ├── thermal_fusion.py
+│   ├── thermal_localizer.py
+│   ├── thermal_priority.py
+│   ├── thermal_view_planner.py
+│   ├── semantic_memory.py
+│   ├── panorama_scanner.py
+│   ├── active_observer.py
+│   ├── micro_recovery.py
+│   ├── backup_recovery.py
+│   ├── victim_approach.py
+│   └── final_supervisor.py
+├── rescue_nav2_jazzy_integration/
+│   ├── config/
+│   └── launch/
+├── sevde_delivery/
+│   ├── models/
+│   └── worlds/
+├── scripts/
+│   └── safety_watchdog_v2.py
+├── assets/
+├── config/
+├── models/
+├── worlds/
+├── tests/
+├── rescue_nav2_otonom_arama.py
+├── rescue_gorev_dongusu.py
+├── rescue_final_baslat.sh
+├── rescue_tam_otonom_baslat.sh
+└── README.md
+```
+
+## Geliştirme Ortamı
+
+- Ubuntu 24.04
+- Windows Subsystem for Linux 2
+- ROS 2 Jazzy
+- Gazebo Harmonic
+- NVIDIA GeForce RTX 3050
+- Python sanal ortamı
+- CUDA destekli PyTorch
+
+## Kurulum ve Çalıştırma
+
+Proje ROS 2, Gazebo, Python bağımlılıkları, simülasyon
+modelleri ve eğitilmiş model ağırlıkları gerektirmektedir.
+
+Mevcut kaynak kod deposunda büyük eğitim veri setleri,
+model ağırlıkları, sanal ortamlar ve deney kayıtları
+boyut nedeniyle paylaşılmamaktadır.
+
+Bu nedenle yalnızca depoyu klonlamak, sistemin tamamını
+çalıştırmak için yeterli değildir.
+
+Bağımlılıkların standartlaştırılması ve yeniden üretilebilir
+kurulum dokümantasyonunun hazırlanması devam etmektedir.
+
+## Geliştirme Yol Haritası
+
+- [x] Gazebo enkaz simülasyon ortamı
+- [x] ROS 2 sensör entegrasyonu
+- [x] SLAM tabanlı haritalama
+- [x] VLA hareket karar mekanizması
+- [x] Rotation-Aware YOLO
+- [x] Termal kamera entegrasyonu
+- [x] RGB-D ve termal sensör füzyonu
+- [x] Kontrollü 3B konumlandırma testi
+- [x] Safety Watchdog
+- [x] Recovery mekanizmaları
+- [x] Semantic Memory ilk sürümü
+- [x] Panorama Scanner ilk sürümü
+- [ ] Tam 360 derece panorama doğrulaması
+- [ ] Hafıza tabanlı aktif kazazede araştırması
+- [ ] Üst seviye semantik VLA görev yönetimi
+- [ ] Uçtan uca otonom kazazede bulma
+- [ ] Farklı enkaz ortamlarında genelleme testleri
+- [ ] Gerçek robot platformuna entegrasyon
+
+## Araştırma Alanları
+
+- Embodied Artificial Intelligence
+- Vision-Language-Action Models
+- Autonomous Robotics
+- Active Perception
+- Multimodal Sensor Fusion
+- Semantic Mapping
+- Search and Rescue Robotics
+- Next Best View Planning
+- Safe Autonomous Navigation
+
+## Proje Durumu
+
+Bu proje ekip çalışması kapsamında geliştirilen,
+araştırma ve geliştirme aşamasındaki deneysel bir
+otonom robotik sistemdir.
+
+Mevcut geliştirme süreci simülasyon ortamında devam etmektedir.

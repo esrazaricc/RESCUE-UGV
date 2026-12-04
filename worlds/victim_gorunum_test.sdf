@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="victim_gorunum_test">
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <gui fullscreen="0">
+      <plugin filename="MinimalScene" name="3D View">
+        <gz-gui>
+          <property type="bool" key="showTitleBar">false</property>
+        </gz-gui>
+        <engine>ogre2</engine>
+        <scene>scene</scene>
+        <ambient_light>0.6 0.6 0.6</ambient_light>
+        <background_color>0.8 0.8 0.8</background_color>
+        <camera_pose>0 -3.4 2.0 0 0.38 1.5707963</camera_pose>
+      </plugin>
+      <plugin filename="GzSceneManager" name="Scene Manager" />
+      <plugin filename="EntityTree" name="Entity tree" />
+    </gui>
+    <light type="directional" name="sun">
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="test_ground">
+      <static>true</static>
+      <link name="ground_link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>12 12</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>12 12</size>
+            </plane>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+    <model name="victim_dummy_01">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <link name="human_link">
+        <collision name="body_collision">
+          <pose>0 0 0.185 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.77 0.80 0.37</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="human_visual">
+          <pose>0 0 0.015 0 0 1.570796327</pose>
+          <geometry>
+            <mesh>
+              <uri>file:///home/esra/rescue_ugv/assets/meshes/victim_human.glb</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
