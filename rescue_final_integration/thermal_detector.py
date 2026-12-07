@@ -20,11 +20,11 @@ def thermal_candidates(img16, resolution=0.01):
         & (kelvin <= 318.0)
     ).astype(np.uint8) * 255
 
-    mask = cv2.morphologyEx(
-        mask,
-        cv2.MORPH_OPEN,
-        np.ones((2, 2), np.uint8)
-    )
+    # Even-sized morphology needs complementary anchors; default opening
+    # shifts the mask one pixel, admitting cold background into tiny blobs.
+    kernel = np.ones((2, 2), np.uint8)
+    opened = cv2.dilate(cv2.erode(mask, kernel, anchor=(0, 0)), kernel, anchor=(1, 1))
+    mask = cv2.bitwise_and(mask, opened)
 
     n, labels, stats, centers = (
         cv2.connectedComponentsWithStats(mask)

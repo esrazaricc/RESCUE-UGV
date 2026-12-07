@@ -67,6 +67,7 @@ class ActiveObserver:
                 candidates = [
                     c for c in thermal.get('candidates',[])
                     if c.get('streak',0)>=2
+                    and 300.0 <= c.get('median_kelvin',0) <= 318.0
                 ]
 
                 if candidates:
@@ -167,7 +168,7 @@ class ActiveObserver:
             and (conf >= 0.40 or color >= 0.05)
         )
 
-    def take_candidate(self):
+    def take_candidate(self, allow_thermal=True):
         now = time.monotonic()
 
         if (
@@ -179,13 +180,43 @@ class ActiveObserver:
         with self.lock:
             recent = list(self.frames)[-2:]
 
+        # THERMAL_ACTIVE_OBSERVE_V11
+        if recent and __import__('os').getenv('RESCUE_THERMAL_V11') == '1':
+
+            _, received, payload = recent[-1]
+            f = payload.get("fusion", {})
+            tid = f.get("track_id")
+
+            if (
+                now-received <= 1.5
+                and allow_thermal
+                and f.get("source") == "THERMAL"
+                and payload.get("thermal_fusion", {}).get("status") == "THERMAL_SYNC_OK"
+                and f.get("streak",0) >= 3
+                and f.get("depth_evidence",{}).get("area_px",0) >= 20
+                and tid not in self.inspected
+                and self.candidate_ok(payload)
+            ):
+                self.inspected.add(tid)
+                self.inspections += 1
+                self.last_inspection = now
+
+                print("V11_THERMAL_INSPECTION:",tid,flush=True)
+
+                return payload
+
         if len(recent) != 2:
+            return None
+
+        if __import__('os').getenv('RESCUE_AERIAL_GUIDE') and any(r[2].get('fusion',{}).get('source') != 'THERMAL' for r in recent):
             return None
 
         if any(now-r[1] > 1.5 for r in recent):
             return None
 
         first, last = [r[2] for r in recent]
+        if not allow_thermal and any(p.get('fusion', {}).get('source') == 'THERMAL' for p in (first, last)):
+            return None
 
         if not (
             self.candidate_ok(first)

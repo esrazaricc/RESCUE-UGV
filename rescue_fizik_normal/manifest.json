@@ -1,0 +1,417 @@
+{
+  "source_world_sha256": "475417468a5be1e6d32f263958c4a0d493e393d934342f15a36a9d8e9cbf63a4",
+  "new_world_sha256": "30cf7c4de6d484677bc035ee7b6a65375b7046323658b0ffa6e5ab7391bf46b5",
+  "sources": {
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_01.obj": {
+      "source_sha256": "c2c29499e75483260071adda0b43a3426a1cdc0a2c09ad99a1dd6d2b622407ca",
+      "file": "a1_01_collision.obj",
+      "sha256": "227f7a08f49be2b598b45f3815c3f20ac32bb7a819b636b6ea01b795efb3c444",
+      "triangles": 628,
+      "referenced_vertices": 911,
+      "old_mesh_sha256": "7a443d1718cdec9cfeb3ab7f08b06b1ba44fa54ce03bfd4626fe7ebc119d956c"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_02.obj": {
+      "source_sha256": "e42a700c29d481c7150ae7a9bfbeb16aaf99cdfe3549820c2d9413586fa840e0",
+      "file": "a1_02_collision.obj",
+      "sha256": "ac96d94f5850080dd0a2bf86efa6595156e7c92c72e22ba669017990ae629f04",
+      "triangles": 798,
+      "referenced_vertices": 805,
+      "old_mesh_sha256": "536f6b9983b9a09f186cde073ee60638dc7b5378bb3a22283b17dde2aba1d6a0"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj": {
+      "source_sha256": "ae36d68ff3315dc0080755c78c0a0e7303197dcddd810fe3b998c95fe163f3a3",
+      "file": "a1_03_collision.obj",
+      "sha256": "6c41d4a6e36a8f6d9fa71c98bc5ab9b49ed9af9e5c89d3516dcaf5b9b506a309",
+      "triangles": 1102,
+      "referenced_vertices": 1208,
+      "old_mesh_sha256": "85c75efa26d8f91b807e386d76dc8038d9a4eb49f3b0fb159b2e9688911a9ba1"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_04.obj": {
+      "source_sha256": "36abe7d64bf30da4839f1da073f2c8a65b0da1f6aaebd73f95c75cfa566d15a3",
+      "file": "a1_04_collision.obj",
+      "sha256": "7862b86c2b3d73f0457a52c76d9431efb409a5c5a294f7af37eaad0840fc5c5c",
+      "triangles": 424,
+      "referenced_vertices": 441,
+      "old_mesh_sha256": "aa73d92db0bea7433ae28eb5f16ed2f3f0f27fbfa0dee5d365da4f92c282c675"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_05.obj": {
+      "source_sha256": "226e6688d592bc8afb0813aeb480af612e2fe9cdd2f92d248b93fc2feebefdac",
+      "file": "a1_05_collision.obj",
+      "sha256": "f4e84ddcbf1d226f6380fbd31842fcd0e4633ebe4b704a288ecf91fdfb646413",
+      "triangles": 972,
+      "referenced_vertices": 1375,
+      "old_mesh_sha256": "0122021e66247c2aa2c637c609c234b85c2226b81feb87667caf31da24ccc8d7"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_06.obj": {
+      "source_sha256": "34f7d14656e3366b35a5931660f1316ada042051bc1686a1f99d1975a66eee07",
+      "file": "a1_06_collision.obj",
+      "sha256": "f7068290730eddd4a915c24a76c85209af2c70e76be997fece297cb893fb79ab",
+      "triangles": 314,
+      "referenced_vertices": 436,
+      "old_mesh_sha256": "1b18eb09626a3c19f0546c03e5e19ce6534de265eda3d2e9a33f834767076605"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_07.obj": {
+      "source_sha256": "1ecaea7564516c20dd363de971008d5b1bd20905661f21ba3b28fc09088e4d2e",
+      "file": "a1_07_collision.obj",
+      "sha256": "3b7b7e191334942e9a335681406ba957a7d9b6371e14a6a705b28594d392ec80",
+      "triangles": 376,
+      "referenced_vertices": 578,
+      "old_mesh_sha256": "8237125dedf342ff37bab5b24f37c3a68a38dbb3303a2a7019721527fc89e956"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_08.obj": {
+      "source_sha256": "1115b7e3bd3e5955c807534caaa63688d27620d0869b96e1f8886df2261c9c30",
+      "file": "a1_08_collision.obj",
+      "sha256": "2dcc44a301698fb889719ab71b6f60dbe53de7484f4ae41fa605dc00da44ae1c",
+      "triangles": 1937,
+      "referenced_vertices": 2853,
+      "old_mesh_sha256": "948070f8104e7ea95f471736e319da01ce3cabe02997bb270b0643234354e5d8"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_09.obj": {
+      "source_sha256": "938ffd0a331780de585021271b2907c939c736e0c9f170e9da82a65203181ee9",
+      "file": "a1_09_collision.obj",
+      "sha256": "92a7fd3744d0f7f780d1e8409dbd5a0e2d32eaaa4c6c0da50e948af2b1005b97",
+      "triangles": 364,
+      "referenced_vertices": 496,
+      "old_mesh_sha256": "280b39109b98c8d410d5813c39bbe70d0ca2cdad5be1026baa4427b93a51c21f"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_10.obj": {
+      "source_sha256": "2f00fabedec7e4c0a831b60c68c058196af4665e0ab3fff9bbde54e8cb2a6356",
+      "file": "a1_10_collision.obj",
+      "sha256": "549b4aab84f3ed147ae80d6d67f11a5552fd914072287800150b3eb014f6a060",
+      "triangles": 374,
+      "referenced_vertices": 478,
+      "old_mesh_sha256": "a9cabe9025944ececfb61ce155c31c381de9444e0bfd032b06c2426232404524"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_01.obj": {
+      "source_sha256": "de8a0de5a13e00ab4483c866d9c771248384e7b196109b16db32c0f6e87c3d0c",
+      "file": "a1_11_collision.obj",
+      "sha256": "09e845f7b8fc1882cf0a73a71a474e8063a30a4a12119f729771e111822b4da3",
+      "triangles": 628,
+      "referenced_vertices": 911,
+      "old_mesh_sha256": "ddcd3983ce19d9320713a22b62fbe759489e80442271bd59a004ad788b05945c"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_02.obj": {
+      "source_sha256": "fcb04b3df3bd35342184fff1a89373ef481ad34c93d02953af67553f6469b189",
+      "file": "a1_12_collision.obj",
+      "sha256": "03d559d3a422f499ecea2db8edb7b339d172fb795cf6449cf6c777bb2724daf2",
+      "triangles": 798,
+      "referenced_vertices": 805,
+      "old_mesh_sha256": "674322ce595e0e263ffd539d0f7aa5b77aa2e6813e2ee5f1a7586da3be823073"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_03.obj": {
+      "source_sha256": "83c97db661094cce4a62bd81bfda3f674bf2c23dd8ee4dd6c8e57e8ee87b419d",
+      "file": "a1_13_collision.obj",
+      "sha256": "3d44b4d99db89048c522dd0829eeb2fb0de18893362691e22d7a9663e6d3c9b2",
+      "triangles": 424,
+      "referenced_vertices": 441,
+      "old_mesh_sha256": "638aabf2f773a255d93a69b9790ae31d6610f705c1ae1dc000226dd2f9311d17"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_04.obj": {
+      "source_sha256": "ad20a150e0f5bea0dda67e8399890daf40f5719d0cebf2298d6305a123b657c8",
+      "file": "a1_14_collision.obj",
+      "sha256": "7937307496ac3a8b9a7ef9aee70c4691b661d92e24d6ea524bf6a8eabfb1e523",
+      "triangles": 1102,
+      "referenced_vertices": 1208,
+      "old_mesh_sha256": "b0afc5bd5bc94678f6beba33b1d312b7358170cd9f1f5e9f2c6584c21b100459"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_05.obj": {
+      "source_sha256": "358e9309d232bdfe0d9dac4b19680cf3ce7399f6a3ca71590854b3915ac40336",
+      "file": "a1_15_collision.obj",
+      "sha256": "5205fca793a6cece88367e7873fa7fad3ba12511c30cc456243c5e32c360c777",
+      "triangles": 972,
+      "referenced_vertices": 1375,
+      "old_mesh_sha256": "bbcf3d5d7d2f54a7c300ac34a2afb230e9c1546fa43346172d6f3969ad9c8e8e"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_06.obj": {
+      "source_sha256": "54cc1ae3d8e268c314cc406bb2eaabd19f6b4c409dffd58c1fd8164cb6a2181e",
+      "file": "a1_16_collision.obj",
+      "sha256": "996348a65aa7523e4b798b93ffbf880471273bd17ec8b36552b0918f940f26a8",
+      "triangles": 314,
+      "referenced_vertices": 436,
+      "old_mesh_sha256": "2ce16826ac9256db5fccbc116db423cf79af5ef9978a8705a24cff9de1a9c1fa"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_07.obj": {
+      "source_sha256": "c1544d96915fd76253e54f4991cc0d310bb2052b897136f40fb38fec39c92420",
+      "file": "a1_17_collision.obj",
+      "sha256": "3b7b7e191334942e9a335681406ba957a7d9b6371e14a6a705b28594d392ec80",
+      "triangles": 376,
+      "referenced_vertices": 578,
+      "old_mesh_sha256": "8237125dedf342ff37bab5b24f37c3a68a38dbb3303a2a7019721527fc89e956"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_08.obj": {
+      "source_sha256": "299cc31ad2282fbe2faa0b5c59e86cb2cdf4c939d92d157801a2f22c2ce317f9",
+      "file": "a1_18_collision.obj",
+      "sha256": "0effcc2b23486c96aea1614888fccee25ef39addfdee6f76cba43e4d6e7072a2",
+      "triangles": 1937,
+      "referenced_vertices": 2853,
+      "old_mesh_sha256": "17d91b79ccb0b5dd5b591ccb68df57e438dc552c99537b6c679c416c9cd59a09"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_09.obj": {
+      "source_sha256": "635a7db2671283aac576a25b9e20c115d6b59e47fb051008e1a3dd4adcae7da7",
+      "file": "a1_19_collision.obj",
+      "sha256": "a4cfa6842e8337c14c4022e50d13d4e5df36f42b8c3cab8e5ff828df2c7f0ad7",
+      "triangles": 364,
+      "referenced_vertices": 496,
+      "old_mesh_sha256": "af9586fb20305fd3ff10d55beea0bd2ff260b2902555ec7ffb23eb547e219641"
+    },
+    "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_10.obj": {
+      "source_sha256": "6437cf67ca4c6d983ac68e0a17c0b485e3317bbc7deda5ad309261e187dbf890",
+      "file": "a1_20_collision.obj",
+      "sha256": "e42a676808b612467cf248df0da690275b15e0ec79cab91d393ee51833228a3a",
+      "triangles": 374,
+      "referenced_vertices": 478,
+      "old_mesh_sha256": "9f65243d91b5a245a99b1afc177d76e70a89dc585c5ade0a72212974d59472eb"
+    }
+  },
+  "changed_models": [
+    {
+      "model": "a1_extra_part_01",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_01.obj",
+      "old_box_pose": "-30 -27 -0.017399999999999999 0 0 0",
+      "old_box_size": "0.80969999999999998 0.80969999999999998 5.9654999999999996",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 628
+    },
+    {
+      "model": "a1_extra_part_02",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_02.obj",
+      "old_box_pose": "-20.9922 -24 -2.6852999999999998 0 0 0",
+      "old_box_size": "4.0491000000000001 0.8952 0.98850000000000005",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 798
+    },
+    {
+      "model": "a1_extra_part_03",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj",
+      "old_box_pose": "-12 -30 -2.0480999999999998 0 0 0",
+      "old_box_size": "5.1576000000000004 0.90269999999999995 0.91320000000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 1102
+    },
+    {
+      "model": "a1_extra_part_04",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_04.obj",
+      "old_box_pose": "-3 -24 -1.7907 0 0 0",
+      "old_box_size": "0.84060000000000001 0.89459999999999995 2.4186000000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 424
+    },
+    {
+      "model": "a1_extra_part_05",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_05.obj",
+      "old_box_pose": "15 -27 -0.111 0 0 0",
+      "old_box_size": "6.0293999999999999 0.3261 5.7782999999999998",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 972
+    },
+    {
+      "model": "a1_extra_part_06",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_06.obj",
+      "old_box_pose": "27 -18 -2.5524 0 0 0",
+      "old_box_size": "1.7361 2.1699000000000002 0.3261",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 314
+    },
+    {
+      "model": "a1_extra_part_07",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_07.obj",
+      "old_box_pose": "33 -6 -2.907 0 0 0",
+      "old_box_size": "1.8219000000000001 2.6736 0.3261",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 376
+    },
+    {
+      "model": "a1_extra_part_08",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_08.obj",
+      "old_box_pose": "-27 15 -0.30930000000000002 0 0 0",
+      "old_box_size": "3.1305000000000001 3.1785000000000001 5.3811",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 1937
+    },
+    {
+      "model": "a1_extra_part_09",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_09.obj",
+      "old_box_pose": "-15 26.999700000000001 -3.0059999999999998 0 0 0",
+      "old_box_size": "2.2713000000000001 2.8658999999999999 0.3846",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 364
+    },
+    {
+      "model": "a1_extra_part_10",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_10.obj",
+      "old_box_pose": "21 27 -1.8438000000000001 0 0 0",
+      "old_box_size": "0.33000000000000002 2.7906 2.8083",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 374
+    },
+    {
+      "model": "a1_extra_part_11",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_01.obj",
+      "old_box_pose": "-30 -27 -0.017399999999999999 0 0 0",
+      "old_box_size": "0.80969999999999998 0.80969999999999998 5.9654999999999996",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 628
+    },
+    {
+      "model": "a1_extra_part_12",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj",
+      "old_box_pose": "-12 -30 -2.0480999999999998 0 0 0",
+      "old_box_size": "5.1576000000000004 0.90269999999999995 0.91320000000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 1102
+    },
+    {
+      "model": "a1_extra_part_13",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_05.obj",
+      "old_box_pose": "15 -27 -0.111 0 0 0",
+      "old_box_size": "6.0293999999999999 0.3261 5.7782999999999998",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 972
+    },
+    {
+      "model": "a1_extra_part_14",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_08.obj",
+      "old_box_pose": "-27 15 -0.30930000000000002 0 0 0",
+      "old_box_size": "3.1305000000000001 3.1785000000000001 5.3811",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 1937
+    },
+    {
+      "model": "a1_extra_part_15",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_04.obj",
+      "old_box_pose": "-3 -24 -1.7907 0 0 0",
+      "old_box_size": "0.84060000000000001 0.89459999999999995 2.4186000000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 424
+    },
+    {
+      "model": "a1_main_part_01",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_01.obj",
+      "old_box_pose": "-8.104335 -13.2418605 -1.89425925 0 0 0",
+      "old_box_size": "0.4047810000000007 0.4048799999999986 2.9826795",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 628
+    },
+    {
+      "model": "a1_main_part_02",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_02.obj",
+      "old_box_pose": "-10.4999895 -12.0000495 -1.35220575 0 0 0",
+      "old_box_size": "2.0156850000000013 0.44732400000000005 0.44839949999999984",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 798
+    },
+    {
+      "model": "a1_main_part_03",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_03.obj",
+      "old_box_pose": "-1.49992875 -12.0000645 -0.89532075 0 0 0",
+      "old_box_size": "0.4202415000000004 0.44726400000000055 1.2093555",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 424
+    },
+    {
+      "model": "a1_main_part_04",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_04.obj",
+      "old_box_pose": "-5.99994375 -14.999973749999999 -1.0224772500000001 0 0 0",
+      "old_box_size": "2.5788645 0.45037649999999907 0.45344850000000003",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 1102
+    },
+    {
+      "model": "a1_main_part_05",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_05.obj",
+      "old_box_pose": "7.4999512500000005 -13.49995425 -0.05545349999999993 0 0 0",
+      "old_box_size": "3.0147045000000006 0.16303650000000047 2.8890900000000004",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 972
+    },
+    {
+      "model": "a1_main_part_06",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_06.obj",
+      "old_box_pose": "13.50002025 -9.000063 -1.2762075 0 0 0",
+      "old_box_size": "0.8680245000000006 1.0849230000000016 0.16303800000000002",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 314
+    },
+    {
+      "model": "a1_main_part_07",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_07.obj",
+      "old_box_pose": "16.500009000000002 -2.99996775 -1.4535075000000002 0 0 0",
+      "old_box_size": "0.9110039999999984 1.3368645 0.1630800000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 376
+    },
+    {
+      "model": "a1_main_part_08",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_08.obj",
+      "old_box_pose": "-13.499948250000001 7.500053999999999 -0.15471674999999996 0 0 0",
+      "old_box_size": "1.5652845000000006 1.5892919999999995 2.6905665",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 1937
+    },
+    {
+      "model": "a1_main_part_09",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_09.obj",
+      "old_box_pose": "-7.4999505 13.49993175 -1.506372 0 0 0",
+      "old_box_size": "1.135719 1.4328104999999987 0.18555600000000005",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 364
+    },
+    {
+      "model": "a1_main_part_10",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_10.obj",
+      "old_box_pose": "10.500057 13.500024 -0.9218452500000001 0 0 0",
+      "old_box_size": "0.16499999999999915 1.3952310000000008 1.4041335",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "1.5 1.5 1.5",
+      "triangles": 374
+    },
+    {
+      "model": "a1_extra_part_03_1",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj",
+      "old_box_pose": "-12 -30 -2.0480999999999998 0 0 0",
+      "old_box_size": "5.1576000000000004 0.90269999999999995 0.91320000000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 1102
+    },
+    {
+      "model": "a1_extra_part_03_2",
+      "source": "sevde_delivery/assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj",
+      "old_box_pose": "-12 -30 -2.0480999999999998 0 0 0",
+      "old_box_size": "5.1576000000000004 0.90269999999999995 0.91320000000000001",
+      "new_collision_pose": "0 0 0 0 0 0",
+      "scale": "3 3 3",
+      "triangles": 1102
+    }
+  ],
+  "other_xml_unchanged": true,
+  "triangles_total": 21845,
+  "previous_world_sha256": "f333b56406bf6ae10206795f6b768d2add0c90dd57a5fcbc82abe1a06b9a4a26",
+  "material_sha256": "f3a782ada085c0feff290fcecdffccd07f03dc975092f57ad70a5d66b844421e",
+  "unique_triangles": 14578,
+  "normal_vectors": 14578
+}

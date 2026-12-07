@@ -477,3 +477,112 @@ araştırma ve geliştirme aşamasındaki deneysel bir
 otonom robotik sistemdir.
 
 Mevcut geliştirme süreci simülasyon ortamında devam etmektedir.
+
+---
+
+## V5.3 — Aerial-Ground Fusion and Autonomous Navigation
+
+**Status:** Active research and development.
+
+RESCUE-UGV is an autonomous robotic search and rescue research
+platform integrating aerial reconnaissance, ground robot
+navigation, multimodal perception and safety-aware decision making.
+
+### Implemented Features
+
+- Native Gazebo aerial RGB-D camera integration.
+- RGB-D and ground odometry synchronization.
+- Aerial-ground coordinate fusion.
+- Dual-map safety-aware route planning.
+- Adaptive autonomous segment selection.
+- Automatic bounded replanning.
+- Precision terminal navigation.
+- Stationary post-stop verification.
+- Dynamic costmap monitoring.
+- Watchdog and Collision Monitor integration.
+- Fail-closed safety policies.
+- Rejection of stale and inconsistent sensor measurements.
+
+### Experimental Results
+
+| Metric | Result |
+|---|---:|
+| V5.3 offline regression tests | 42/42 passed |
+| Regression test execution time | 0.166 s |
+| Earlier live navigation net displacement | 5.37 m |
+| Earlier staging position error | 17.71 cm |
+| Global stop clearance | 1.211 m |
+| Local stop clearance | 1.247 m |
+| RGB-Depth timestamp difference | 0 ms |
+
+Live navigation metrics were obtained during earlier V4-V5.2
+experiments. Unified V5.3 live validation is pending.
+
+### Safety Constraints
+
+| Parameter | Value |
+|---|---:|
+| Maximum localization disagreement | 0.15 m |
+| Minimum global/local stop clearance | 1.15 m |
+| Minimum aerial stop clearance | 1.27 m |
+| Stage acceptance radius | 0.20 m |
+| Maximum navigation segments | 20 |
+| Maximum bounded replans | 2 |
+
+### Regression Testing
+
+Run from aerial_ground_fusion/v53:
+
+    python -m unittest -v test_v4 test_v5 test_v51 test_v53
+
+### Technology Stack
+
+ROS 2 Jazzy, Gazebo Harmonic, Nav2, SLAM Toolbox,
+Python, NumPy, OpenCV, RGB-D cameras, LiDAR,
+thermal imaging and sensor fusion.
+
+### Development Roadmap
+
+- [x] Aerial-ground localization
+- [x] Multi-segment autonomous navigation
+- [x] Dynamic safety monitoring
+- [x] Bounded automatic replanning
+- [x] Adaptive safe goal selection
+- [x] Precision terminal navigation
+- [x] Stationary verification policy
+- [x] 42 offline regression tests
+- [ ] Unified V5.3 live mission validation
+- [ ] Automated simulation session management
+- [ ] RGB-thermal-depth victim confirmation
+- [ ] Reliable 3D victim localization
+- [ ] Full VLA mission integration
+- [ ] Autonomous victim approach
+
+### Limitations
+
+The current navigation system uses a precomputed aerial map
+for the configured simulation environment.
+
+Stage-region arrival does not constitute victim detection
+or successful rescue.
+
+This project is a simulation research prototype and has not
+been validated as a physical rescue robot controller.
+
+### System Architecture
+
+```mermaid
+flowchart TD
+    A[Aerial RGB-D Camera] --> C[Aerial-Ground Fusion]
+    B[Ground Odometry] --> C
+    C --> D[Global Route Planning]
+    E[LiDAR and SLAM] --> F[Nav2 Costmaps]
+    D --> G[Dual-Map Safety Validation]
+    F --> G
+    G --> H[Adaptive Segment Selection]
+    H --> I[Nav2 Controller]
+    I --> J[Watchdog and Collision Monitor]
+    J --> K[Ground Robot]
+    K --> L[Stationary Sensor Verification]
+    L --> M[Stage Verification]
+```

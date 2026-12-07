@@ -1,0 +1,12 @@
+V5.3 -- fresh simulation session, unified staging navigation
+
+Start the same Gazebo world, ROS/Nav2/SLAM/watchdog stack and single watchdog bridge as V4. Do not reuse the previous session or run any other search runner. Existing .venv_flir, native Gazebo bindings, route validator and global costmap config are prerequisites.
+
+Install into a new directory, keep previous packages intact.
+python -m unittest -v test_v4 test_v5 test_v51 test_v53
+RESCUE_PREFLIGHT_ONLY=1 bash run.sh  # no movement
+RESCUE_PREFLIGHT_ONLY=0 bash run.sh  # only after successful fresh preflight, same running session
+
+The live runner starts at known spawn, max 20 segments, 720s main loop budget and 2 bounded replans. Individual setup/cleanup/final verification have additional bounded waits. Keeps existing 0.15m aerial/odom disagreement limit, stop clearance 1.15m in both final costmaps, aerial stop clearance 1.27m and stage radius 0.20m. Never publishes motor commands or uses Gazebo ground truth to decide success. Final stop verification requires three stationary samples plus a fourth fresh sample, unique costmap stamps, fresh TF, map alignment, and <=0.05m position spread. A terminal LIVE_GLOBAL_COSTMAP-only stop may lead to stationary verification after confirmed cancellation, or bounded replan only with safe maps and >=0.04m actual progress. All other failure gates remain fail-closed. Nav2 goal tolerance is only tightened near terminal approach and restored in cleanup; forced process termination or ROS failure can prevent restoration. If unsure, verify with ros2 param get /controller_server general_goal_checker.xy_goal_tolerance and use the saved original in previous_xy_goal_tolerance.txt only after actions are idle. This is not a hardware-ready controller.
+
+V53_MISSION_PASS requires successful verification, final idle/stationary stop, tolerance restored/unchanged and exit code 0. This is approach REGION success, not victim localization or rescue. The packaged overhead grid and candidate report remain from the existing exact world; not a fresh overhead map generator. Historical map/checkpoint fixtures used only in offline tests. Live ROS/Gazebo has not been tested in this environment. If run.sh fails before making the evidence ZIP, send terminal output. Otherwise send Downloads/RESCUE_HAVA_FUZYON_V53_KANIT.zip. Old logs are retained in timestamped test_sonuclari/aerial_fusion_v53 directories.

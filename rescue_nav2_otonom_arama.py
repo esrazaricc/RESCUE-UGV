@@ -51,7 +51,9 @@ class FrontierPlanner:
         self.seen_geometry = None
         self.blacklist = []
         self.visited_goals = []
+        self.travel_cells = set()
         self.last_stats = {}
+        self.aerial_guide = None
 
     def map_geometry(self, msg):
         info = msg.info
@@ -111,6 +113,9 @@ class FrontierPlanner:
         best_score = -1e12
         for delta in np.linspace(-math.pi, math.pi, 24, endpoint=False):
             heading = angle_of(float(delta))
+            # Avoid turning back 180 degrees at every exploration goal.
+            if abs(angle_of(heading - travel_yaw)) > math.pi / 2:
+                continue
             viewed = set()
             score = 0.0
             cam_x = x + 0.36 * math.cos(heading)
@@ -142,6 +147,8 @@ class FrontierPlanner:
     def camera_observe(self, msg, pose):
         g, a = self.arrays(msg)
         x, y, yaw = pose
+        # Coverage memory in map coordinates; independent of grid resizing.
+        self.travel_cells.add((math.floor(x / 0.75), math.floor(y / 0.75)))
         x += 0.36 * math.cos(yaw)
         y += 0.36 * math.sin(yaw)
         for angle in np.linspace(-self.camera_fov / 2, self.camera_fov / 2, 25):
@@ -302,7 +309,7 @@ class FrontierPlanner:
             world_x = g[3] + np.cos(g[5]) * (cols + 0.5) * g[2] - np.sin(g[5]) * (rows + 0.5) * g[2]
             world_y = g[4] + np.sin(g[5]) * (cols + 0.5) * g[2] + np.cos(g[5]) * (rows + 0.5) * g[2]
             d = np.hypot(world_x - x, world_y - y)
-            distance_ok = (d >= 0.8) & (d <= 3.0)
+            distance_ok = (d >= 0.8) & (d <= 4.5)
             step['distance_ok_cells'] = int(np.count_nonzero(distance_ok))
             if not np.any(distance_ok):
                 step['reason'] = 'HEDEF_MESAFE_ARALIGI_BOS'
@@ -312,7 +319,11 @@ class FrontierPlanner:
             gain_u = unknown_gain[rows, cols]
             gain_v = visible_gain[rows, cols]
             eligible = (gain_u >= 0.025) | (gain_v >= 0.055)
-            for gx, gy in self.blacklist[-50:]:
+            if self.aerial_guide is not None:
+                target = self.aerial_guide.target
+                td = np.hypot(world_x-target[0], world_y-target[1])
+                eligible |= (td >= 2.0) & (td <= 3.5)
+            for gx, gy in self.blacklist:
                 eligible &= np.hypot(world_x - gx, world_y - gy) >= 0.6
             step['information_gain_candidates'] = int(np.count_nonzero(eligible))
             if not np.any(eligible):
@@ -323,16 +334,26 @@ class FrontierPlanner:
             heading = np.arctan2(world_y - y, world_x - x) - yaw
             heading = np.arctan2(np.sin(heading), np.cos(heading))
             bias = 0.35 * np.cos(heading - preferred)
-            score = 1.3 * gain_u + 2.5 * gain_v - 0.22 * d + bias + 0.40 * frontier[rows, cols]
-            for gx, gy in self.visited_goals[-20:]:
-                score -= 0.9 * np.exp(-((world_x - gx) ** 2 + (world_y - gy) ** 2) / 1.2)
+            # Prefer new viewpoints and new regions rather than distance alone.
+            score = 2.2 * gain_u + 3.0 * gain_v + 0.12 * np.minimum(d, 3.5) + bias + 0.40 * frontier[rows, cols]
+            near_visit = np.zeros(len(d), dtype=bool)
+            for gx, gy in self.visited_goals:
+                near_visit |= np.hypot(world_x - gx, world_y - gy) < 1.0
+            near_travel = np.zeros(len(d), dtype=bool)
+            for cx, cy in self.travel_cells:
+                near_travel |= np.hypot(world_x - (cx + 0.5)*0.75, world_y - (cy + 0.5)*0.75) < 0.9
+            score -= 1.8 * near_visit + 0.8 * near_travel
+            if self.aerial_guide is not None:
+                score += self.aerial_guide.boost(world_x, world_y, pose)
+            # Revisited viewpoints remain fallback options if no novel route works.
+            step['novel_candidates'] = int(np.count_nonzero(~near_visit & ~near_travel))
             selected = []
-            for i in np.argsort(score)[::-1]:
+            for i in np.lexsort((-score, near_visit.astype(int))):
                 gx, gy = float(world_x[i]), float(world_y[i])
                 MIN_GOAL_CLEARANCE_V6 = 1.40
                 if float(dist_obstacle[rows[i], cols[i]]) < MIN_GOAL_CLEARANCE_V6:
                     continue
-                if any(math.hypot(gx - item['x'], gy - item['y']) < 0.85 for item in selected):
+                if any(math.hypot(gx - item['x'], gy - item['y']) < 1.10 for item in selected):
                     continue
                 travel_yaw = math.atan2(gy - y, gx - x)
                 look_yaw, look_score = self.best_camera_heading(g, a, gx, gy, travel_yaw)
@@ -347,6 +368,8 @@ class FrontierPlanner:
                                  'obstacle_clearance_m': round(float(dist_obstacle[rows[i], cols[i]]), 3),
                                  'clearance_threshold_m': threshold,
                                  'is_frontier_cell': bool(frontier[rows[i], cols[i]])})
+                if self.aerial_guide is not None:
+                    selected[-1] = self.aerial_guide.decorate(selected[-1], pose, lambda x,y: self.world_cell(g,x,y), a)
                 if len(selected) >= 12:
                     break
             step['candidate_goals'] = len(selected)
@@ -566,7 +589,8 @@ def validate_full_route(node, path, candidate):
     required_clearance = _route_clearance_v63(candidate)
     cell_margin = math.sqrt(2) * res
 
-    footprint_radius = math.hypot(0.39, 0.38)
+    # Same rectangle as Nav2 (including its 1 cm padding).
+    footprint_radius = math.hypot(0.58, 0.57)
     known_radius = footprint_radius + res / 4
 
     def known_footprint(x, y):
@@ -624,10 +648,28 @@ def validate_full_route(node, path, candidate):
             float(pos.y)
         ))
 
-    points.append((
-        float(candidate['x']),
-        float(candidate['y'])
-    ))
+    # Navfn may return a path to a different pose than the requested goal.
+    # Check the actual endpoint before appending the desired goal.
+    goal_xy = (float(candidate['x']), float(candidate['y']))
+    endpoint = points[-1]
+    endpoint_error = math.hypot(endpoint[0]-goal_xy[0], endpoint[1]-goal_xy[1])
+    if not math.isfinite(endpoint_error) or endpoint_error > 0.12:
+        return False, {'reason': 'GOAL_ENDPOINT_MISMATCH',
+                       'endpoint_error_m': round(endpoint_error, 3)}
+    # Account for the 15 cm goal checker tolerance, discretization and drift.
+    terminal_required = required_clearance + 0.30
+    for label, (ex, ey) in (('planned', endpoint), ('requested', goal_xy)):
+        ec = math.floor((ex-origin.x)/res)
+        er = math.floor((ey-origin.y)/res)
+        if not (0 <= ec < w and 0 <= er < h):
+            return False, {'reason': 'GOAL_ENDPOINT_OUTSIDE', 'endpoint': label}
+        terminal_clearance = max(0.0, float(distances[er, ec])-cell_margin)
+        if grid[er, ec] >= 253 or terminal_clearance < terminal_required:
+            return False, {'reason': 'GOAL_STOP_ZONE_UNSAFE', 'endpoint': label,
+                           'clearance_m': round(terminal_clearance, 3),
+                           'required_m': round(terminal_required, 3)}
+    print('GOAL_STOP_ZONE_OK:', round(endpoint_error, 3), flush=True)
+    points.append(goal_xy)
 
     import os
 
@@ -1424,6 +1466,7 @@ def costmap_recovery_candidates(node, used, radius=0.85):
         flush=True
     )
 
+    radius = radius + 0.30
     n = math.ceil(radius / res + 1)
 
     offsets = [
@@ -1513,7 +1556,7 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     report = {'schema': 'rescue_vla_nav2_visual_viewpoints_v1', 'created_utc': when, 'execute_sim': args.execute_sim,
               'vla_experimental': not args.no_vla, 'victim_confirmed': False, 'victim_detector': 'none',
-              'world_ground_truth_used_for_navigation': False, 'robot_speed_control': 'NAV2_MPPI_COLLISION_MONITOR_WATCHDOG',
+              'world_ground_truth_used_for_navigation': False, 'robot_speed_control': os.getenv('RESCUE_CONTROLLER_REPORT', 'NAV2_MPPI_COLLISION_MONITOR_WATCHDOG'),
               'camera_visual_coverage_approximate': True, 'camera_viewpoints_enabled': True,
               'goals': [], 'termination': 'BASLAMADI'}
     node = None
@@ -1532,7 +1575,11 @@ def main():
             and os.getenv('RESCUE_THERMAL_PRIORITY') == '1'
         ):
             from rescue_final_integration.thermal_priority import ThermalPriority
-            thermal_priority = ThermalPriority(node)
+            if os.getenv('RESCUE_THERMAL_V11') == '1':
+                from rescue_final_integration.thermal_priority_v11 import ThermalPriorityV11
+                thermal_priority = ThermalPriorityV11(node)
+            else:
+                thermal_priority = ThermalPriority(node)
 
         observer = None
         if (
@@ -1569,6 +1616,12 @@ def main():
             raise RuntimeError('Nav2 NavigateToPose / ComputePathToPose aktif degil')
         print('=== RESCUE OTONOM ARAMA / VLA + NAV2 ===', flush=True)
         print('Mod:', 'EXECUTE_SIM' if args.execute_sim else 'GOZLEM_VE_PLAN', '| VLA:', 'KONTROLLU' if policy else 'KAPALI', '| algilama:', detector.type, flush=True)
+        if os.getenv('RESCUE_AERIAL_GUIDE'):
+            from rescue_final_integration.aerial_guide import AerialGuide
+            data0, _ = node.snapshot()
+            planner.aerial_guide = AerialGuide(os.environ['RESCUE_AERIAL_GUIDE'], node.pose(), data0['odom'], node.get_clock().now().nanoseconds)
+            report['aerial_prior'] = planner.aerial_guide.meta
+            report['aerial_initial_map_targets'] = [p.tolist() for p in planner.aerial_guide.targets]
         last_img_stamp = 0.0
         candidate_count = 0
         missing_goals = 0
@@ -1576,7 +1629,7 @@ def main():
         recovery_total = 0
         recovery_requested = False
         recovery_frame_after = None
-        report['recovery_version'] = 'VLA_RECOVERY_V6_2'
+        report['recovery_version'] = 'INVESTIGATION_PROGRESS_V1'
         report['recoveries'] = []
         backtrack_used = set()
         costmap_used = set()
@@ -1878,7 +1931,7 @@ def main():
 
                     direction = (
                         dur_direction if dur_recovery
-                        else ('ILERI' if recovery_attempts % 2 else 'SOLA')
+                        else prediction['action']
                     )
 
                     report['recoveries'].append({
@@ -1958,6 +2011,39 @@ def main():
 
             candidates = planner.choose(data['map'], pose, direction)
 
+            # RESCUE_DEMO_VLA_PLANNER
+            if (
+                os.getenv('RESCUE_DEMO') == '1'
+                and args.execute_sim
+                and not recovery_mode
+                and not dur_recovery
+                and prediction is not None
+                and prediction.get('action') in ('ILERI','SOLA','SAGA')
+                and prediction.get('confidence',0) >= 0.70
+                and prediction.get('intent_explore',0) >= 0.95
+                and prediction.get('intent_stop',1) <= 0.05
+                and node.ready()
+                and node.graph_ok()
+            ):
+                from rescue_final_integration.demo_vla_planner import demo_candidates
+
+                local_goals = demo_candidates(
+                    planner,
+                    data['map'],
+                    pose,
+                    prediction['action']
+                )
+
+                print(
+                    'DEMO_VLA_GOALS:',
+                    prediction['action'],
+                    len(local_goals),
+                    flush=True
+                )
+
+                candidates = local_goals + candidates
+
+
             if recovery_mode:
                 nearby = []
 
@@ -2009,13 +2095,8 @@ def main():
 
                     nearby = alternatives
 
-                candidates = sorted(
-                    nearby,
-                    key=lambda g: math.hypot(
-                        g['x'] - pose[0],
-                        g['y'] - pose[1]
-                    )
-                )
+                # Preserve coverage ranking; DUR side constraints above still apply.
+                candidates = nearby
 
                 print(
                     'RECOVERY_ADAY_SAYISI:',
@@ -2060,6 +2141,61 @@ def main():
                 and prediction.get('confidence',0) >= 0.70
             )
 
+            # THERMAL_GUIDED_SEARCH_V11
+            if (
+                os.getenv('RESCUE_THERMAL_V11') == '1'
+                and thermal_priority is not None
+                and observer is not None
+                and prediction is not None
+                and prediction.get('intent_explore', 0) >= 0.95
+                and prediction.get('intent_stop', 1) <= 0.05
+                and (nearby_allowed or dur_recovery or (recovery_mode and prediction.get('action') != 'DUR'))
+                and active_goal is None
+                and node.ready()
+                and node.graph_ok()
+                and time.monotonic()-start < args.max_minutes*60-30
+            ):
+                thermal_hint = thermal_priority.latest()
+
+                if thermal_hint is not None:
+
+                    stop_deadline = time.monotonic()+3.0
+
+                    while (
+                        not observer.stationary()
+                        and node.ready()
+                        and node.graph_ok()
+                        and time.monotonic() < stop_deadline
+                    ):
+                        time.sleep(0.1)
+
+                    if (
+                        observer.stationary()
+                        and node.ready()
+                        and node.graph_ok()
+                    ):
+                        alternatives = costmap_recovery_candidates(
+                            node,
+                            thermal_priority.used,
+                            max(0.85,args.safe_radius)
+                        )
+
+                        thermal_goals = thermal_priority.prioritize(
+                            alternatives + candidates,
+                            node.pose(),
+                            thermal_hint,
+                            dur_recovery,
+                            dur_direction if dur_recovery else None
+                        )
+
+                        print(
+                            'V11_GOZLEM_NOKTALARI:',
+                            len(thermal_goals),
+                            flush=True
+                        )
+
+                        candidates = thermal_goals[:4] + candidates
+
             if not candidates and not (
                 args.execute_sim and recovery_mode and not dur_recovery
             ) and not nearby_allowed:
@@ -2084,6 +2220,7 @@ def main():
             v9_costmap_used = set(costmap_used)
             if (
                 thermal_priority is not None
+                and os.getenv('RESCUE_THERMAL_V11') != '1'
                 and nearby_allowed
                 and observer is not None
                 and observer.stationary()
@@ -2155,7 +2292,7 @@ def main():
 
                             break
 
-            for goal in ([] if choice is not None else candidates[:8]):
+            for goal in ([] if choice is not None else candidates[:12]):
 
                 if goal.get('backtrack'):
                     backtrack_used.add((
@@ -2195,6 +2332,8 @@ def main():
                     max(0.85, args.safe_radius)
                 )
 
+                if planner.aerial_guide is not None:
+                    alternatives.sort(key=lambda g: float(planner.aerial_guide.cost(g['x'],g['y'])))
                 for goal in alternatives:
 
                     if (
@@ -2212,13 +2351,25 @@ def main():
                         goal['max_route_length_m'] = 3.5
 
                         goal['allow_recovery_escape_v10'] = bool(
-                            recovery_mode
-                            and not dur_recovery
+                            not dur_recovery
                             and observer is not None
                             and observer.stationary()
                             and node.ready()
                             and node.graph_ok()
                         )
+
+                    print(
+                        'COSTMAP_ESCAPE_V12_GATE:',
+                        {
+                            'nearby_allowed': bool(nearby_allowed),
+                            'recovery_mode': bool(recovery_mode),
+                            'dur_recovery': bool(dur_recovery),
+                            'escape_allowed': goal.get(
+                                'allow_recovery_escape_v10', False
+                            )
+                        },
+                        flush=True
+                    )
 
                     ok, last_path_result = preflight_path(
                         node, goal
@@ -2355,6 +2506,13 @@ def main():
                     break
                 continue
             missing_goals = 0
+            if (
+                os.getenv('RESCUE_THERMAL_V11') == '1'
+                and thermal_priority is not None
+                and choice.get('thermal_memory_v11')
+            ):
+                thermal_priority.mark_selected(choice)
+
             item = {'goal_index': len(report['goals']) + 1, 'goal': choice, 'frontier_stats': planner.last_stats,
                     'vla_prediction': prediction, 'initial_pose': [round(v, 3) for v in pose], 'status': 'PLANLANDI'}
             item['recovery_goal'] = recovery_mode
@@ -2371,6 +2529,9 @@ def main():
                     choice['y'],
                     flush=True
                 )
+            if planner.aerial_guide is not None:
+                item['aerial_target_map_estimate'] = planner.aerial_guide.target.tolist()
+                print('AERIAL_GOAL:', json.dumps({'target': item['aerial_target_map_estimate'], 'goal': [choice['x'],choice['y']], 'candidate_ids': planner.aerial_guide.meta['candidates'][planner.aerial_guide.index]['ids'], 'distance_to_hint_m': round(math.hypot(pose[0]-planner.aerial_guide.target[0], pose[1]-planner.aerial_guide.target[1]),3)},ensure_ascii=False),flush=True)
             report['goals'].append(item)
             print('HEDEF', item['goal_index'], '| nokta:', choice['x'], choice['y'], '| bakis_yonu_deg:', round(math.degrees(choice['yaw']), 1), '| bilinmeyen:', choice['unknown_gain'], '| gorulmemis:', choice['visual_gain'], flush=True)
             if not args.execute_sim:
@@ -2411,6 +2572,10 @@ def main():
                 report['termination'] = 'HAREKET_ONCESI_GUVENLIK_KAYBI'
                 break
 
+            # INVESTIGATION_PROGRESS_V1: compare actual odometry, not SLAM map jumps.
+            odom_before, _ = node.snapshot()
+            odom_before = odom_before['odom'].pose.pose.position
+            odom_start_xy = (float(odom_before.x), float(odom_before.y))
             goal_msg = NavigateToPose.Goal()
             goal_msg.pose = make_goal(node, choice['x'], choice['y'], choice['yaw'])
             send_future = node.nav.send_goal_async(goal_msg)
@@ -2491,7 +2656,12 @@ def main():
                         planner.camera_observe(live['map'], current)
 
                         if observer is not None:
-                            inspection_candidate = observer.take_candidate()
+                            inspection_candidate = observer.take_candidate(
+                                allow_thermal=not (
+                                    choice.get('thermal_memory_v11')
+                                    and choice.get('hint_source') == 'THERMAL'
+                                )
+                            )
 
                             if inspection_candidate is not None:
                                 print(
@@ -2562,11 +2732,20 @@ def main():
                         report['termination'] = observation['status']
                         break
 
-                    print(
-                        'ACTIVE_OBSERVE: VLA_KESFE_DON',
-                        flush=True
-                    )
-
+                    # A deliberate, verified observation is not a navigation failure.
+                    if not node.ready() or not node.graph_ok() or not observer.stationary():
+                        report['termination'] = 'OBSERVE_GUVENLIK_KAYBI'
+                        break
+                    after_data, after_stamps = node.snapshot()
+                    end_odom = after_data['odom'].pose.pose.position
+                    moved = math.hypot(end_odom.x-odom_start_xy[0], end_odom.y-odom_start_xy[1])
+                    item['observation_moved_m'] = round(moved, 3)
+                    if math.isfinite(moved) and moved >= 0.35 and not dur_recovery:
+                        recovery_attempts = 0
+                        recovery_requested = False
+                        print('INVESTIGATION_PROGRESS_V1: OBSERVE_PROGRESS', round(moved,3), flush=True)
+                    recovery_frame_after = after_stamps['frame']
+                    print('ACTIVE_OBSERVE: VLA_KESFE_DON', flush=True)
                     continue
 
                 if stop_reason in (
@@ -2598,7 +2777,7 @@ def main():
 
                     view_changed = (
                         moved >= 0.35
-                        or turned >= math.radians(25)
+                        or (dur_recovery and turned >= math.radians(25))
                     )
 
                     item['final_pose'] = [
@@ -2640,6 +2819,12 @@ def main():
                 item['target_distance_m'] = round(math.hypot(choice['x'] - final_pose[0], choice['y'] - final_pose[1]), 3)
             except Exception:
                 item['target_distance_m'] = None
+            if code == GoalStatus.STATUS_SUCCEEDED and (
+                item['target_distance_m'] is None or item['target_distance_m'] > 0.25
+            ):
+                code = -1
+                item['status'] = 'GOAL_ACTUAL_POSE_MISMATCH'
+                planner.blacklist.append((choice['x'], choice['y']))
             print('SONUC:', item['status'], '| hedefe kalan:', item['target_distance_m'], flush=True)
             if code != GoalStatus.STATUS_SUCCEEDED:
                 recovery_requested = policy is not None
@@ -2660,10 +2845,17 @@ def main():
 
                     view_changed = (
                         moved >= 0.35
-                        or turned >= math.radians(25)
+                        or (dur_recovery and turned >= math.radians(25))
                     )
 
                     recovery_requested = not view_changed
+                    if view_changed:
+                        after_data, _ = node.snapshot()
+                        end_odom = after_data['odom'].pose.pose.position
+                        odom_moved = math.hypot(end_odom.x-odom_start_xy[0], end_odom.y-odom_start_xy[1])
+                        if math.isfinite(odom_moved) and odom_moved >= 0.35:
+                            recovery_attempts = 0
+                            print('INVESTIGATION_PROGRESS_V1: RECOVERY_SUCCESS', round(odom_moved,3), flush=True)
 
                     item['recovery_view_changed'] = view_changed
                     item['recovery_moved_m'] = round(moved, 3)
@@ -2685,6 +2877,8 @@ def main():
                     recovery_requested = False
 
                 planner.visited_goals.append((choice['x'], choice['y']))
+                if planner.aerial_guide is not None and choice.get('aerial_prior'):
+                    planner.aerial_guide.record_view(choice)
                 consecutive = 0
                 for inspect_index in range(3):
                     time.sleep(0.40)

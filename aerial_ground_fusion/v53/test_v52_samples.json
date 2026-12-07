@@ -1,0 +1,134 @@
+[
+  {
+    "stamp_ns": 2040000000000,
+    "world_xy": [
+      -9.819663538838787,
+      -5.9132033844233565
+    ],
+    "distance_m": 0.1771464050851445,
+    "aerial_clearance_m": 1.3971399068832397,
+    "global_map": {
+      "known": true,
+      "clearance_m": 1.211098551750183,
+      "stop_ok": true
+    },
+    "local_map": {
+      "known": true,
+      "clearance_m": 1.2468628883361816,
+      "stop_ok": true
+    },
+    "global_stamp_ns": 2039100000000,
+    "local_stamp_ns": 2039726000000,
+    "global_age_sim_s": 1.14,
+    "local_age_sim_s": 0.514,
+    "latest_tf_age_sim_s": 0.045,
+    "map_xy": [
+      2.909571893710151,
+      -4.7323110918271425
+    ],
+    "odom_xy": [
+      -0.011854690387356561,
+      -5.338857868341625
+    ],
+    "safe_and_in_region": true
+  },
+  {
+    "stamp_ns": 2041000000000,
+    "world_xy": [
+      -9.819663538838787,
+      -5.9132033844233565
+    ],
+    "distance_m": 0.1771464050851445,
+    "aerial_clearance_m": 1.3971399068832397,
+    "global_map": {
+      "known": true,
+      "clearance_m": 1.211098551750183,
+      "stop_ok": true
+    },
+    "local_map": {
+      "known": true,
+      "clearance_m": 1.2468628883361816,
+      "stop_ok": true
+    },
+    "global_stamp_ns": 2040300000000,
+    "local_stamp_ns": 2040872000000,
+    "global_age_sim_s": 0.893,
+    "local_age_sim_s": 0.321,
+    "latest_tf_age_sim_s": -0.007,
+    "map_xy": [
+      2.909571893710151,
+      -4.7323110918271425
+    ],
+    "odom_xy": [
+      -0.011854690387356561,
+      -5.338857868341625
+    ],
+    "safe_and_in_region": true
+  },
+  {
+    "stamp_ns": 2042000000000,
+    "world_xy": [
+      -9.819663538838787,
+      -5.9132033844233565
+    ],
+    "distance_m": 0.1771464050851445,
+    "aerial_clearance_m": 1.3971399068832397,
+    "global_map": {
+      "known": true,
+      "clearance_m": 1.211098551750183,
+      "stop_ok": true
+    },
+    "local_map": {
+      "known": true,
+      "clearance_m": 1.2468628883361816,
+      "stop_ok": true
+    },
+    "global_stamp_ns": 2041571000000,
+    "local_stamp_ns": 2042005000000,
+    "global_age_sim_s": 0.581,
+    "local_age_sim_s": 0.147,
+    "latest_tf_age_sim_s": -0.048,
+    "map_xy": [
+      2.909571893710151,
+      -4.7323110918271425
+    ],
+    "odom_xy": [
+      -0.011854690387356561,
+      -5.338857868341625
+    ],
+    "safe_and_in_region": true
+  },
+  {
+    "stamp_ns": 2043000000000,
+    "world_xy": [
+      -9.819663538838787,
+      -5.9132033844233565
+    ],
+    "distance_m": 0.1771464050851445,
+    "aerial_clearance_m": 1.3971399068832397,
+    "global_map": {
+      "known": true,
+      "clearance_m": 1.211098551750183,
+      "stop_ok": true
+    },
+    "local_map": {
+      "known": true,
+      "clearance_m": 1.2468628883361816,
+      "stop_ok": true
+    },
+    "global_stamp_ns": 2042925000000,
+    "local_stamp_ns": 2042623000000,
+    "global_age_sim_s": 0.175,
+    "local_age_sim_s": 0.477,
+    "latest_tf_age_sim_s": -0.1,
+    "map_xy": [
+      2.909571893710151,
+      -4.7323110918271425
+    ],
+    "odom_xy": [
+      -0.011854690387356561,
+      -5.338857868341625
+    ],
+    "safe_and_in_region": true
+  }
+]

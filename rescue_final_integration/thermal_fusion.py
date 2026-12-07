@@ -4,6 +4,9 @@ import json
 from collections import deque
 
 import numpy as np
+import cv2
+from pathlib import Path
+from datetime import datetime, timezone
 from sensor_msgs.msg import Image
 from rclpy.qos import qos_profile_sensor_data
 from thermal_detector import thermal_candidates
@@ -50,6 +53,9 @@ class ThermalFusion:
         self.previous = []
         self.last_stamp = -1
         self.next_id = 1
+        self.last_capture = 0.0
+        self.capture_count = 0
+        self.capture_dir = Path("test_sonuclari/thermal_evidence") / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
         self.sub1 = node.create_subscription(
             Image,
@@ -103,7 +109,24 @@ class ThermalFusion:
         if raw.shape != (rgb_msg.height,rgb_msg.width):
             return {"status":"THERMAL_SHAPE_ERROR"}
 
-        _,mask,candidates = thermal_candidates(raw)
+        kelvin,mask,candidates = thermal_candidates(raw)
+        # Diagnostic only; do not alter the detector or confirmation gate.
+        warm_pixels = int(np.count_nonzero((kelvin >= 300) & (kelvin <= 318)))
+        now = time.monotonic()
+        if now-self.last_capture >= 15 and self.capture_count < 80:
+            self.last_capture = now
+            self.capture_count += 1
+            try:
+                self.capture_dir.mkdir(parents=True, exist_ok=True)
+                from victim_detector_live import decode_image
+                rgb = decode_image(rgb_msg)
+                vis = cv2.applyColorMap(np.clip((kelvin-285)/40*255,0,255).astype(np.uint8),cv2.COLORMAP_INFERNO)
+                name = f"{self.capture_count:03d}_{ts:.2f}"
+                cv2.imwrite(str(self.capture_dir/(name+"_rgb.png")), rgb)
+                cv2.imwrite(str(self.capture_dir/(name+"_thermal.png")), vis)
+                cv2.imwrite(str(self.capture_dir/(name+"_raw16.png")), raw)
+            except Exception as exc:
+                print("THERMAL_CAPTURE_ERROR:", str(exc), flush=True)
 
         dep = self.nearest(self.depth,ts)
         depth = None
@@ -211,6 +234,9 @@ class ThermalFusion:
             "stamp_sim_s":ts,
             "sync_ms":round(abs(ts-t)*1000,2),
             "candidates":candidates,
+            "min_kelvin":round(float(kelvin.min()),2),
+            "max_kelvin":round(float(kelvin.max()),2),
+            "warm_pixels":warm_pixels,
             "thermal_ok":any(
                 c["rgb_supported"]
                 and c["streak"]>=2

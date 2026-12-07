@@ -1,0 +1,47 @@
+test_coordinate_anchor (test_v4.PolicyTests.test_coordinate_anchor) ... ok
+test_preflight_branch_before_dispatch (test_v4.PolicyTests.test_preflight_branch_before_dispatch) ... ok
+test_progress (test_v4.PolicyTests.test_progress) ... ok
+test_recovery_fail_closed (test_v4.PolicyTests.test_recovery_fail_closed) ... ok
+test_shorter_lever_arm (test_v4.PolicyTests.test_shorter_lever_arm) ... ok
+test_threshold (test_v4.PolicyTests.test_threshold) ... ok
+test_unknown_footprint (test_v4.PolicyTests.test_unknown_footprint) ... ok
+test_v3_replay (test_v4.PolicyTests.test_v3_replay) ... ok
+test_candidate_replay (test_v5.V5.test_candidate_replay) ... ok
+test_old_goal_rejected (test_v5.V5.test_old_goal_rejected) ... ok
+test_preflight_before_dispatch (test_v5.V5.test_preflight_before_dispatch) ... ok
+test_resume (test_v5.V5.test_resume) ... ok
+test_resume_reject_heading (test_v5.V5.test_resume_reject_heading) ... ok
+test_resume_reject_motion (test_v5.V5.test_resume_reject_motion) ... ok
+test_resume_reject_reset (test_v5.V5.test_resume_reject_reset) ... ok
+test_unknown_rejected (test_v5.V5.test_unknown_rejected) ... ok
+test_latest_checkpoint (test_v51.V51.test_latest_checkpoint) ... ok
+test_live_gates_retained (test_v51.V51.test_live_gates_retained) ... ok
+test_old_checkpoint_rejected (test_v51.V51.test_old_checkpoint_rejected) ... ok
+test_old_result_not_success (test_v51.V51.test_old_result_not_success) ... ok
+test_short_candidates (test_v51.V51.test_short_candidates) ... ok
+test_short_success_only_inside_safe_region (test_v51.V51.test_short_success_only_inside_safe_region) ... ok
+test_cancel_before_verify (test_v53.V53.test_cancel_before_verify) ... ok
+test_clearance_aerial (test_v53.V53.test_clearance_aerial) ... ok
+test_clearance_global (test_v53.V53.test_clearance_global) ... ok
+test_clearance_local (test_v53.V53.test_clearance_local) ... ok
+test_costmap_stale (test_v53.V53.test_costmap_stale) ... ok
+test_duplicate_camera (test_v53.V53.test_duplicate_camera) ... ok
+test_duplicate_costmap (test_v53.V53.test_duplicate_costmap) ... ok
+test_fresh_only (test_v53.V53.test_fresh_only) ... ok
+test_local_unknown (test_v53.V53.test_local_unknown) ... ok
+test_map_replay (test_v53.V53.test_map_replay) ... ok
+test_missing_sample (test_v53.V53.test_missing_sample) ... ok
+test_no_motion_verification (test_v53.V53.test_no_motion_verification) ... ok
+test_nonfinite (test_v53.V53.test_nonfinite) ... ok
+test_numpy_bool_json (test_v53.V53.test_numpy_bool_json) ... ok
+test_outside_stage (test_v53.V53.test_outside_stage) ... ok
+test_real_v52_replay (test_v53.V53.test_real_v52_replay) ... ok
+test_spread (test_v53.V53.test_spread) ... ok
+test_tf_stale (test_v53.V53.test_tf_stale) ... ok
+test_tolerance_restore_and_final_gate (test_v53.V53.test_tolerance_restore_and_final_gate) ... ok
+test_unknown (test_v53.V53.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.073s
+
+OK
