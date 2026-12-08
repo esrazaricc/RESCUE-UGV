@@ -1,0 +1,147 @@
+{
+  "prompt": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "intent": "FIND_APPROACH_REPORT",
+  "language_scores": {
+    "FIND_APPROACH_REPORT": 0.9808741211891174,
+    "FIND_REPORT": 0.015711279585957527,
+    "STOP": 0.0022060091141611338,
+    "UNSUPPORTED": 0.0012085310881957412
+  },
+  "status": "NO_SAFE_PROGRESS",
+  "steps": [
+    {
+      "step": 0,
+      "stamps_ns": {
+        "rgb": 37900000000,
+        "depth": 37900000000,
+        "lidar": 37800000000,
+        "odom": 37900000000
+      },
+      "pose": [
+        6.603262401732024e-19,
+        -1.5788796424733402e-36,
+        2.307530189662127e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999690055847168,
+        "VERIFY": 3.103791823377833e-05,
+        "APPROACH": 1.1007520443100452e-13,
+        "REPORT": 7.842614361749933e-14,
+        "STOP": 3.277918572425903e-13
+      },
+      "execution": "no_safe_candidate",
+      "odom": [
+        6.390240993863986e-19,
+        -2.0700022855510543e-36,
+        2.3012513380046703e-17,
+        -3.798112018165866e-19,
+        1.0355609243484733e-18
+      ],
+      "source": "policy_execution_not_expert",
+      "ranked_candidates": 4,
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          6.603262401732024e-19,
+          -1.5788796424733402e-36
+        ],
+        "yaw": 0.7853981633974483,
+        "delta": 0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5255670895809305,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.23163929278278383
+    },
+    {
+      "step": 1,
+      "stamps_ns": {
+        "rgb": 38200000000,
+        "depth": 38200000000,
+        "lidar": 38200000000,
+        "odom": 38200000000
+      },
+      "pose": [
+        6.289757070579934e-19,
+        -2.3050085282318276e-36,
+        2.324762541749373e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999959468841553,
+        "VERIFY": 3.999311502411729e-06,
+        "APPROACH": 8.52127850432035e-15,
+        "REPORT": 1.539258553178379e-15,
+        "STOP": 7.787850919704908e-10
+      },
+      "execution": "no_safe_candidate",
+      "odom": [
+        6.289757070579934e-19,
+        -2.3050085282318276e-36,
+        2.324762541749373e-17,
+        7.19386788713507e-19,
+        8.581484941054267e-19
+      ],
+      "source": "policy_execution_not_expert",
+      "ranked_candidates": 0
+    },
+    {
+      "step": 2,
+      "stamps_ns": {
+        "rgb": 38400000000,
+        "depth": 38400000000,
+        "lidar": 38400000000,
+        "odom": 38400000000
+      },
+      "pose": [
+        6.3796679218106615e-19,
+        -2.0951151249532463e-36,
+        2.335618961997999e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9995174407958984,
+        "VERIFY": 4.527593588932177e-08,
+        "APPROACH": 4.586942813222133e-16,
+        "REPORT": 4.300640383094259e-17,
+        "STOP": 0.0004825273936148733
+      },
+      "execution": "no_safe_candidate",
+      "odom": [
+        6.3796679218106615e-19,
+        -2.0951151249532463e-36,
+        2.335618961997999e-17,
+        2.794368473991726e-19,
+        3.562667811027261e-21
+      ],
+      "source": "policy_execution_not_expert",
+      "ranked_candidates": 0
+    }
+  ],
+  "simulation_only": true,
+  "teacher_at_runtime": false,
+  "depth_projection": "candidate only; RGB/depth registration and depth convention not independently validated",
+  "task_success_verified": false,
+  "no_raw_motor_publisher": true,
+  "device": "0",
+  "final_stationary": true
+}

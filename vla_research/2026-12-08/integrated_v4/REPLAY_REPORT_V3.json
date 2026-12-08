@@ -1,0 +1,26 @@
+{
+  "source": "VLA_BUTUNLESIK_V2_KANIT.zip mission/000_*",
+  "conditional_replay": {
+    "ok": true,
+    "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+    "unknown_fraction": 0.02576112412177986,
+    "unknown_cells": 11,
+    "nearest_unknown_m": 0.577187229255141,
+    "scan": {
+      "ok": true,
+      "valid": 328,
+      "rays": 360,
+      "invalid": 0,
+      "min_m": 2.130129098892212
+    },
+    "age_sim_s": 0.1,
+    "age_wall_s": 0.1,
+    "no_map_edit": true,
+    "path_permission": false
+  },
+  "geometry_ok_test_assumption": true,
+  "age_wall_s_test_assumption": 0.1,
+  "age_sim_s_test_assumption": 0.1,
+  "actual_motion_test": false,
+  "path_gate_unchanged": true
+}

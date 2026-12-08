@@ -1,0 +1,3 @@
+RESCUE Vision RGBD V2
+Fine-tunes the existing RGB segmentation model using the train partitions of both datasets. Validation only for checkpoint and mask threshold selection. Held-out victim_03 region is test only; old simple test is a regression check, not a new independent test. Depth is not input to the CNN: the median of valid pixels within the predicted mask estimates visual range. This is not obstacle clearance or a navigation command. No ROS or motion. Model weights remain experimental.
+Run train.py --help for arguments. Requires PyTorch, Pillow, NumPy. --smoke checks a real training batch without writing weights. Use a unique --out directory.

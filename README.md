@@ -586,3 +586,8 @@ flowchart TD
     K --> L[Stationary Sensor Verification]
     L --> M[Stage Verification]
 ```
+
+
+## RESCUE-VLA research update (2026-12-08)
+
+[Architecture, code and recorded evaluation results](vla_research/2026-12-08/README.md). Simulation-only research: V3 completed two guarded rotations; the rescue task remains incomplete. V4 recovery changes have offline tests only. The temporal policy awaits expert trajectories.

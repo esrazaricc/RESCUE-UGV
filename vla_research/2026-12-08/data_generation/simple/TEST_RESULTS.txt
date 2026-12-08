@@ -1,0 +1,12 @@
+test_decode (test_pilot.PilotTest.test_decode) ... ok
+test_empty (test_pilot.PilotTest.test_empty) ... ok
+test_mask (test_pilot.PilotTest.test_mask) ... ok
+test_world (test_pilot.PilotTest.test_world) ... ok
+test_groups (test_generate.TestGenerate.test_groups) ... ok
+test_label (test_generate.TestGenerate.test_label) ... ok
+test_worlds (test_generate.TestGenerate.test_worlds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.019s
+
+OK

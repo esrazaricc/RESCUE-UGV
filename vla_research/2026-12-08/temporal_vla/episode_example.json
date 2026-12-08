@@ -1,0 +1,39 @@
+{
+  "schema": "RESCUE_EPISODE_V1",
+  "episode_id": "REPLACE_WITH_REAL_ID",
+  "layout_id": "REPLACE_WITH_REAL_LAYOUT",
+  "split": "train",
+  "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "outcome": null,
+  "steps": [
+    {
+      "step": 0,
+      "rgb": "rgb/000000.png",
+      "depth": "depth/000000.npy",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": true,
+      "lidar": "lidar/000000.npz",
+      "odom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "odom_frame": "episode_relative",
+      "aerial": null,
+      "thermal": null,
+      "stamps_ns": {
+        "rgb": null,
+        "depth": null,
+        "lidar": null,
+        "odom": null
+      },
+      "expert_action": null,
+      "expert_approved": false,
+      "action_start_ns": null,
+      "action_end_ns": null,
+      "action_result": null
+    }
+  ]
+}

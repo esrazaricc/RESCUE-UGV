@@ -1,0 +1,117 @@
+test_box (test_temporal.Tests.test_box) ... ok
+test_causal (test_temporal.Tests.test_causal) ... ok
+test_depth (test_temporal.Tests.test_depth) ... ok
+test_empty_rejected (test_temporal.Tests.test_empty_rejected) ... ok
+test_gradient (test_temporal.Tests.test_gradient) ... ok
+test_no_history (test_temporal.Tests.test_no_history) ... ok
+test_stream (test_temporal.Tests.test_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.086s
+
+OK
+{
+  "samples": [
+    {
+      "id": "complex_002/view0",
+      "shape": [
+        1511
+      ],
+      "finite": true,
+      "accepted_boxes": 1,
+      "availability": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_shape": [
+        1,
+        1,
+        96
+      ]
+    },
+    {
+      "id": "complex_002/view1",
+      "shape": [
+        1511
+      ],
+      "finite": true,
+      "accepted_boxes": 1,
+      "availability": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_shape": [
+        1,
+        1,
+        96
+      ]
+    },
+    {
+      "id": "complex_002/view2",
+      "shape": [
+        1511
+      ],
+      "finite": true,
+      "accepted_boxes": 1,
+      "availability": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_shape": [
+        1,
+        1,
+        96
+      ]
+    },
+    {
+      "id": "complex_002/view3",
+      "shape": [
+        1511
+      ],
+      "finite": true,
+      "accepted_boxes": 0,
+      "availability": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_shape": [
+        1,
+        1,
+        96
+      ]
+    }
+  ],
+  "detector_source": "recorded comparison",
+  "policy_parameter_count": 218048,
+  "policy_trained": false,
+  "expert_labels": 0,
+  "trajectory_count": 0,
+  "policy_outputs_published": false,
+  "movement_command_sent": false,
+  "not_for_navigation": true
+}
+TEMPORAL_INPUT_PILOT_PASS NO_TRAINING NO_MOTION
+test_box (test_temporal.Tests.test_box) ... ok
+test_causal (test_temporal.Tests.test_causal) ... ok
+test_depth (test_temporal.Tests.test_depth) ... ok
+test_empty_rejected (test_temporal.Tests.test_empty_rejected) ... ok
+test_gradient (test_temporal.Tests.test_gradient) ... ok
+test_no_history (test_temporal.Tests.test_no_history) ... ok
+test_stream (test_temporal.Tests.test_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.027s
+
+OK

@@ -1,0 +1,5 @@
+RESCUE VLA — Semantic dataset generation
+Run from a new directory with existing ROS Jazzy / .venv_flir environment.
+python -m unittest -v test_pilot test_generate
+python -u generate.py --scenes 24
+24 generated static scene variants x 4 camera poses = 96 requested pairs; exact image duplicates excluded in manifest. 16/4/4 scene split. One Gazebo server at a time, isolated partition. No robot or motion commands. Ctrl+C cancels the active server and exports completed scenes. Source hash must match validated positive pilot. All geometry is synthetic, one victim mesh; not independent realistic rescue environments. Region labels derive only from mask centroid; fewer than 20 pixels marked uncertain. No action or safety labels generated, no model trained. Only raw RGB is the future model input; masks and ground truth are teacher-only. Output ~/rescue_vla_dataset_runs/<uuid>, Downloads/VLA_SEMANTIK_VERI_KANIT.zip. Copy previous output if rerunning. PASS is collection and coverage, not VLA performance.

@@ -1,0 +1,258 @@
+{
+  "thermal_three_pose_test": {
+    "scenario": "rescue_thermal_positive.sdf",
+    "victim_model_origin_world_xy_m": [
+      3.0,
+      0.0
+    ],
+    "samples": [
+      {
+        "stamp_sim_s": 262.3,
+        "robot_world_xy_m": [
+          0.0,
+          0.0
+        ],
+        "candidate_chassis_xy_m": [
+          2.79,
+          0.981
+        ],
+        "candidate_world_xy_m_offline": [
+          2.79,
+          0.981
+        ],
+        "depth_median_m": 2.43,
+        "distance_to_model_origin_m": 1.0032,
+        "person_confirmed": false
+      },
+      {
+        "stamp_sim_s": 350.9,
+        "robot_world_xy_m": [
+          0.5,
+          0.0
+        ],
+        "candidate_chassis_xy_m": [
+          2.29,
+          0.966
+        ],
+        "candidate_world_xy_m_offline": [
+          2.79,
+          0.966
+        ],
+        "depth_median_m": 1.93,
+        "distance_to_model_origin_m": 0.9886,
+        "person_confirmed": false
+      },
+      {
+        "stamp_sim_s": 399.0,
+        "robot_world_xy_m": [
+          0.0,
+          0.45
+        ],
+        "candidate_chassis_xy_m": [
+          2.789,
+          0.532
+        ],
+        "candidate_world_xy_m_offline": [
+          2.789,
+          0.982
+        ],
+        "depth_median_m": 2.429,
+        "distance_to_model_origin_m": 1.0044,
+        "person_confirmed": false
+      }
+    ],
+    "max_candidate_separation_m": 0.016,
+    "limitations": [
+      "Robot sabit duruşlara Gazebo set_pose ile taşındı.",
+      "Dünya koordinatları Gazebo robot pozu kullanılarak çevrim dışı hesaplandı.",
+      "SLAM'in hareketi izlemesi ve kazazede kimliği doğrulanmadı.",
+      "Model orijini ile tahmin edilen sıcak yüzey farklı referanslardır."
+    ]
+  },
+  "person_distance_verification_tests": {
+    "topic": "/rescue_ugv/thermal_locations",
+    "rgb_thermal_match": {
+      "stamp_sim_s": 1222.0,
+      "person_confirmed": true,
+      "person_distance_verified": true,
+      "person_distance_m": 2.84,
+      "map_xyz_m": [
+        2.789,
+        0.532,
+        0.019
+      ]
+    },
+    "rgb_detector_stopped": {
+      "stamp_sim_s": 1358.9,
+      "thermal_candidate_available": true,
+      "person_confirmed": false,
+      "person_distance_verified": false,
+      "person_distance_m": null
+    }
+  },
+  "final_integrated_localization_test": {
+    "stamp_sim_s": 2116.4,
+    "bbox": [
+      63,
+      112,
+      197,
+      140
+    ],
+    "status": "THERMAL_SURFACE_CANDIDATE",
+    "bbox_bearing_deg": 8.94,
+    "depth_median_m": 2.429,
+    "depth_spread_m": 0.29,
+    "depth_quality_ok": true,
+    "valid_fraction": 0.995,
+    "chassis_xyz_m": [
+      2.789,
+      0.532,
+      0.019
+    ],
+    "bearing_deg": 10.79,
+    "map_xyz_m": [
+      2.789,
+      0.532,
+      0.019
+    ],
+    "map_location_available": true,
+    "person_confirmed": true,
+    "lidar_evidence": {
+      "status": "CONSISTENT",
+      "sync_ms": 0.0,
+      "points_in_box": 7,
+      "matching_points": 3,
+      "robot_planar_distance_m": 3.055
+    },
+    "person_distance_verified": true,
+    "person_distance_m": 2.84
+  },
+  "lidar_sync_observation": {
+    "observation_duration_wall_s": 6,
+    "consistent": 30,
+    "no_synchronized_scan": 30,
+    "max_stamp_delta_s": 0.05,
+    "distance_tolerance_m": 0.25
+  },
+  "scenario_a_live_validation": {
+    "victim": "victim_carlos",
+    "test_type": "three stationary poses in independent Gazebo runs",
+    "ground_truth_model_origin_world_xy_m": [
+      8.5,
+      10.232792854309082
+    ],
+    "metric_note": "Planar difference from the estimated visible surface to the SDF model origin.",
+    "measurements": [
+      {
+        "pose": 1,
+        "stamp_sim_s": 1692.2,
+        "robot_world_x_y_yaw": [
+          5.2,
+          10.8,
+          0.084646
+        ],
+        "chassis_xyz_m": [
+          3.103,
+          0.036,
+          -0.117
+        ],
+        "map_xyz_m": [
+          3.103,
+          0.036,
+          -0.117
+        ],
+        "estimated_world_xy_m": [
+          8.2888,
+          11.0982
+        ],
+        "world_xy_difference_to_model_origin_m": 0.8908,
+        "person_distance_m": 3.103,
+        "depth_median_m": 2.743,
+        "depth_spread_m": 0.291,
+        "depth_sync_ms": 0.0,
+        "person_confirmed": true,
+        "person_distance_verified": true,
+        "map_location_available": true,
+        "lidar_status": "NO_LIDAR_POINTS_IN_BOX"
+      },
+      {
+        "pose": 2,
+        "stamp_sim_s": 1.3,
+        "robot_world_x_y_yaw": [
+          5.55,
+          10.8,
+          0.094632
+        ],
+        "chassis_xyz_m": [
+          2.753,
+          0.029,
+          -0.114
+        ],
+        "map_xyz_m": [
+          2.753,
+          0.029,
+          -0.114
+        ],
+        "estimated_world_xy_m": [
+          8.2879,
+          11.089
+        ],
+        "world_xy_difference_to_model_origin_m": 0.8821,
+        "person_distance_m": 2.753,
+        "depth_median_m": 2.393,
+        "depth_spread_m": 0.297,
+        "depth_sync_ms": 0.0,
+        "person_confirmed": true,
+        "person_distance_verified": true,
+        "map_location_available": true,
+        "lidar_status": "NO_SYNCHRONIZED_SCAN"
+      },
+      {
+        "pose": 3,
+        "stamp_sim_s": 0.9,
+        "robot_world_x_y_yaw": [
+          5.85,
+          11.0,
+          0.030179
+        ],
+        "chassis_xyz_m": [
+          2.451,
+          0.036,
+          -0.114
+        ],
+        "map_xyz_m": [
+          2.451,
+          0.036,
+          -0.114
+        ],
+        "estimated_world_xy_m": [
+          8.2988,
+          11.1099
+        ],
+        "world_xy_difference_to_model_origin_m": 0.8999,
+        "person_distance_m": 2.451,
+        "depth_median_m": 2.091,
+        "depth_spread_m": 0.274,
+        "depth_sync_ms": 0.0,
+        "person_confirmed": true,
+        "person_distance_verified": true,
+        "map_location_available": true,
+        "lidar_status": "NO_SYNCHRONIZED_SCAN"
+      }
+    ],
+    "initial_rejected_poses": [
+      {
+        "pose": 2,
+        "person_confirmed": true,
+        "depth_spread_m": 0.613,
+        "depth_quality_ok": false
+      },
+      {
+        "pose": 3,
+        "person_confirmed": true,
+        "depth_spread_m": 0.686,
+        "depth_quality_ok": false
+      }
+    ]
+  }
+}

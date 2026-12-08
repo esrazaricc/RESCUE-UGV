@@ -1,0 +1,32 @@
+{
+  "source": "offline_image",
+  "device": "cpu",
+  "receive_skew_ms": null,
+  "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "proposal": "TURN_RIGHT",
+  "scores": {
+    "SEARCH_REGION": 0.00995003990828991,
+    "TURN_LEFT": 0.2236473709344864,
+    "VERIFY_VICTIM": 0.024814698845148087,
+    "TURN_RIGHT": 0.48836496472358704,
+    "STOP": 0.25322291254997253
+  },
+  "no_vision_scores": {
+    "SEARCH_REGION": 0.8930158019065857,
+    "TURN_LEFT": 0.010807809419929981,
+    "VERIFY_VICTIM": 0.005964625161141157,
+    "TURN_RIGHT": 0.01384316198527813,
+    "STOP": 0.07636862993240356
+  },
+  "region_scores": {
+    "none": 3.887646926159505e-06,
+    "left": 0.12973837554454803,
+    "center": 0.8701293468475342,
+    "right": 0.0001284409809159115
+  },
+  "predicted_mask_pixels": 9803,
+  "checkpoint_sha256": "e7fb04f86a2bcae48c1a4ed2d93f79ece687fed0badcea23ac0bb7b0e57d4b0a",
+  "not_for_navigation": true,
+  "movement_command_sent": false,
+  "teacher_input_at_inference": false
+}

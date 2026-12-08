@@ -1,0 +1,5 @@
+RESCUE Mission Proposal V1 — experimental, no motion.
+Frozen victim vision encoder, predicted spatial mask features, learned character ngram text embedding, learned joint action head. Ground-truth region is only a proxy training label: none -> SEARCH_REGION; left -> TURN_LEFT; center -> VERIFY_VICTIM; right -> TURN_RIGHT. STOP is a text-contrast training label. No trajectory, range, collision, navigation, or approach labels. Do not connect to motors. 64 original train images + mirrored train only; 16 validation and 16 previously inspected test images, grouped by scene. Same dataset generator and victim mesh; not independent test. Test stop errors prohibit execution. All output actions are proposals, not validated commands.
+Reproduce: python train.py --data VLA_SEMANTIK_VERI_KANIT.zip --vision VLA_VISION_EGITIM_KANIT.zip --out NEW_RUN --device cuda --epochs 60
+Live (from rescue_ugv, ROS and .venv_flir active): python shadow.py --live --out NEW_SHADOW_DIR
+No ROS motion publisher. Offline image path verified; live capture uses existing snapshot module and has not been tested in this runtime.

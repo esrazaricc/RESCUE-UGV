@@ -1,0 +1,653 @@
+{
+  "prompt": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "intent": "FIND_APPROACH_REPORT",
+  "language_scores": {
+    "FIND_APPROACH_REPORT": 0.9808741211891174,
+    "FIND_REPORT": 0.015711279585957527,
+    "STOP": 0.0022060091141611338,
+    "UNSUPPORTED": 0.0012085310881957412
+  },
+  "status": "SAFE_ABORT",
+  "steps": [
+    {
+      "step": 0,
+      "stamps_ns": {
+        "rgb": 21600000000,
+        "depth": 21600000000,
+        "lidar": 21600000000,
+        "odom": 21600000000
+      },
+      "pose": [
+        1.416148634222839e-18,
+        1.1523634877894986e-35,
+        1.2150742060559198e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999690055847168,
+        "VERIFY": 3.103791823377833e-05,
+        "APPROACH": 1.1007520443100452e-13,
+        "REPORT": 7.842614361749933e-14,
+        "STOP": 3.277918572425903e-13
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 21600000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.3965863387281288e-18,
+        1.1286253519506263e-35,
+        1.211880459129945e-17,
+        -3.862648348404033e-19,
+        7.254107949665366e-20
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 2.046862869259201,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.577187229255141,
+          "scan": {
+            "ok": true,
+            "valid": 327,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.130129098892212
+          },
+          "age_sim_s": 0.2,
+          "age_wall_s": 0.20235380900021482,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 2.046862840652466,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 2,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              1.4187839785738304e-18,
+              1.1555660703385229e-35
+            ],
+            "yaw": -0.7853981633974483,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 2.046862869259201,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.577187229255141,
+              "scan": {
+                "ok": true,
+                "valid": 327,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.130129098892212
+              },
+              "age_sim_s": 0.2,
+              "age_wall_s": 0.2135501419998036,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            5.43759171559746e-11,
+            -4.1943964439499245e-11,
+            -0.7967199985450408
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          1.4187839785738304e-18,
+          1.1555660703385229e-35
+        ],
+        "yaw": -0.7853981633974483,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    },
+    {
+      "step": 1,
+      "stamps_ns": {
+        "rgb": 29200000000,
+        "depth": 29200000000,
+        "lidar": 29200000000,
+        "odom": 29200000000
+      },
+      "pose": [
+        5.43759171559746e-11,
+        -4.1943964439499245e-11,
+        -0.7967199985450408
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999685287475586,
+        "VERIFY": 3.149726035189815e-05,
+        "APPROACH": 1.0724138455519769e-13,
+        "REPORT": 7.570455899533549e-14,
+        "STOP": 3.0529723714367574e-13
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 29200000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        5.43759171559746e-11,
+        -4.1943964439499245e-11,
+        -0.7967199985450408,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 2.004975237375259,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.5771872292185696,
+          "scan": {
+            "ok": true,
+            "valid": 328,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.1300735473632812
+          },
+          "age_sim_s": 0.139,
+          "age_wall_s": 0.11042097099971215,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 2.0049753189086914,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 1,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              5.43759171559746e-11,
+              -4.1943964439499245e-11
+            ],
+            "yaw": -1.582118161942489,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 2.004975237375259,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.5771872292185696,
+              "scan": {
+                "ok": true,
+                "valid": 328,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.1300735473632812
+              },
+              "age_sim_s": 0.139,
+              "age_wall_s": 0.12994164099973204,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            8.105275501153811e-11,
+            -2.554037063727796e-11,
+            -1.587679997279769
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          5.43759171559746e-11,
+          -4.1943964439499245e-11
+        ],
+        "yaw": -1.582118161942489,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    },
+    {
+      "step": 2,
+      "stamps_ns": {
+        "rgb": 36600000000,
+        "depth": 36600000000,
+        "lidar": 36600000000,
+        "odom": 36600000000
+      },
+      "pose": [
+        8.105275501153811e-11,
+        -2.554037063727796e-11,
+        -1.587679997279769
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999680519104004,
+        "VERIFY": 3.1963423680281267e-05,
+        "APPROACH": 1.0447991484561353e-13,
+        "REPORT": 7.30772931859143e-14,
+        "STOP": 2.8434681909397796e-13
+      },
+      "execution": "aborted_before_verified_completion",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 36600000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        8.105275501153811e-11,
+        -2.554037063727796e-11,
+        -1.5876799972797697,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9989234755217837,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.5771872291878724,
+          "scan": {
+            "ok": true,
+            "valid": 328,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.1298534870147705
+          },
+          "age_sim_s": 0.133,
+          "age_wall_s": 0.1301229269997748,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 1.998923420906067,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 1,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              8.105275501153811e-11,
+              -2.554037063727796e-11
+            ],
+            "yaw": -2.3730781606772173,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "pending",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9989234755217837,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.5771872291878724,
+              "scan": {
+                "ok": true,
+                "valid": 328,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.1298534870147705
+              },
+              "age_sim_s": 0.133,
+              "age_wall_s": 0.14280218699968827,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          }
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          8.105275501153811e-11,
+          -2.554037063727796e-11
+        ],
+        "yaw": -2.3730781606772173,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    }
+  ],
+  "simulation_only": true,
+  "teacher_at_runtime": false,
+  "depth_projection": "candidate only; RGB/depth registration and depth convention not independently validated",
+  "task_success_verified": false,
+  "no_raw_motor_publisher": true,
+  "device": "0",
+  "startup_wait": "GRAPH /cmd_vel_smoothed",
+  "error": "RuntimeError('STALE global wall=3.107s sim=1.032s')",
+  "final_stationary": true
+}

@@ -1,0 +1,296 @@
+{
+  "prompt": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "intent": "FIND_APPROACH_REPORT",
+  "language_scores": {
+    "FIND_APPROACH_REPORT": 0.9808741211891174,
+    "FIND_REPORT": 0.015711279585957527,
+    "STOP": 0.0022060091141611338,
+    "UNSUPPORTED": 0.0012085310881957412
+  },
+  "status": "SAFE_ABORT",
+  "steps": [
+    {
+      "step": 0,
+      "stamps_ns": {
+        "rgb": 25700000000,
+        "depth": 25700000000,
+        "lidar": 25600000000,
+        "odom": 25700000000
+      },
+      "pose": [
+        1.4310504504043173e-18,
+        1.1622108500922061e-35,
+        1.4197632102336296e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999690055847168,
+        "VERIFY": 3.103791823377833e-05,
+        "APPROACH": 1.1007520443100452e-13,
+        "REPORT": 7.842614361749933e-14,
+        "STOP": 3.277918572425903e-13
+      },
+      "execution": "no_safe_candidate",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 25700000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.4344179515768106e-18,
+        1.1669622058097792e-35,
+        1.4109306620299652e-17,
+        -2.5388482718318325e-19,
+        5.9638710532876e-19
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 2.046862869259201,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 2.046862840652466,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 2,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              1.4310504504043173e-18,
+              1.1622108500922061e-35
+            ],
+            "yaw": -0.7853981633974483,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "spin_footprint_gate",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 2.046862869259201,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            }
+          }
+        },
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              1.4310504504043173e-18,
+              1.1622108500922061e-35
+            ],
+            "yaw": 0.7853981633974483,
+            "delta": 0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "spin_footprint_gate",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 2.046862869259201,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            }
+          }
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          1.4310504504043173e-18,
+          1.1622108500922061e-35
+        ],
+        "yaw": 0.7853981633974483,
+        "delta": 0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    },
+    {
+      "step": 1,
+      "stamps_ns": {
+        "rgb": 26700000000,
+        "depth": 26700000000,
+        "lidar": 26600000000,
+        "odom": 26700000000
+      },
+      "pose": [
+        1.313954674977851e-18,
+        9.909202646674031e-36,
+        1.4903355867014405e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999959468841553,
+        "VERIFY": 3.999311502411729e-06,
+        "APPROACH": 8.52127850432035e-15,
+        "REPORT": 1.539258553178379e-15,
+        "STOP": 7.787850919704908e-10
+      },
+      "execution": "pending",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 26700000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.341209647008536e-18,
+        1.0314678963794735e-35,
+        1.48452708597675e-17,
+        -4.0419944079590277e-19,
+        2.6043182732405973e-19
+      ],
+      "source": "policy_execution_not_expert"
+    }
+  ],
+  "simulation_only": true,
+  "teacher_at_runtime": false,
+  "depth_projection": "candidate only; RGB/depth registration and depth convention not independently validated",
+  "task_success_verified": false,
+  "no_raw_motor_publisher": true,
+  "device": "0",
+  "startup_wait": "STALE rgb",
+  "error": "RuntimeError('STALE global')",
+  "final_stationary": true
+}

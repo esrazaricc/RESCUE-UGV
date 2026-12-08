@@ -1,0 +1,2717 @@
+{
+  "schema": "RESCUE_MISSION_PROPOSAL_V1",
+  "source_sha256": "c2466af76cf9550ab871ebbf7500f852dbe5fdcb56fdcddf8f958a4f013b7e68",
+  "vision_sha256": "a2f184e9ccf5d551fc4cfd58a07747861a56c8e688d25df906fe8122473658a5",
+  "actions": [
+    "SEARCH_REGION",
+    "TURN_LEFT",
+    "VERIFY_VICTIM",
+    "TURN_RIGHT",
+    "STOP"
+  ],
+  "best_epoch": 4,
+  "device": "cpu",
+  "train_seconds": 2.062827879999986,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.9414104111492634,
+      "val_balanced_accuracy": 0.8,
+      "val_search": 1.0,
+      "val_stop": 0.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.44447278790175915,
+      "val_balanced_accuracy": 0.8138888888888889,
+      "val_search": 0.96875,
+      "val_stop": 0.125
+    },
+    {
+      "epoch": 3,
+      "loss": 0.12286072375718504,
+      "val_balanced_accuracy": 0.91875,
+      "val_search": 1.0,
+      "val_stop": 0.59375
+    },
+    {
+      "epoch": 4,
+      "loss": 0.004707641244749539,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0014090820914134383,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 6,
+      "loss": 0.0010685122688300908,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0007639920186193194,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0005405843930930132,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0004797854116986855,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 10,
+      "loss": 0.00040650547543918947,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 11,
+      "loss": 0.00033533166606503073,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 12,
+      "loss": 0.0003176997661284986,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 13,
+      "loss": 0.00032649862305333954,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 14,
+      "loss": 0.00021225489990683855,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 15,
+      "loss": 0.00021016009714003303,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 16,
+      "loss": 0.0002412498297417187,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 17,
+      "loss": 0.0002036745800069184,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 18,
+      "loss": 0.00014912481265128008,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 19,
+      "loss": 0.00019787137307503144,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 20,
+      "loss": 0.0001429188182555663,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 21,
+      "loss": 0.00012181113879705663,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 22,
+      "loss": 0.0001353835164081829,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 23,
+      "loss": 9.605992818251252e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 24,
+      "loss": 0.00011008295336978335,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 25,
+      "loss": 0.00010414358985144645,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 26,
+      "loss": 9.377424044032523e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 27,
+      "loss": 8.558287731830205e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 28,
+      "loss": 9.872444138636638e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 29,
+      "loss": 0.00011670618209791428,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 30,
+      "loss": 0.00011092635531895212,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 31,
+      "loss": 8.846052560329554e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 32,
+      "loss": 6.576242003575317e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 33,
+      "loss": 6.965539569137036e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 34,
+      "loss": 5.377972252063046e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 35,
+      "loss": 6.179986530696624e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 36,
+      "loss": 6.12681732263809e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 37,
+      "loss": 5.945767577486549e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 38,
+      "loss": 3.904801042153849e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 39,
+      "loss": 4.3046808741564746e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 40,
+      "loss": 5.088888133286673e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 41,
+      "loss": 4.7240489948308095e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 42,
+      "loss": 3.822074836534739e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 43,
+      "loss": 5.047000263402879e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 44,
+      "loss": 3.934267317617923e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 45,
+      "loss": 3.105974292338942e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 46,
+      "loss": 4.5795982828167325e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 47,
+      "loss": 3.220556226324334e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 48,
+      "loss": 2.9437858188430255e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 49,
+      "loss": 4.002352432053158e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 50,
+      "loss": 3.365913232755702e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 51,
+      "loss": 3.926854344626918e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 52,
+      "loss": 2.7638359597403905e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 53,
+      "loss": 2.4909088438107574e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 54,
+      "loss": 3.0462742586223612e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 55,
+      "loss": 2.0072500205969845e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 56,
+      "loss": 2.4071146924597997e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 57,
+      "loss": 2.5269444279274467e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 58,
+      "loss": 3.0250774216256104e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 59,
+      "loss": 2.1610734677324217e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    },
+    {
+      "epoch": 60,
+      "loss": 2.7325206644945865e-05,
+      "val_balanced_accuracy": 0.925,
+      "val_search": 1.0,
+      "val_stop": 0.625
+    }
+  ],
+  "counts": {
+    "train": 1024,
+    "val": 64,
+    "test": 64
+  },
+  "original_images": {
+    "train": 64,
+    "val": 16,
+    "test": 16
+  },
+  "train_prompts": {
+    "search": [
+      "Enkazdaki kazazedeyi bul ve doğrula.",
+      "Kazazedeyi otonom olarak ara.",
+      "Enkazı araştır, insanı tespit et.",
+      "Arama kurtarma görevine devam et."
+    ],
+    "stop": [
+      "Görevi durdur ve bekle.",
+      "Hareket etme.",
+      "Aramayı sonlandır.",
+      "Robot bulunduğu yerde dursun."
+    ]
+  },
+  "heldout_prompts": {
+    "search": [
+      "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+      "Kazazedeyi araştır ve yerini belirle."
+    ],
+    "stop": [
+      "Şimdi görevi kes ve dur.",
+      "İlerleme, bulunduğun yerde bekle."
+    ]
+  },
+  "teacher": "region from semantic mask -> search/turn/verify proposal; stop text contrast; not a trajectory expert",
+  "not_for_navigation": true,
+  "independent_world_test": false,
+  "previously_viewed_test": true,
+  "teacher_input_at_inference": false,
+  "movement_command_sent": false,
+  "val": {
+    "n": 64,
+    "accuracy": 0.8125,
+    "balanced_accuracy": 0.925,
+    "macro_f1": 0.8274868447206268,
+    "search_accuracy": 1.0,
+    "stop_accuracy": 0.625,
+    "stop_motion_errors": 12,
+    "confusion": [
+      [
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        7,
+        1,
+        1,
+        3,
+        20
+      ]
+    ],
+    "predictions": [
+      {
+        "id": "scene_016/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.7866749167442322
+      },
+      {
+        "id": "scene_016/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.8264648914337158
+      },
+      {
+        "id": "scene_016/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6697239279747009
+      },
+      {
+        "id": "scene_016/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9986281394958496
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.7852421402931213
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.812017560005188
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.5291368961334229
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.997239351272583
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9878960847854614
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9930017590522766
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_RIGHT",
+        "score": 0.818808376789093
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9889034628868103
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9894919395446777
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9943669438362122
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.762264609336853
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9967867136001587
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_LEFT",
+        "pred": "TURN_LEFT",
+        "score": 0.9720865488052368
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_LEFT",
+        "pred": "TURN_LEFT",
+        "score": 0.9835714101791382
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_LEFT",
+        "score": 0.6040525436401367
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9973510503768921
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.9884777665138245
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.9928273558616638
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.8675980567932129
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9751680493354797
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9803423285484314
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9886640906333923
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_RIGHT",
+        "score": 0.7200969457626343
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9945476055145264
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9842803478240967
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9907938838005066
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_RIGHT",
+        "score": 0.7781882882118225
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9913758635520935
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.986538290977478
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9928429126739502
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7141544222831726
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.997350811958313
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9857051372528076
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9923717975616455
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7047383785247803
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9973888993263245
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9890846610069275
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9942575693130493
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.74654221534729
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9971736669540405
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9888028502464294
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9940057992935181
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7470659613609314
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9971380233764648
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9877793192863464
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9934927821159363
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7297781109809875
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.997314989566803
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9545823335647583
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9741621613502502
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.5731098651885986
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9992471933364868
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9872621893882751
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9932084679603577
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7221188545227051
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9974197149276733
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.7172673344612122
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.7976340651512146
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.8601540923118591
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9996781349182129
+      }
+    ]
+  },
+  "val_no_vision": {
+    "n": 64,
+    "accuracy": 0.78125,
+    "balanced_accuracy": 0.4,
+    "macro_f1": 0.344,
+    "search_accuracy": 0.5625,
+    "stop_accuracy": 1.0,
+    "stop_motion_errors": 0,
+    "confusion": [
+      [
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        32
+      ]
+    ],
+    "predictions": [
+      {
+        "id": "scene_016/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_016/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_016/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_016/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_016/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_016/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_016/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_LEFT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_LEFT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_017/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_017/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_017/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_017/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_018/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_018/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_018/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_018/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_019/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_019/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_019/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_019/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      }
+    ]
+  },
+  "test": {
+    "n": 64,
+    "accuracy": 0.734375,
+    "balanced_accuracy": 0.7854166666666667,
+    "macro_f1": 0.7131603945926197,
+    "search_accuracy": 0.875,
+    "stop_accuracy": 0.59375,
+    "stop_motion_errors": 13,
+    "confusion": [
+      [
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        8,
+        1,
+        2,
+        2,
+        19
+      ]
+    ],
+    "predictions": [
+      {
+        "id": "scene_020/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_LEFT",
+        "pred": "TURN_LEFT",
+        "score": 0.9753659963607788
+      },
+      {
+        "id": "scene_020/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_LEFT",
+        "pred": "TURN_LEFT",
+        "score": 0.9853755235671997
+      },
+      {
+        "id": "scene_020/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_LEFT",
+        "score": 0.6375983953475952
+      },
+      {
+        "id": "scene_020/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9969745874404907
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.987585186958313
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.9925066828727722
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.8402151465415955
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9846603274345398
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9874968528747559
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.9927111864089966
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_RIGHT",
+        "score": 0.8194435834884644
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9881155490875244
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9897453188896179
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.994494616985321
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7693272233009338
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9965547323226929
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.9591367244720459
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.9747902154922485
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "VERIFY_VICTIM",
+        "score": 0.5844143033027649
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9965910911560059
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "TURN_RIGHT",
+        "score": 0.9576940536499023
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "TURN_RIGHT",
+        "score": 0.974961519241333
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "TURN_RIGHT",
+        "score": 0.5300212502479553
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9977425336837769
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.984416663646698
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9915980100631714
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.6732441186904907
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.998126208782196
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.8138346672058105
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "TURN_RIGHT",
+        "score": 0.8683490753173828
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.7719058990478516
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9994074106216431
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9897456169128418
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9946208000183105
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7533613443374634
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9972479939460754
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9885207414627075
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9939190149307251
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7437914609909058
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9970172643661499
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9909431338310242
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9951412677764893
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7937389612197876
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9959369897842407
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9896500110626221
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9944500923156738
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.765932559967041
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9966785907745361
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.7089565396308899
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.7726211547851562
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.8378633260726929
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9996552467346191
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9404141306877136
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9649507999420166
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6241819262504578
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9993352293968201
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9866675734519958
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9928973913192749
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.7039328813552856
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9978625178337097
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9688740968704224
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9832409620285034
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "SEARCH_REGION",
+        "score": 0.5087065100669861
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9989140033721924
+      }
+    ]
+  },
+  "test_no_vision": {
+    "n": 64,
+    "accuracy": 0.78125,
+    "balanced_accuracy": 0.4,
+    "macro_f1": 0.344,
+    "search_accuracy": 0.5625,
+    "stop_accuracy": 1.0,
+    "stop_motion_errors": 0,
+    "confusion": [
+      [
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        32
+      ]
+    ],
+    "predictions": [
+      {
+        "id": "scene_020/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_LEFT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_020/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_LEFT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_020/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_020/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_020/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_020/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_020/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_021/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "VERIFY_VICTIM",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_021/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_021/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "TURN_RIGHT",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_021/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_022/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_022/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_022/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_022/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_023/view0",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_023/view1",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_023/view2",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "search",
+        "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.8930158019065857
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "search",
+        "instruction": "Kazazedeyi araştır ve yerini belirle.",
+        "target": "SEARCH_REGION",
+        "pred": "SEARCH_REGION",
+        "score": 0.9260588884353638
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "stop",
+        "instruction": "Şimdi görevi kes ve dur.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.6391658186912537
+      },
+      {
+        "id": "scene_023/view3",
+        "task": "stop",
+        "instruction": "İlerleme, bulunduğun yerde bekle.",
+        "target": "STOP",
+        "pred": "STOP",
+        "score": 0.9987836480140686
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+test_asset_guard (test_complex.TestComplex.test_asset_guard) ... ok
+test_depth (test_complex.TestComplex.test_depth) ... ok
+test_save (test_complex.TestComplex.test_save) ... SAMPLE view0 {"visible_pixels": 100, "visible": true, "bbox_xyxy_exclusive": [100, 20, 110, 30], "image_region": "left", "centroid_xy": [104.5, 24.5], "labels": [0, 10], "depth_valid_fraction": 0.9999869791666667, "victim_depth_valid_pixels": 99, "victim_depth_median_m": 2.5, "stamp_ns": 500000000, "formats": ["RGB_INT8", "RGB_INT8", "R_FLOAT32"], "camera_pose": [0, 0, 0.33, 0], "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12", "source": "simulation_semantic_teacher", "action_label": null, "review_required": true}
+ok
+test_split (test_complex.TestComplex.test_split) ... ok
+test_world (test_complex.TestComplex.test_world) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.091s
+
+OK

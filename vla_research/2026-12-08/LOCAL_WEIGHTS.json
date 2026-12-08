@@ -1,0 +1,32 @@
+[
+  {
+    "source": "RESCUE_VLA_BUTUNLESIK_V4.zip",
+    "member": "arzu_best.pt",
+    "destination": "integrated_v4/arzu_best.pt",
+    "sha256": "ccb75cb66af0bf9c45e78f397c8cc3097da52a344de0a76b665298fd2e4fc06b"
+  },
+  {
+    "source": "RESCUE_TEMPORAL_VLA_V1.zip",
+    "member": "victim_vision.pt",
+    "destination": "temporal_vla/victim_vision.pt",
+    "sha256": "247477d308bec329f0d7dde9ca2eced08d16107e77233d4330173cbc83465906"
+  },
+  {
+    "source": "RESCUE_TEMPORAL_VLA_V1.zip",
+    "member": "arzu_best.pt",
+    "destination": "temporal_vla/arzu_best.pt",
+    "sha256": "ccb75cb66af0bf9c45e78f397c8cc3097da52a344de0a76b665298fd2e4fc06b"
+  },
+  {
+    "source": "RESCUE_VLA_ALGI_KARSILASTIRMA.zip",
+    "member": "arzu_best.pt",
+    "destination": "perception_benchmark/arzu_best.pt",
+    "sha256": "ccb75cb66af0bf9c45e78f397c8cc3097da52a344de0a76b665298fd2e4fc06b"
+  },
+  {
+    "source": "RESCUE_VLA_MISSION_PROPOSAL_V1.zip",
+    "member": "mission_proposal.pt",
+    "destination": "mission_proposal/mission_proposal.pt",
+    "sha256": "e7fb04f86a2bcae48c1a4ed2d93f79ece687fed0badcea23ac0bb7b0e57d4b0a"
+  }
+]
