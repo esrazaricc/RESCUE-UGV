@@ -1,0 +1,13 @@
+test_ablation (test_next.Tests.test_ablation) ... ok
+test_checkpoint (test_next.Tests.test_checkpoint) ... ok
+test_gradient (test_next.Tests.test_gradient) ... ok
+test_lidar (test_next.Tests.test_lidar) ... ok
+test_no_data (test_next.Tests.test_no_data) ... ok
+test_real_capture (test_next.Tests.test_real_capture) ... ok
+test_recurrent_equivalence (test_next.Tests.test_recurrent_equivalence) ... ok
+test_thermal (test_next.Tests.test_thermal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.141s
+
+OK

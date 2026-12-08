@@ -1,0 +1,68 @@
+{
+  "evaluation_only": true,
+  "task_success_verified": false,
+  "reason": "Candidate compared to model origins after mission; not verified visibility, exact surface distance or collision-free success",
+  "motion_audit": {
+    "estimated_world_from_odom": [
+      -12.769999999980788,
+      -1.1900000000066067,
+      2.2983736069965492
+    ],
+    "gazebo_final_world": [
+      -12.7705,
+      -1.19014,
+      -2.61935
+    ],
+    "position_difference_m": 0.000519230216148905,
+    "yaw_difference_deg": 78.2351925072458,
+    "physical_displacement_m": 0.0005192301994304831,
+    "physical_yaw_change_deg": -150.07770006759216,
+    "reference": "SDF initial pose, initial and final measured odometry, post-run Gazebo pose; not synchronized; evaluation only"
+  },
+  "estimated_world_xy": [
+    -14.695288285136922,
+    -1.9440405954165798
+  ],
+  "robot_final_world_xy": [
+    -12.7705,
+    -1.19014
+  ],
+  "nearest": {
+    "name": "victim_02",
+    "model_origin_xy": [
+      -11.782912254333496,
+      -10.227700233459473
+    ],
+    "estimate_error_to_model_origin_m": 8.780714728525192,
+    "robot_distance_to_model_origin_m": 9.091359883361713
+  },
+  "all_victims": [
+    {
+      "name": "victim_01",
+      "model_origin_xy": [
+        9.526700019836426,
+        -11.57390308380127
+      ],
+      "estimate_error_to_model_origin_m": 26.066050122553364,
+      "robot_distance_to_model_origin_m": 24.59649699662754
+    },
+    {
+      "name": "victim_02",
+      "model_origin_xy": [
+        -11.782912254333496,
+        -10.227700233459473
+      ],
+      "estimate_error_to_model_origin_m": 8.780714728525192,
+      "robot_distance_to_model_origin_m": 9.091359883361713
+    },
+    {
+      "name": "victim_03",
+      "model_origin_xy": [
+        -8.573929786682129,
+        9.787798881530762
+      ],
+      "estimate_error_to_model_origin_m": 13.232803458808899,
+      "robot_distance_to_model_origin_m": 11.752716436719286
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "complex_016_view0.png",
+    "semantic_visible": true,
+    "semantic_pixels": 841,
+    "source": "complex_016/view0"
+  },
+  {
+    "file": "complex_016_view1.png",
+    "semantic_visible": true,
+    "semantic_pixels": 809,
+    "source": "complex_016/view1"
+  },
+  {
+    "file": "complex_016_view3.png",
+    "semantic_visible": false,
+    "semantic_pixels": 0,
+    "source": "complex_016/view3"
+  },
+  {
+    "file": "complex_017_view0.png",
+    "semantic_visible": false,
+    "semantic_pixels": 0,
+    "source": "complex_017/view0"
+  }
+]

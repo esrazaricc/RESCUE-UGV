@@ -591,3 +591,8 @@ flowchart TD
 ## RESCUE-VLA research update (2026-12-08)
 
 [Architecture, code and recorded evaluation results](vla_research/2026-12-08/README.md). Simulation-only research: V3 completed two guarded rotations; the rescue task remains incomplete. V4 recovery changes have offline tests only. The temporal policy awaits expert trajectories.
+
+
+## Edge AI and Temporal VLA research (2026-12-08)
+
+[Gemstone O1, temporal model, expert trajectories and geometry audit](vla_research/2026-12-08-edge-temporal/README.md). On-board RGB and multimodal inference verified; large-world safe route and trained temporal action policy remain open.

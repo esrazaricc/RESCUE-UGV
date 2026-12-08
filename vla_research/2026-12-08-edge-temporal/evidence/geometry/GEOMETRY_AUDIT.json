@@ -1,0 +1,2032 @@
+{
+  "mode": "diagnostic_only_no_motion",
+  "source_sha256": "30cf7c4de6d484677bc035ee7b6a65375b7046323658b0ffa6e5ab7391bf46b5",
+  "margin_m": 1.15,
+  "start_and_victims": {
+    "start_world_pose": [
+      -12.77,
+      -1.19,
+      0.0,
+      0.21
+    ],
+    "victims": {
+      "victim_01": [
+        9.526700019836426,
+        -11.57390308380127
+      ],
+      "victim_02": [
+        -11.782912254333496,
+        -10.227700233459473
+      ],
+      "victim_03": [
+        -8.573929786682129,
+        9.787798881530762
+      ]
+    },
+    "collision_counts": {
+      "plane": 1,
+      "mesh": 28,
+      "box": 33
+    },
+    "unique_meshes": 21,
+    "grid_resolution_m": 0.1,
+    "margin_m": 1.15,
+    "height_slab_m": [
+      0.025,
+      0.7
+    ]
+  },
+  "original_projection": {
+    "start_clearance_m": 1.9235384061671343,
+    "safe_components": 18,
+    "safe_cells": 19598,
+    "reachable_cells": 2477,
+    "victims": {
+      "victim_01": {
+        "min_reachable_origin_distance_m": 14.752228226634701,
+        "safe_ring_cells": 58,
+        "reachable_ring_cells": 0,
+        "valid_observation_cells": 31,
+        "reachable_observation_cells": 0,
+        "maximin_clearance_to_ring_m_diagnostic_only": 0.5,
+        "bottleneck_sample_world_xy": [
+          [
+            -9.8,
+            -1.230887994170189
+          ],
+          [
+            -9.2,
+            -1.1308879941701875
+          ],
+          [
+            -5.399999999999999,
+            -0.030887994170187838
+          ],
+          [
+            -5.299999999999999,
+            0.5691120058298118
+          ],
+          [
+            -4.899999999999999,
+            0.9691120058298104
+          ],
+          [
+            -4.199999999999999,
+            1.269112005829811
+          ],
+          [
+            -3.3999999999999986,
+            1.3691120058298125
+          ],
+          [
+            -2.799999999999999,
+            1.6691120058298132
+          ],
+          [
+            -1.8999999999999986,
+            1.769112005829811
+          ],
+          [
+            0.40000000000000036,
+            1.269112005829811
+          ],
+          [
+            1.0,
+            0.8691120058298125
+          ],
+          [
+            1.4000000000000021,
+            0.8691120058298125
+          ],
+          [
+            2.6000000000000014,
+            0.6691120058298115
+          ],
+          [
+            5.200000000000003,
+            -2.930887994170188
+          ],
+          [
+            5.600000000000001,
+            -3.530887994170188
+          ],
+          [
+            6.600000000000001,
+            -3.930887994170188
+          ],
+          [
+            7.400000000000002,
+            -4.230887994170189
+          ],
+          [
+            8.3,
+            -4.6308879941701875
+          ],
+          [
+            8.8,
+            -8.730887994170189
+          ]
+        ]
+      },
+      "victim_02": {
+        "min_reachable_origin_distance_m": 4.418129313821844,
+        "safe_ring_cells": 119,
+        "reachable_ring_cells": 0,
+        "valid_observation_cells": 92,
+        "reachable_observation_cells": 0,
+        "maximin_clearance_to_ring_m_diagnostic_only": 0.5,
+        "bottleneck_sample_world_xy": [
+          [
+            -9.8,
+            -1.230887994170189
+          ],
+          [
+            -5.399999999999999,
+            -0.030887994170187838
+          ],
+          [
+            -4.899999999999999,
+            0.9691120058298104
+          ],
+          [
+            -3.3999999999999986,
+            1.3691120058298125
+          ],
+          [
+            -1.8999999999999986,
+            1.769112005829811
+          ],
+          [
+            1.0,
+            0.8691120058298125
+          ],
+          [
+            2.6000000000000014,
+            0.6691120058298115
+          ],
+          [
+            4.5,
+            -2.430887994170188
+          ],
+          [
+            4.5,
+            -3.230887994170189
+          ],
+          [
+            4.5,
+            -4.030887994170188
+          ],
+          [
+            4.5,
+            -4.8308879941701885
+          ],
+          [
+            3.6999999999999993,
+            -5.530887994170188
+          ],
+          [
+            2.900000000000002,
+            -5.530887994170188
+          ],
+          [
+            2.1000000000000014,
+            -5.530887994170188
+          ],
+          [
+            1.8000000000000007,
+            -6.630887994170189
+          ],
+          [
+            1.6000000000000014,
+            -9.330887994170189
+          ],
+          [
+            1.5,
+            -10.330887994170189
+          ],
+          [
+            0.40000000000000036,
+            -10.630887994170187
+          ],
+          [
+            -0.7999999999999989,
+            -11.130887994170187
+          ]
+        ]
+      },
+      "victim_03": {
+        "min_reachable_origin_distance_m": 10.40354559991025,
+        "safe_ring_cells": 139,
+        "reachable_ring_cells": 0,
+        "valid_observation_cells": 124,
+        "reachable_observation_cells": 0,
+        "maximin_clearance_to_ring_m_diagnostic_only": 0.5,
+        "bottleneck_sample_world_xy": [
+          [
+            -9.8,
+            -1.230887994170189
+          ],
+          [
+            -9.2,
+            -1.1308879941701875
+          ],
+          [
+            -5.399999999999999,
+            -0.030887994170187838
+          ],
+          [
+            -5.299999999999999,
+            0.5691120058298118
+          ],
+          [
+            -4.899999999999999,
+            0.9691120058298104
+          ],
+          [
+            -4.199999999999999,
+            1.269112005829811
+          ],
+          [
+            -3.3999999999999986,
+            1.3691120058298125
+          ],
+          [
+            -2.799999999999999,
+            1.6691120058298132
+          ],
+          [
+            -1.8999999999999986,
+            1.769112005829811
+          ],
+          [
+            -1.799999999999999,
+            2.569112005829812
+          ],
+          [
+            -1.799999999999999,
+            2.9691120058298104
+          ],
+          [
+            -1.799999999999999,
+            3.3691120058298125
+          ],
+          [
+            -1.799999999999999,
+            3.769112005829811
+          ],
+          [
+            -2.0999999999999996,
+            9.969112005829814
+          ],
+          [
+            -2.6999999999999993,
+            10.069112005829812
+          ],
+          [
+            -3.0999999999999996,
+            10.069112005829812
+          ],
+          [
+            -3.5,
+            10.069112005829812
+          ],
+          [
+            -4.299999999999999,
+            10.069112005829812
+          ],
+          [
+            -4.699999999999999,
+            10.069112005829812
+          ],
+          [
+            -5.1,
+            10.069112005829812
+          ]
+        ]
+      }
+    }
+  },
+  "height_clipped_projection_experimental": {
+    "start_clearance_m": 1.9235384061671343,
+    "safe_components": 17,
+    "safe_cells": 19688,
+    "reachable_cells": 2471,
+    "victims": {
+      "victim_01": {
+        "min_reachable_origin_distance_m": 14.787387892005937,
+        "safe_ring_cells": 70,
+        "reachable_ring_cells": 0,
+        "valid_observation_cells": 38,
+        "reachable_observation_cells": 0,
+        "maximin_clearance_to_ring_m_diagnostic_only": 0.5,
+        "bottleneck_sample_world_xy": [
+          [
+            -9.8,
+            -1.230887994170189
+          ],
+          [
+            -9.2,
+            -1.1308879941701875
+          ],
+          [
+            -5.399999999999999,
+            0.0691120058298118
+          ],
+          [
+            -5.199999999999999,
+            0.6691120058298115
+          ],
+          [
+            -4.699999999999999,
+            1.0691120058298118
+          ],
+          [
+            -4.1,
+            1.269112005829811
+          ],
+          [
+            -3.299999999999999,
+            1.4691120058298104
+          ],
+          [
+            -2.5,
+            1.769112005829811
+          ],
+          [
+            -1.799999999999999,
+            1.769112005829811
+          ],
+          [
+            0.5,
+            1.1691120058298132
+          ],
+          [
+            1.1000000000000014,
+            0.8691120058298125
+          ],
+          [
+            1.5,
+            0.8691120058298125
+          ],
+          [
+            2.900000000000002,
+            0.5691120058298118
+          ],
+          [
+            5.300000000000001,
+            -3.3308879941701885
+          ],
+          [
+            6.100000000000001,
+            -3.730887994170189
+          ],
+          [
+            6.700000000000003,
+            -8.730887994170189
+          ],
+          [
+            7.100000000000001,
+            -9.330887994170189
+          ]
+        ]
+      },
+      "victim_02": {
+        "min_reachable_origin_distance_m": 4.451096687997329,
+        "safe_ring_cells": 119,
+        "reachable_ring_cells": 0,
+        "valid_observation_cells": 92,
+        "reachable_observation_cells": 0,
+        "maximin_clearance_to_ring_m_diagnostic_only": 0.5,
+        "bottleneck_sample_world_xy": [
+          [
+            -9.8,
+            -1.230887994170189
+          ],
+          [
+            -5.399999999999999,
+            0.0691120058298118
+          ],
+          [
+            -4.699999999999999,
+            1.0691120058298118
+          ],
+          [
+            -3.299999999999999,
+            1.4691120058298104
+          ],
+          [
+            -1.799999999999999,
+            1.769112005829811
+          ],
+          [
+            1.1000000000000014,
+            0.8691120058298125
+          ],
+          [
+            2.900000000000002,
+            0.5691120058298118
+          ],
+          [
+            4.5,
+            -2.6308879941701875
+          ],
+          [
+            4.5,
+            -3.430887994170188
+          ],
+          [
+            4.5,
+            -4.230887994170189
+          ],
+          [
+            4.5,
+            -5.030887994170188
+          ],
+          [
+            3.5,
+            -5.530887994170188
+          ],
+          [
+            2.6999999999999993,
+            -5.530887994170188
+          ],
+          [
+            2.0,
+            -5.6308879941701875
+          ],
+          [
+            1.8000000000000007,
+            -6.8308879941701885
+          ],
+          [
+            1.6000000000000014,
+            -9.430887994170188
+          ],
+          [
+            1.4000000000000021,
+            -10.430887994170188
+          ],
+          [
+            0.3000000000000007,
+            -10.730887994170189
+          ],
+          [
+            -1.0999999999999996,
+            -11.230887994170189
+          ]
+        ]
+      },
+      "victim_03": {
+        "min_reachable_origin_distance_m": 10.40354559991025,
+        "safe_ring_cells": 139,
+        "reachable_ring_cells": 0,
+        "valid_observation_cells": 124,
+        "reachable_observation_cells": 0,
+        "maximin_clearance_to_ring_m_diagnostic_only": 0.5,
+        "bottleneck_sample_world_xy": [
+          [
+            -9.8,
+            -1.230887994170189
+          ],
+          [
+            -9.2,
+            -1.1308879941701875
+          ],
+          [
+            -5.399999999999999,
+            0.0691120058298118
+          ],
+          [
+            -5.199999999999999,
+            0.6691120058298115
+          ],
+          [
+            -4.699999999999999,
+            1.0691120058298118
+          ],
+          [
+            -4.1,
+            1.269112005829811
+          ],
+          [
+            -3.299999999999999,
+            1.4691120058298104
+          ],
+          [
+            -2.5,
+            1.769112005829811
+          ],
+          [
+            -1.799999999999999,
+            1.769112005829811
+          ],
+          [
+            -1.799999999999999,
+            2.6691120058298132
+          ],
+          [
+            -1.799999999999999,
+            3.069112005829812
+          ],
+          [
+            -1.799999999999999,
+            3.4691120058298104
+          ],
+          [
+            -1.799999999999999,
+            9.369112005829813
+          ],
+          [
+            -2.3999999999999986,
+            10.069112005829812
+          ],
+          [
+            -2.799999999999999,
+            10.069112005829812
+          ],
+          [
+            -3.1999999999999993,
+            10.069112005829812
+          ],
+          [
+            -3.5999999999999996,
+            10.069112005829812
+          ],
+          [
+            -4.399999999999999,
+            10.069112005829812
+          ],
+          [
+            -4.799999999999999,
+            10.069112005829812
+          ],
+          [
+            -5.199999999999999,
+            10.069112005829812
+          ]
+        ]
+      }
+    }
+  },
+  "occupied_cells_original": 21544,
+  "occupied_cells_clipped": 20850,
+  "limitations": [
+    "Clipped surface projection is experimental, not a validated collision model; does not authorize motion.",
+    "Maximin ring path ignores observation line and final approach and is diagnostic only; never use it to lower clearance.",
+    "Nearest models are attribution candidates, not proof of physical obstruction.",
+    "No sensor or physics test performed."
+  ],
+  "previous_grid_exact_match": true,
+  "bottleneck_nearest_models": [
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -9.8,
+        -1.230887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 1.9026297590440446
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.0
+        },
+        {
+          "model": "a1_extra_part_03_2",
+          "distance_m": 5.693856338194704
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -9.2,
+        -1.1308879941701875
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 1.6278820596099708
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.3021728866442674
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 5.635601121442149
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -5.399999999999999,
+        -0.030887994170187838
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 2.816025568065745
+        },
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 2.9154759474226504
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 2.98328677803526
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -5.299999999999999,
+        0.5691120058298118
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 2.4758836806279896
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 2.80713376952364
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 3.2015621187164243
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -4.899999999999999,
+        0.9691120058298104
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.91049731745428
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 2.6400757564888173
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -4.199999999999999,
+        1.269112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.2206555615733703
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 1.91049731745428
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.6
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -3.3999999999999986,
+        1.3691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 0.9
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 1.341640786499874
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.5961509971494343
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -2.799999999999999,
+        1.6691120058298132
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 0.848528137423857
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.8544003745317531
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.5553864678361276
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        -1.8999999999999986,
+        1.769112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.7211102550927979
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.5811388300841898
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.267156809750927
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        0.40000000000000036,
+        1.269112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_07",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.0770329614269007
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.2
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 2.9154759474226504
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        1.0,
+        0.8691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_07",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.140175425099138
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.6
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        1.4000000000000021,
+        0.8691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_07",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.3892443989449805
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.6
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        2.6000000000000014,
+        0.6691120058298115
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_07",
+          "distance_m": 1.2206555615733703
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 2.7
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.8017851452243803
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        5.200000000000003,
+        -2.930887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 1.2000000000000002
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 2.3000000000000003
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.668332812825267
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        5.600000000000001,
+        -3.530887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 1.6
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 1.9924858845171276
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 3.0
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        6.600000000000001,
+        -3.930887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 1.3453624047073711
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 2.6
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 4.001249804748511
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        7.400000000000002,
+        -4.230887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 1.30384048104053
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 3.4000000000000004
+        },
+        {
+          "model": "a1_extra_part_15",
+          "distance_m": 3.920459156782532
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        8.3,
+        -4.6308879941701875
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 1.7000000000000002
+        },
+        {
+          "model": "a1_extra_part_15",
+          "distance_m": 3.5355339059327378
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 4.3
+        }
+      ]
+    },
+    {
+      "victim": "victim_01",
+      "world_xy": [
+        8.8,
+        -8.730887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_15",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.1633307652783937
+        },
+        {
+          "model": "a1_extra_part_06",
+          "distance_m": 3.014962686336267
+        },
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 4.197618372363071
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        -9.8,
+        -1.230887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 1.9026297590440446
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.0
+        },
+        {
+          "model": "a1_extra_part_03_2",
+          "distance_m": 5.693856338194704
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        -5.399999999999999,
+        -0.030887994170187838
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 2.816025568065745
+        },
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 2.9154759474226504
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 2.98328677803526
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        -4.899999999999999,
+        0.9691120058298104
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.91049731745428
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 2.6400757564888173
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        -3.3999999999999986,
+        1.3691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 0.9
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 1.341640786499874
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.5961509971494343
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        -1.8999999999999986,
+        1.769112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.7211102550927979
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.5811388300841898
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.267156809750927
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        1.0,
+        0.8691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_07",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.140175425099138
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.6
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        2.6000000000000014,
+        0.6691120058298115
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_07",
+          "distance_m": 1.2206555615733703
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 2.7
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.8017851452243803
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        4.5,
+        -2.430887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 1.3
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.9026297590440446
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 3.0
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        4.5,
+        -3.230887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 1.216552506059644
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.9235384061671343
+        },
+        {
+          "model": "a2_center_large_02",
+          "distance_m": 3.014962686336267
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        4.5,
+        -4.030887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 1.5620499351813308
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.91049731745428
+        },
+        {
+          "model": "a1_main_part_03",
+          "distance_m": 2.8861739379323623
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        4.5,
+        -4.8308879941701885
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_03",
+          "distance_m": 2.118962010041709
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.147091055358389
+        },
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 2.1633307652783937
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        3.6999999999999993,
+        -5.530887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_03",
+          "distance_m": 1.3
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.9209372712298547
+        },
+        {
+          "model": "a1_extra_part_13",
+          "distance_m": 3.2015621187164243
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        2.900000000000002,
+        -5.530887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.392838827718412
+        },
+        {
+          "model": "a1_main_part_03",
+          "distance_m": 1.392838827718412
+        },
+        {
+          "model": "a2_rubble_22",
+          "distance_m": 3.2557641192199416
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        2.1000000000000014,
+        -5.530887994170188
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.6000000000000001
+        },
+        {
+          "model": "a1_main_part_03",
+          "distance_m": 1.8384776310850235
+        },
+        {
+          "model": "a2_rubble_22",
+          "distance_m": 2.778488797889961
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        1.8000000000000007,
+        -6.630887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_04",
+          "distance_m": 1.6
+        },
+        {
+          "model": "a1_main_part_03",
+          "distance_m": 1.6124515496597098
+        },
+        {
+          "model": "a2_rubble_22",
+          "distance_m": 1.7029386365926404
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        1.6000000000000014,
+        -9.330887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_rubble_20",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_22",
+          "distance_m": 1.140175425099138
+        },
+        {
+          "model": "a2_rubble_21",
+          "distance_m": 1.5
+        },
+        {
+          "model": "a2_rubble_25",
+          "distance_m": 1.6124515496597098
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        1.5,
+        -10.330887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_rubble_20",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_12",
+          "distance_m": 1.0
+        },
+        {
+          "model": "a2_rubble_21",
+          "distance_m": 1.4866068747318506
+        },
+        {
+          "model": "a2_rubble_25",
+          "distance_m": 1.5
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        0.40000000000000036,
+        -10.630887994170187
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_rubble_25",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_20",
+          "distance_m": 0.632455532033676
+        },
+        {
+          "model": "a2_rubble_21",
+          "distance_m": 0.8544003745317531
+        },
+        {
+          "model": "a2_rubble_23",
+          "distance_m": 0.9055385138137417
+        }
+      ]
+    },
+    {
+      "victim": "victim_02",
+      "world_xy": [
+        -0.7999999999999989,
+        -11.130887994170187
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a2_rubble_19",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_23",
+          "distance_m": 0.6000000000000001
+        },
+        {
+          "model": "a2_rubble_25",
+          "distance_m": 0.8062257748298549
+        },
+        {
+          "model": "a2_rubble_24",
+          "distance_m": 1.118033988749895
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -9.8,
+        -1.230887994170189
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 1.9026297590440446
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.0
+        },
+        {
+          "model": "a1_extra_part_03_2",
+          "distance_m": 5.693856338194704
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -9.2,
+        -1.1308879941701875
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 1.6278820596099708
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.3021728866442674
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 5.635601121442149
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -5.399999999999999,
+        -0.030887994170187838
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 2.816025568065745
+        },
+        {
+          "model": "a1_extra_part_03",
+          "distance_m": 2.9154759474226504
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 2.98328677803526
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -5.299999999999999,
+        0.5691120058298118
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 2.4758836806279896
+        },
+        {
+          "model": "a1_extra_part_09",
+          "distance_m": 2.80713376952364
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 3.2015621187164243
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -4.899999999999999,
+        0.9691120058298104
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.91049731745428
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 2.6400757564888173
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -4.199999999999999,
+        1.269112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.2206555615733703
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 1.91049731745428
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.6
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -3.3999999999999986,
+        1.3691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 0.9
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 1.341640786499874
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.5961509971494343
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -2.799999999999999,
+        1.6691120058298132
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 0.848528137423857
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.8544003745317531
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.5553864678361276
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -1.8999999999999986,
+        1.769112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.7211102550927979
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.5811388300841898
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 2.267156809750927
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -1.799999999999999,
+        2.569112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.5
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.3
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.6
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 1.6643316977093239
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -1.799999999999999,
+        2.9691120058298104
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 1.4866068747318506
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.6
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 1.7000000000000002
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -1.799999999999999,
+        3.3691120058298125
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 1.40356688476182
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.6
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 2.1
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -1.799999999999999,
+        3.769112005829811
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_main_part_09",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_center_large_10",
+          "distance_m": 1.4000000000000001
+        },
+        {
+          "model": "a1_main_part_10",
+          "distance_m": 1.6031219541881399
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 2.3021728866442674
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -2.0999999999999996,
+        9.969112005829814
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_14",
+          "distance_m": 1.6278820596099708
+        },
+        {
+          "model": "a2_rubble_15",
+          "distance_m": 2.6
+        },
+        {
+          "model": "a2_rubble_17",
+          "distance_m": 3.492849839314596
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -2.6999999999999993,
+        10.069112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_14",
+          "distance_m": 2.23606797749979
+        },
+        {
+          "model": "a2_rubble_15",
+          "distance_m": 3.2
+        },
+        {
+          "model": "a1_extra_part_14",
+          "distance_m": 3.9560080889704965
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -3.0999999999999996,
+        10.069112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_14",
+          "distance_m": 2.6305892875931813
+        },
+        {
+          "model": "a1_extra_part_14",
+          "distance_m": 3.5735136770411273
+        },
+        {
+          "model": "a2_rubble_15",
+          "distance_m": 3.6
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -3.5,
+        10.069112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a2_rubble_14",
+          "distance_m": 3.0265491900843116
+        },
+        {
+          "model": "a1_extra_part_14",
+          "distance_m": 3.1953090617340916
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 3.8470768123342687
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -4.299999999999999,
+        10.069112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_14",
+          "distance_m": 2.459674775249769
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 3.8000000000000003
+        },
+        {
+          "model": "a2_rubble_14",
+          "distance_m": 3.82099463490856
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -4.699999999999999,
+        10.069112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_14",
+          "distance_m": 2.109502310972899
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 3.6124783736376886
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 3.8000000000000003
+        }
+      ]
+    },
+    {
+      "victim": "victim_03",
+      "world_xy": [
+        -5.1,
+        10.069112005829812
+      ],
+      "nearest_collision_models": [
+        {
+          "model": "a1_extra_part_08",
+          "distance_m": 0.5
+        },
+        {
+          "model": "a1_extra_part_14",
+          "distance_m": 1.780449381476486
+        },
+        {
+          "model": "B1_concrete_ruins",
+          "distance_m": 3.3241540277189325
+        },
+        {
+          "model": "a2_center_large_08",
+          "distance_m": 3.8000000000000003
+        }
+      ]
+    }
+  ]
+}

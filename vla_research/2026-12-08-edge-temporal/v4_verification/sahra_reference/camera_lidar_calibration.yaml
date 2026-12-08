@@ -1,0 +1,36 @@
+source_world: sevde_delivery/worlds/rescue_thermal_positive.sdf
+camera_topics:
+- /rescue_ugv/camera
+- /rescue_ugv/thermal
+- /rescue_ugv/depth
+shared_camera_intrinsics:
+  w: 320
+  h: 240
+  fx: 190.68057512399065
+  fy: 190.68057512399065
+  cx: 159.5
+  cy: 119.5
+camera_in_chassis:
+  translation_m:
+  - 0.36
+  - 0.0
+  - 0.12
+  rotation_matrix:
+  - - 1.0
+    - 0.0
+    - 0.0
+  - - 0.0
+    - 1.0
+    - 0.0
+  - - -0.0
+    - 0.0
+    - 1.0
+lidar_in_chassis:
+  topic: /rescue_ugv/scan
+  pose_xyz_rpy:
+  - 0.0
+  - 0.0
+  - 0.2
+  - 0.0
+  - 0.0
+  - 0.0

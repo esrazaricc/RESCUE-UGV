@@ -1,0 +1,3 @@
+# RESCUE large-world read-only geometry audit
+No Gazebo launch, motion, source world edits, safety relaxation or training.
+Original raster copied unchanged from teacher package. Experimental copy clips projected mesh faces to height slab; this is NOT validated geometry and must not be used for movement. Compares reachability at unchanged 1.15 m and nearest collision models at diagnostic ring bottlenecks. Red lines in plots are hypothetical diagnostic paths (not safe routes); green reachable at 1.15 m, blue disconnected safe cells, beige insufficient clearance, dark occupied. Run `bash run_audit.sh` in WSL.

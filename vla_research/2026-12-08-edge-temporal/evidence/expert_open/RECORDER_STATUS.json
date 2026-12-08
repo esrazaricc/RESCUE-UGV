@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "rgb": 194,
+    "depth": 194,
+    "lidar": 97,
+    "thermal": 194,
+    "odom": 970,
+    "truth": 970
+  },
+  "errors": {},
+  "steps": 7,
+  "training_eligible": false
+}

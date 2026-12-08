@@ -1,0 +1,467 @@
+{
+  "schema": "RESCUE_EPISODE_V1",
+  "episode_id": "pilot_20261208_145009_6929",
+  "layout_id": "positive_open_teacher_pilot",
+  "split": "train",
+  "instruction": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "outcome": "success",
+  "steps": [
+    {
+      "step": 0,
+      "rgb": "rgb/000000.png",
+      "depth": "depth/000000.npy",
+      "thermal": "thermal/000000.npy",
+      "lidar": "lidar/000000.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        0.0,
+        0.0,
+        0.0,
+        9.70672850908226e-19,
+        -1.73578050866844e-19
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 2000000,
+        "depth": 2000000,
+        "thermal": 2000000,
+        "lidar": 2000000,
+        "odom": 20000000
+      },
+      "expert_action": "TURN_LEFT",
+      "expert_approved": false,
+      "action_start_ns": 40000000,
+      "action_end_ns": 4500000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        2.082538510407648e-20,
+        -4.8228407036407225e-21,
+        -0.55,
+        0.21001899912348843
+      ],
+      "teacher_only_pose_stamp_ns": 20000000,
+      "candidate_evidence": {
+        "hot_pixels": 398,
+        "hot_valid_depth_pixels_unregistered": 398,
+        "depth_m_unregistered": 1.9793765544891357
+      },
+      "action_result_evidence": {
+        "teacher_measured_delta_m": 8.27983493421941e-12,
+        "teacher_measured_delta_yaw": 0.49887033048171747
+      },
+      "post_action_odom": [
+        -3.547236472160414e-11,
+        -3.1982254725074984e-12,
+        0.7213892106075496,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        2.8585987539090634e-12,
+        8.229169557383468e-12,
+        -0.049154620223690694,
+        0.21449879355525492
+      ]
+    },
+    {
+      "step": 1,
+      "rgb": "rgb/000001.png",
+      "depth": "depth/000001.npy",
+      "thermal": "thermal/000001.npy",
+      "lidar": "lidar/000001.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        -3.547236472160414e-11,
+        -3.1982254725074984e-12,
+        0.7213892106075496,
+        0.0,
+        0.0
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 4600000000,
+        "depth": 4600000000,
+        "thermal": 4600000000,
+        "lidar": 4600000000,
+        "odom": 4600000000
+      },
+      "expert_action": "VERIFY_VICTIM",
+      "expert_approved": false,
+      "action_start_ns": 4660000000,
+      "action_end_ns": 5280000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        2.85859883982348e-12,
+        8.22916959522739e-12,
+        -0.049154620223690694,
+        0.21459878896667828
+      ],
+      "teacher_only_pose_stamp_ns": 4600000000,
+      "candidate_evidence": {
+        "hot_pixels": 2185,
+        "hot_valid_depth_pixels_unregistered": 2185,
+        "depth_m_unregistered": 2.396331310272217
+      },
+      "action_result_evidence": {
+        "event": "teacher verifies sole known heat source; not calibrated localization",
+        "teacher_world_pose": [
+          2.85859883982348e-12,
+          8.22916959522739e-12,
+          -0.049154620223690694,
+          0.21459878896667828
+        ]
+      },
+      "post_action_odom": [
+        -3.547236472160414e-11,
+        -3.1982254725074984e-12,
+        0.7213892106075496,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        2.858599442361686e-12,
+        8.229169873091557e-12,
+        -0.049154620223690694,
+        0.21527875776435712
+      ]
+    },
+    {
+      "step": 2,
+      "rgb": "rgb/000002.png",
+      "depth": "depth/000002.npy",
+      "thermal": "thermal/000002.npy",
+      "lidar": "lidar/000002.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        -3.547236472160414e-11,
+        -3.1982254725074984e-12,
+        0.7213892106075496,
+        0.0,
+        0.0
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 5400000000,
+        "depth": 5400000000,
+        "thermal": 5400000000,
+        "lidar": 5400000000,
+        "odom": 5400000000
+      },
+      "expert_action": "APPROACH_VICTIM",
+      "expert_approved": false,
+      "action_start_ns": 5460000000,
+      "action_end_ns": 9300000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        2.8585995494498503e-12,
+        8.229169935688739e-12,
+        -0.049154620223690694,
+        0.21539875225806515
+      ],
+      "teacher_only_pose_stamp_ns": 5400000000,
+      "candidate_evidence": {
+        "hot_pixels": 2189,
+        "hot_valid_depth_pixels_unregistered": 2189,
+        "depth_m_unregistered": 2.39629864692688
+      },
+      "action_result_evidence": {
+        "teacher_measured_delta_m": 0.32385536057567643,
+        "teacher_measured_delta_yaw": 0.04187298568051968
+      },
+      "post_action_odom": [
+        0.24668201484254582,
+        0.2331852352780474,
+        0.7726138510725805,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        0.33939388132628595,
+        0.0007358819467931315,
+        -0.007217118981343563,
+        0.2192985733035958
+      ]
+    },
+    {
+      "step": 3,
+      "rgb": "rgb/000003.png",
+      "depth": "depth/000003.npy",
+      "thermal": "thermal/000003.npy",
+      "lidar": "lidar/000003.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        0.24668201484254582,
+        0.2331852352780474,
+        0.7726138510725805,
+        0.0,
+        0.0
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 9400000000,
+        "depth": 9400000000,
+        "thermal": 9400000000,
+        "lidar": 9400000000,
+        "odom": 9400000000
+      },
+      "expert_action": "APPROACH_VICTIM",
+      "expert_approved": false,
+      "action_start_ns": 9500000000,
+      "action_end_ns": 13260000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        0.33939388132628595,
+        0.0007358819467931315,
+        -0.007217118981343388,
+        0.21939856871501917
+      ],
+      "teacher_only_pose_stamp_ns": 9400000000,
+      "candidate_evidence": {
+        "hot_pixels": 2782,
+        "hot_valid_depth_pixels_unregistered": 2782,
+        "depth_m_unregistered": 2.085252285003662
+      },
+      "action_result_evidence": {
+        "teacher_measured_delta_m": 0.3216581115669704,
+        "teacher_measured_delta_yaw": 0.005912795705858339
+      },
+      "post_action_odom": [
+        0.487210444416952,
+        0.4700237398377607,
+        0.7797392175543877,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        0.6769519704171701,
+        0.000813009321581995,
+        -0.00129576545347301,
+        0.22325839159591082
+      ]
+    },
+    {
+      "step": 4,
+      "rgb": "rgb/000004.png",
+      "depth": "depth/000004.npy",
+      "thermal": "thermal/000004.npy",
+      "lidar": "lidar/000004.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        0.487210444416952,
+        0.4700237398377607,
+        0.7797392175543877,
+        0.0,
+        0.0
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 13300000000,
+        "depth": 13300000000,
+        "thermal": 13300000000,
+        "lidar": 13400000000,
+        "odom": 13300000000
+      },
+      "expert_action": "APPROACH_VICTIM",
+      "expert_approved": false,
+      "action_start_ns": 13440000000,
+      "action_end_ns": 17120000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        0.6769519704171701,
+        0.000813009321581995,
+        -0.00129576545347301,
+        0.22329838976048016
+      ],
+      "teacher_only_pose_stamp_ns": 13300000000,
+      "candidate_evidence": {
+        "hot_pixels": 3533,
+        "hot_valid_depth_pixels_unregistered": 3533,
+        "depth_m_unregistered": 1.7483673095703125
+      },
+      "action_result_evidence": {
+        "teacher_measured_delta_m": 0.32201990420927695,
+        "teacher_measured_delta_yaw": 0.0008043378590448192
+      },
+      "post_action_odom": [
+        0.7275112206501891,
+        0.7079475009169613,
+        0.7807082080451258,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        1.0151118663103886,
+        0.0007187712955031711,
+        -0.000490113746958805,
+        0.22711821447693611
+      ]
+    },
+    {
+      "step": 5,
+      "rgb": "rgb/000005.png",
+      "depth": "depth/000005.npy",
+      "thermal": "thermal/000005.npy",
+      "lidar": "lidar/000005.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        0.7275112206501891,
+        0.7079475009169613,
+        0.7807082080451258,
+        0.0,
+        0.0
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 17200000000,
+        "depth": 17200000000,
+        "thermal": 17200000000,
+        "lidar": 17200000000,
+        "odom": 17200000000
+      },
+      "expert_action": "REPORT_VICTIM",
+      "expert_approved": false,
+      "action_start_ns": 17320000000,
+      "action_end_ns": 18100000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        1.0151118663103886,
+        0.0007187712955031711,
+        -0.0004901153167122954,
+        0.2271982108060748
+      ],
+      "teacher_only_pose_stamp_ns": 17200000000,
+      "candidate_evidence": {
+        "hot_pixels": 4057,
+        "hot_valid_depth_pixels_unregistered": 4057,
+        "depth_m_unregistered": 1.4125922918319702
+      },
+      "action_result_evidence": {
+        "type": "TRAINING_ORACLE_REPORT",
+        "victim_world_xy": [
+          3.0,
+          0.0
+        ],
+        "robot_world_pose": [
+          1.0151118663103886,
+          0.0007187712955031711,
+          -0.0004901153167122954,
+          0.2271982108060748
+        ],
+        "distance_to_model_origin_m": 1.9848882638309906,
+        "not_learned_localization": true
+      },
+      "post_action_odom": [
+        0.7275112206501891,
+        0.7079475009169613,
+        0.7807082080451258,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        1.0151118663103886,
+        0.0007187712955031711,
+        -0.0004901329774784378,
+        0.22809816950888503
+      ]
+    },
+    {
+      "step": 6,
+      "rgb": "rgb/000006.png",
+      "depth": "depth/000006.npy",
+      "thermal": "thermal/000006.npy",
+      "lidar": "lidar/000006.npz",
+      "depth_unit": "m",
+      "depth_aligned_to_rgb": false,
+      "thermal_unit": "centikelvin",
+      "aerial": null,
+      "odom": [
+        0.7275112206501891,
+        0.7079475009169613,
+        0.7807082080451258,
+        0.0,
+        0.0
+      ],
+      "odom_frame": "episode_relative",
+      "stamps_ns": {
+        "rgb": 18200000000,
+        "depth": 18200000000,
+        "thermal": 18200000000,
+        "lidar": 18200000000,
+        "odom": 18200000000
+      },
+      "expert_action": "STOP",
+      "expert_approved": false,
+      "action_start_ns": 18280000000,
+      "action_end_ns": 18920000000,
+      "action_result": "success",
+      "teacher_only_pre_world_pose": [
+        1.0151118663103886,
+        0.0007187712955031711,
+        -0.0004901349399036385,
+        0.2281981649203084
+      ],
+      "teacher_only_pose_stamp_ns": 18200000000,
+      "candidate_evidence": {
+        "hot_pixels": 4054,
+        "hot_valid_depth_pixels_unregistered": 4054,
+        "depth_m_unregistered": 1.4124236106872559
+      },
+      "action_result_evidence": {
+        "event": "zero command and stationary verification",
+        "teacher_world_pose": [
+          1.0151118663103886,
+          0.0007187712955031711,
+          -0.0004901349399036385,
+          0.2281981649203084
+        ]
+      },
+      "post_action_odom": [
+        0.7275112206501891,
+        0.7079475009169613,
+        0.7807082080451258,
+        0.0,
+        0.0
+      ],
+      "teacher_only_post_world_pose": [
+        1.0151118663103886,
+        0.0007187712955031711,
+        -0.0004901490700609585,
+        0.22891813188255658
+      ]
+    }
+  ],
+  "source": "privileged native simulation teacher; not deployment policy",
+  "review_required": true,
+  "depth_alignment_status": "unverified",
+  "training_eligible": false,
+  "no_teleport_after_start": true,
+  "teacher_only": {
+    "target_world_xy": [
+      3.0,
+      0.0
+    ],
+    "start_world_yaw": -0.55,
+    "prefix": "/rescue_expert_isolated_1000_6929",
+    "calibration_status": "UNVERIFIED",
+    "world": "open positive scene"
+  },
+  "success_scope": "teacher-only open scene; oracle reporting; not learned autonomy"
+}

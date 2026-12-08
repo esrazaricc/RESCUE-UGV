@@ -1,0 +1,14 @@
+test_clone_preserves_all_poses (test_large.Tests.test_clone_preserves_all_poses) ... ok
+test_grid_route (test_large.Tests.test_grid_route) ... ok
+test_guard (test_large.Tests.test_guard) ... ok
+test_mesh_parse (test_large.Tests.test_mesh_parse) ... ok
+test_missing_assets (test_large.Tests.test_missing_assets) ... ok
+test_no_route (test_large.Tests.test_no_route) ... ok
+test_pose_transform (test_large.Tests.test_pose_transform) ... ok
+test_raster (test_large.Tests.test_raster) ... ok
+test_stamp (test_large.Tests.test_stamp) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.248s
+
+OK

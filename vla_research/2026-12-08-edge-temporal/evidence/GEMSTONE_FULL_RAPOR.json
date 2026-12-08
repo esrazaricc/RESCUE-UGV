@@ -1,0 +1,943 @@
+{
+  "machine": "aarch64",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "onnxruntime": "1.20.1",
+  "model_sha256": "8bdddc48ccaa4fe71a67fbc8a19b34b8422e1ade21e9c1ded5596b723923637f",
+  "policy_sha256": "f2de0f56d1b322734f2e0869abe9b0108ec683dbb2cf23ac40de58e8e55888e2",
+  "confidence_threshold": 0.65,
+  "threads": 2,
+  "runs_per_image": 3,
+  "prompt": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "intent": "FIND_APPROACH_REPORT",
+  "no_motion": true,
+  "semantic_test_metrics": {
+    "n": 32,
+    "tp": 13,
+    "tn": 11,
+    "fp": 3,
+    "fn": 5,
+    "accuracy": 0.75,
+    "precision": 0.8125,
+    "recall": 0.7222222222222222,
+    "f1": 0.7647058823529411,
+    "top_box_iou50_recall": 0.6666666666666666
+  },
+  "v4_review_count": 3,
+  "v4_review_with_boxes": 2,
+  "median_pipeline_ms": 364.4494755062624,
+  "p95_pipeline_ms": 366.9617757477681,
+  "approx_pipeline_fps": 2.743864560679871,
+  "median_policy_ms": 0.4929970018565655,
+  "peak_process_rss_kib": 101796,
+  "limitations": [
+    "Reused held-out region of same Gazebo world, not independent final test.",
+    "Four images overlap pilot.",
+    "V4 review images have no verified semantic labels; excluded from metrics.",
+    "Static input replay; no physical camera, depth fusion, robot control or TIDL.",
+    "Policy trained on synthetic abstract states."
+  ],
+  "samples": [
+    {
+      "file": "complex_016_view0.png",
+      "group": "semantic_test",
+      "source": "complex_016/view0",
+      "semantic_visible": true,
+      "semantic_pixels": 841,
+      "bbox": [
+        59,
+        113,
+        146,
+        131
+      ],
+      "sha256": "ffd22d8f9a8276ffa23869274faacd8870cd653c885e2b557e2832baff3084b3",
+      "boxes": [
+        {
+          "xyxy": [
+            52.810550689697266,
+            106.61660766601562,
+            147.6026611328125,
+            132.85397338867188
+          ],
+          "confidence": 0.7289142608642578
+        }
+      ],
+      "top_box_iou": 0.6296501864317993,
+      "latency_ms": [
+        371.04914599331096,
+        368.565837998176,
+        367.1372179960599
+      ],
+      "policy_ms": 0.5831480084452778,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_016_view1.png",
+      "group": "semantic_test",
+      "source": "complex_016/view1",
+      "semantic_visible": true,
+      "semantic_pixels": 809,
+      "bbox": [
+        158,
+        113,
+        242,
+        130
+      ],
+      "sha256": "6e06b7afd4a6d99c75b68b53228de7e4e2a55e92d388820c39abab8f40f92f12",
+      "boxes": [
+        {
+          "xyxy": [
+            155.13006591796875,
+            107.09426879882812,
+            243.36471557617188,
+            132.42144775390625
+          ],
+          "confidence": 0.7198129296302795
+        }
+      ],
+      "top_box_iou": 0.6390020079007007,
+      "latency_ms": [
+        366.9032949983375,
+        364.69715600833297,
+        365.5377669929294
+      ],
+      "policy_ms": 0.4922969965264201,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_016_view2.png",
+      "group": "semantic_test",
+      "source": "complex_016/view2",
+      "semantic_visible": true,
+      "semantic_pixels": 612,
+      "bbox": [
+        257,
+        116,
+        320,
+        131
+      ],
+      "sha256": "116289ed571539c5767492187151762811ef13febeda8ac7c80220b8ba1d6a3b",
+      "boxes": [
+        {
+          "xyxy": [
+            251.44647216796875,
+            94.22270202636719,
+            319.90228271484375,
+            133.18663024902344
+          ],
+          "confidence": 0.6517724990844727
+        }
+      ],
+      "top_box_iou": 0.3535460767197662,
+      "latency_ms": [
+        365.2051979879616,
+        364.76913701335434,
+        364.9234990007244
+      ],
+      "policy_ms": 0.4893620061920956,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_016_view3.png",
+      "group": "semantic_test",
+      "source": "complex_016/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "b8fb684fbb247e8571e3e537061a859d5491628400b70e3659f585645f8e9825",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.4349390049465,
+        363.73240398825146,
+        363.49355000129435
+      ],
+      "policy_ms": 0.507682008901611,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_017_view0.png",
+      "group": "semantic_test",
+      "source": "complex_017/view0",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "bfaa7b3cc795febdbd128ce83e52734e3c77aa01fae0b21a19ae6c0e22512847",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.33211400778964,
+        364.08434400800616,
+        363.37528000876773
+      ],
+      "policy_ms": 0.4943020030623302,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_017_view1.png",
+      "group": "semantic_test",
+      "source": "complex_017/view1",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "40d33ed04d733f9bf889da372684606ea552e1fa9584065450742c183b0128fc",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.97182299697306,
+        365.83851800241973,
+        364.8592249955982
+      ],
+      "policy_ms": 0.48634099948685616,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_017_view2.png",
+      "group": "semantic_test",
+      "source": "complex_017/view2",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "5216a36b8d9d0b95ea18cdf5db7be9a7411d11f575f5772163e6287269dabf7c",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.93758599681314,
+        365.55352999130264,
+        363.5548880120041
+      ],
+      "policy_ms": 0.48840099771041423,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_017_view3.png",
+      "group": "semantic_test",
+      "source": "complex_017/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "8a671fa4518539578218856a76fc5f7ae4d0488698e47a214a0a7a5af46b2790",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        367.16814199462533,
+        364.9865619954653,
+        364.87183699500747
+      ],
+      "policy_ms": 0.5188220093259588,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_018_view0.png",
+      "group": "semantic_test",
+      "source": "complex_018/view0",
+      "semantic_visible": true,
+      "semantic_pixels": 1028,
+      "bbox": [
+        27,
+        107,
+        86,
+        137
+      ],
+      "sha256": "b17b39578a61e6f6944def22ee234f2f7f1b211ebad895487cd029b34e7dd20b",
+      "boxes": [
+        {
+          "xyxy": [
+            27.770109176635742,
+            108.58540344238281,
+            87.1317138671875,
+            138.01466369628906
+          ],
+          "confidence": 0.8303484320640564
+        }
+      ],
+      "top_box_iou": 0.8884173102190339,
+      "latency_ms": [
+        365.2256470086286,
+        364.94602300808765,
+        365.3942189994268
+      ],
+      "policy_ms": 0.7429249963024631,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_018_view1.png",
+      "group": "semantic_test",
+      "source": "complex_018/view1",
+      "semantic_visible": true,
+      "semantic_pixels": 703,
+      "bbox": [
+        136,
+        108,
+        181,
+        135
+      ],
+      "sha256": "965ddadf3fea2440f89df88f571ebb3edc9d2f27d44dff6ac0c43985702b19b2",
+      "boxes": [
+        {
+          "xyxy": [
+            135.3773193359375,
+            110.52706909179688,
+            181.8153076171875,
+            135.76181030273438
+          ],
+          "confidence": 0.7096531987190247
+        }
+      ],
+      "top_box_iou": 0.8566495659063398,
+      "latency_ms": [
+        364.00121499900706,
+        364.3471700052032,
+        368.0242449918296
+      ],
+      "policy_ms": 0.7656759989913553,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_018_view2.png",
+      "group": "semantic_test",
+      "source": "complex_018/view2",
+      "semantic_visible": true,
+      "semantic_pixels": 999,
+      "bbox": [
+        230,
+        107,
+        287,
+        137
+      ],
+      "sha256": "c01ee2fc7beb164b57fef2ffea563c0367e5d4bc5a90840eaefc4ee653f53190",
+      "boxes": [
+        {
+          "xyxy": [
+            229.41363525390625,
+            108.10736083984375,
+            288.470703125,
+            137.52911376953125
+          ],
+          "confidence": 0.7133257389068604
+        }
+      ],
+      "top_box_iou": 0.9145870325542216,
+      "latency_ms": [
+        366.5049499977613,
+        364.4798780005658,
+        363.622426011716
+      ],
+      "policy_ms": 0.49369700718671083,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_018_view3.png",
+      "group": "semantic_test",
+      "source": "complex_018/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "2782b3c4b1c38fc514469406901e22c10a53d0e49db480d428cdc78c127951ad",
+      "boxes": [
+        {
+          "xyxy": [
+            0.0,
+            0.0,
+            320.0,
+            221.5518798828125
+          ],
+          "confidence": 0.8645592927932739
+        }
+      ],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.1737340076361,
+        364.44204799772706,
+        365.0140450045001
+      ],
+      "policy_ms": 0.48701198829803616,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_019_view0.png",
+      "group": "semantic_test",
+      "source": "complex_019/view0",
+      "semantic_visible": true,
+      "semantic_pixels": 958,
+      "bbox": [
+        0,
+        113,
+        72,
+        133
+      ],
+      "sha256": "2df65fef5552916ec21292ff8fd64ef19d1a22fb22c4926a39037ec5c3403338",
+      "boxes": [
+        {
+          "xyxy": [
+            0.0,
+            109.58151245117188,
+            72.90379333496094,
+            134.40689086914062
+          ],
+          "confidence": 0.705098032951355
+        }
+      ],
+      "top_box_iou": 0.7956397801198088,
+      "latency_ms": [
+        363.9680460037198,
+        363.60776200308464,
+        364.8856950021582
+      ],
+      "policy_ms": 0.48347600386478007,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_019_view1.png",
+      "group": "semantic_test",
+      "source": "complex_019/view1",
+      "semantic_visible": true,
+      "semantic_pixels": 1344,
+      "bbox": [
+        71,
+        109,
+        169,
+        135
+      ],
+      "sha256": "a8b361e2605508f13b3b0a9eaa64d4e4d25b2342eee065390889df9eb82df3e6",
+      "boxes": [
+        {
+          "xyxy": [
+            72.50093078613281,
+            107.81362915039062,
+            172.09335327148438,
+            134.95602416992188
+          ],
+          "confidence": 0.7775136828422546
+        }
+      ],
+      "top_box_iou": 0.9119907543220362,
+      "latency_ms": [
+        365.17453799024224,
+        363.82770600903314,
+        363.57451700314414
+      ],
+      "policy_ms": 0.5096370005048811,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_019_view2.png",
+      "group": "semantic_test",
+      "source": "complex_019/view2",
+      "semantic_visible": true,
+      "semantic_pixels": 1392,
+      "bbox": [
+        169,
+        110,
+        271,
+        135
+      ],
+      "sha256": "b9c944b2d135db2a2d256b0c93a6cb438083532c096f06af7e591046b7e30308",
+      "boxes": [
+        {
+          "xyxy": [
+            168.32498168945312,
+            108.92291259765625,
+            273.04571533203125,
+            134.70150756835938
+          ],
+          "confidence": 0.7716082334518433
+        }
+      ],
+      "top_box_iou": 0.9229136029077551,
+      "latency_ms": [
+        364.01947400008794,
+        365.21008900308516,
+        363.5303759947419
+      ],
+      "policy_ms": 0.6655040051555261,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_019_view3.png",
+      "group": "semantic_test",
+      "source": "complex_019/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "fc34d82fc4c6d06773dfcd5ef534940b7d516868d91385b48deaffe46d7ca79b",
+      "boxes": [
+        {
+          "xyxy": [
+            2.8948974609375,
+            64.2501449584961,
+            318.58477783203125,
+            167.01931762695312
+          ],
+          "confidence": 0.7555540800094604
+        }
+      ],
+      "top_box_iou": null,
+      "latency_ms": [
+        365.0793590059038,
+        364.9569909903221,
+        363.7795910035493
+      ],
+      "policy_ms": 0.4871660057688132,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_020_view0.png",
+      "group": "semantic_test",
+      "source": "complex_020/view0",
+      "semantic_visible": true,
+      "semantic_pixels": 448,
+      "bbox": [
+        0,
+        121,
+        31,
+        140
+      ],
+      "sha256": "baab5523f6cf52601cbde974fbf37eb1873da6d17427e7bc12095ebbd81d2457",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.45786099648103,
+        365.49102899152786,
+        364.84976700739935
+      ],
+      "policy_ms": 0.48590100777801126,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_020_view1.png",
+      "group": "semantic_test",
+      "source": "complex_020/view1",
+      "semantic_visible": true,
+      "semantic_pixels": 2606,
+      "bbox": [
+        3,
+        106,
+        138,
+        140
+      ],
+      "sha256": "2e034db797e729634c91a845e2c9669704a5a185ac1b03964950767c1e0a836a",
+      "boxes": [
+        {
+          "xyxy": [
+            1.752044677734375,
+            101.78704833984375,
+            135.21017456054688,
+            140.75775146484375
+          ],
+          "confidence": 0.8465231657028198
+        }
+      ],
+      "top_box_iou": 0.8488115880147925,
+      "latency_ms": [
+        364.9086619989248,
+        364.95853800443,
+        363.90589899383485
+      ],
+      "policy_ms": 0.4882119974354282,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_020_view2.png",
+      "group": "semantic_test",
+      "source": "complex_020/view2",
+      "semantic_visible": true,
+      "semantic_pixels": 1926,
+      "bbox": [
+        120,
+        109,
+        233,
+        137
+      ],
+      "sha256": "8e69585712fbfcb23735d34ed32ff6e6be72cc28e3547d4c58e6a01b59fa2ac0",
+      "boxes": [
+        {
+          "xyxy": [
+            120.44407653808594,
+            106.12799072265625,
+            231.1317901611328,
+            138.33297729492188
+          ],
+          "confidence": 0.7722498178482056
+        }
+      ],
+      "top_box_iou": 0.8539211787493721,
+      "latency_ms": [
+        365.5665260012029,
+        365.7204089977313,
+        363.69506099435966
+      ],
+      "policy_ms": 0.4859309992752969,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_020_view3.png",
+      "group": "semantic_test",
+      "source": "complex_020/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "e376f7f98ea8886547aced886bee44e25b00ce43140fbe8db4c34a29df39abf6",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.96668300242163,
+        363.78526300541125,
+        363.6067259940319
+      ],
+      "policy_ms": 0.600983010372147,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_021_view0.png",
+      "group": "semantic_test",
+      "source": "complex_021/view0",
+      "semantic_visible": true,
+      "semantic_pixels": 785,
+      "bbox": [
+        0,
+        113,
+        71,
+        132
+      ],
+      "sha256": "42f1eabe433d83210b2a544a733d2bbcd41029b722bdbab82b84dcc0341804f9",
+      "boxes": [
+        {
+          "xyxy": [
+            0.7880783081054688,
+            109.34030151367188,
+            70.019287109375,
+            132.16943359375
+          ],
+          "confidence": 0.7322948575019836
+        }
+      ],
+      "top_box_iou": 0.814941255973684,
+      "latency_ms": [
+        364.4507420103764,
+        364.40851699444465,
+        364.25396500271745
+      ],
+      "policy_ms": 0.596238998696208,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_021_view1.png",
+      "group": "semantic_test",
+      "source": "complex_021/view1",
+      "semantic_visible": true,
+      "semantic_pixels": 475,
+      "bbox": [
+        117,
+        114,
+        168,
+        130
+      ],
+      "sha256": "f1f65ee051f50271c2a5c9f588ce3db72e113da14b5c930f86eb6a22b91e5dc2",
+      "boxes": [
+        {
+          "xyxy": [
+            119.70653533935547,
+            112.0372314453125,
+            168.49273681640625,
+            131.4769287109375
+          ],
+          "confidence": 0.6519218683242798
+        }
+      ],
+      "top_box_iou": 0.7791675486078397,
+      "latency_ms": [
+        365.0392859999556,
+        364.4063319952693,
+        365.3109500010032
+      ],
+      "policy_ms": 0.48419699305668473,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_021_view2.png",
+      "group": "semantic_test",
+      "source": "complex_021/view2",
+      "semantic_visible": true,
+      "semantic_pixels": 588,
+      "bbox": [
+        211,
+        114,
+        270,
+        131
+      ],
+      "sha256": "3c01cf2a696796ed64d6245ea61a02f6377a9d11db64d15dcd2c835dcf79cb4f",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.57566999888513,
+        365.15516800864134,
+        364.25547100952826
+      ],
+      "policy_ms": 0.48984600289259106,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_021_view3.png",
+      "group": "semantic_test",
+      "source": "complex_021/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "604aee69a415cf1e771cf2d9f13fe2fac7d0f0cd7899e18e1734b38c28f8d3bd",
+      "boxes": [
+        {
+          "xyxy": [
+            55.302947998046875,
+            87.17073059082031,
+            320.0,
+            147.49501037597656
+          ],
+          "confidence": 0.6988033056259155
+        }
+      ],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.67362400051206,
+        364.33274699083995,
+        365.7121419964824
+      ],
+      "policy_ms": 0.483936004457064,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "complex_022_view0.png",
+      "group": "semantic_test",
+      "source": "complex_022/view0",
+      "semantic_visible": true,
+      "semantic_pixels": 985,
+      "bbox": [
+        29,
+        112,
+        91,
+        139
+      ],
+      "sha256": "9daa35c77a46d344ae3353d8924385ac49340ec51e32fb1da96571b3c7daf58e",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.76250100147445,
+        364.44820900214836,
+        363.763100001961
+      ],
+      "policy_ms": 0.4952320014126599,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_022_view1.png",
+      "group": "semantic_test",
+      "source": "complex_022/view1",
+      "semantic_visible": true,
+      "semantic_pixels": 679,
+      "bbox": [
+        137,
+        113,
+        185,
+        137
+      ],
+      "sha256": "04f600d48daad00975db9b38258b0a073cc5c98a69e93aaad74e8e423293ffa2",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.81190999620594,
+        363.3397410012549,
+        364.7828850080259
+      ],
+      "policy_ms": 0.4937160119879991,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_022_view2.png",
+      "group": "semantic_test",
+      "source": "complex_022/view2",
+      "semantic_visible": true,
+      "semantic_pixels": 992,
+      "bbox": [
+        232,
+        112,
+        294,
+        139
+      ],
+      "sha256": "7f57c029ffa46b906c8462fdda20200e06e874669444883a5836e37fb9cf11f4",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.1895779981278,
+        366.5949249989353,
+        363.66782600816805
+      ],
+      "policy_ms": 0.6533489940920845,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_022_view3.png",
+      "group": "semantic_test",
+      "source": "complex_022/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "a5a62c50e7a9b005bdcffc8c646bb7c75bfc1196b2fa07457765125f9df6e3c9",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.4147909944877,
+        363.7867720099166,
+        364.22980899806134
+      ],
+      "policy_ms": 0.4901109932688996,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_023_view0.png",
+      "group": "semantic_test",
+      "source": "complex_023/view0",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "5773d876b8cfb763ad9de08ebcde9e1b259ba2dc9e346dadcadf72f5b7e543d0",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        365.38031899544876,
+        363.39002300519496,
+        363.20036501274444
+      ],
+      "policy_ms": 0.49557199236005545,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_023_view1.png",
+      "group": "semantic_test",
+      "source": "complex_023/view1",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "2c90b24f61a003b057fb25f908b4517b29464217a4719ebe1ddc8da30e39a4b5",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.68012700404506,
+        364.8182920005638,
+        362.9251270031091
+      ],
+      "policy_ms": 0.4939219943480566,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_023_view2.png",
+      "group": "semantic_test",
+      "source": "complex_023/view2",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "1ec95fa9194bc8868ca15ebe4a056d65fa0edd50b1dc3dac8e546df7e4327c8b",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        365.06452100002207,
+        362.6447639981052,
+        362.8351310035214
+      ],
+      "policy_ms": 0.48997199337463826,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "complex_023_view3.png",
+      "group": "semantic_test",
+      "source": "complex_023/view3",
+      "semantic_visible": false,
+      "semantic_pixels": 0,
+      "bbox": null,
+      "sha256": "f04a33f19b001c46fb0f4b54c65d4422e9621aeb87ea06d691d879cb39a29eda",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.23223999736365,
+        363.7779739947291,
+        364.26996599766426
+      ],
+      "policy_ms": 0.48862199764698744,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "v4_003.png",
+      "group": "v4_review",
+      "source": "V4 step 3",
+      "semantic_visible": null,
+      "bbox": null,
+      "sha256": "3370be49502b6d2c655b5a97d3137fb1f050ee935040597db2a70e538cc6f2ad",
+      "review": "wall-like detection; no clearly visible victim in box on visual review; confirm before assigning negative label",
+      "boxes": [],
+      "top_box_iou": null,
+      "latency_ms": [
+        363.67130899452604,
+        364.58900599973276,
+        364.3052569968859
+      ],
+      "policy_ms": 0.5867630097782239,
+      "proposal_only": "EXPLORE"
+    },
+    {
+      "file": "v4_008.png",
+      "group": "v4_review",
+      "source": "V4 step 8",
+      "semantic_visible": null,
+      "bbox": null,
+      "sha256": "2dbdce4864078be5afb4719b803c5d590830d80f7ca784cd09b882338ad82441",
+      "review": "wall-like detection; no clearly visible victim in box on visual review; confirm before assigning negative label",
+      "boxes": [
+        {
+          "xyxy": [
+            80.749267578125,
+            56.379310607910156,
+            319.4791259765625,
+            167.08242797851562
+          ],
+          "confidence": 0.8639028668403625
+        }
+      ],
+      "top_box_iou": null,
+      "latency_ms": [
+        365.3258859994821,
+        362.7413060021354,
+        364.154700000654
+      ],
+      "policy_ms": 0.4897420003544539,
+      "proposal_only": "VERIFY"
+    },
+    {
+      "file": "v4_015.png",
+      "group": "v4_review",
+      "source": "V4 step 15",
+      "semantic_visible": null,
+      "bbox": null,
+      "sha256": "4129aec95c5f1acfca3e60d770c6f21b0cc1edc2ecdbb9c8966518c8de005ba4",
+      "review": "wall-like detection; no clearly visible victim in box on visual review; confirm before assigning negative label",
+      "boxes": [
+        {
+          "xyxy": [
+            2.178741455078125,
+            57.92790222167969,
+            319.1247253417969,
+            176.25425720214844
+          ],
+          "confidence": 0.7920181155204773
+        }
+      ],
+      "top_box_iou": null,
+      "latency_ms": [
+        364.8839210072765,
+        363.8953219924588,
+        363.51217300398275
+      ],
+      "policy_ms": 0.48944099398795515,
+      "proposal_only": "VERIFY"
+    }
+  ]
+}

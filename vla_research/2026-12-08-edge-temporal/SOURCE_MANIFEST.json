@@ -1,0 +1,833 @@
+{
+  "sources": [
+    {
+      "path": "gemstone/pilot/policy.py",
+      "source": "RESCUE_GEMSTONE_EDGE_PILOT.zip",
+      "member": "policy.py",
+      "source_sha256": "e03802e73bda0d3b11dbc83f1e3b45ca06e54620ba994dcd18a222c63a615d0e",
+      "published_sha256": "e03802e73bda0d3b11dbc83f1e3b45ca06e54620ba994dcd18a222c63a615d0e",
+      "edited": false
+    },
+    {
+      "path": "gemstone/pilot/export_local.py",
+      "source": "RESCUE_GEMSTONE_EDGE_PILOT.zip",
+      "member": "export_local.py",
+      "source_sha256": "1ed31d162d5a15d0f9133e36d70653eebcafc3dc36e1c5d678151ce9afed9dff",
+      "published_sha256": "1ed31d162d5a15d0f9133e36d70653eebcafc3dc36e1c5d678151ce9afed9dff",
+      "edited": false
+    },
+    {
+      "path": "gemstone/pilot/edge_test.py",
+      "source": "RESCUE_GEMSTONE_EDGE_PILOT.zip",
+      "member": "edge_test.py",
+      "source_sha256": "27c17df06c29bcc084670b67a4942fd400ec7ec2b7b123471fb5ed48f18a1ddc",
+      "published_sha256": "27c17df06c29bcc084670b67a4942fd400ec7ec2b7b123471fb5ed48f18a1ddc",
+      "edited": false
+    },
+    {
+      "path": "gemstone/pilot/samples/manifest.json",
+      "source": "RESCUE_GEMSTONE_EDGE_PILOT.zip",
+      "member": "samples/manifest.json",
+      "source_sha256": "ead6e64f99575c00a9016a74d5d9fe7e0525498ef82b2f57da5d78cf17588cf9",
+      "published_sha256": "ead6e64f99575c00a9016a74d5d9fe7e0525498ef82b2f57da5d78cf17588cf9",
+      "edited": false
+    },
+    {
+      "path": "gemstone/benchmark/full_test/benchmark_full.py",
+      "source": "RESCUE_GEMSTONE_FULL_TEST.zip",
+      "member": "full_test/benchmark_full.py",
+      "source_sha256": "39ae2fcc5fc8a22150c095afb8150450879e0a6d10a6de4705bd3ef5084ac81e",
+      "published_sha256": "39ae2fcc5fc8a22150c095afb8150450879e0a6d10a6de4705bd3ef5084ac81e",
+      "edited": false
+    },
+    {
+      "path": "gemstone/benchmark/full_test/manifest.json",
+      "source": "RESCUE_GEMSTONE_FULL_TEST.zip",
+      "member": "full_test/manifest.json",
+      "source_sha256": "19e86604e510084896f73c40368396ea5f01a8af3eb4488ca6a7e789d57e00c6",
+      "published_sha256": "19e86604e510084896f73c40368396ea5f01a8af3eb4488ca6a7e789d57e00c6",
+      "edited": false
+    },
+    {
+      "path": "gemstone/live_rgb/edge_live.py",
+      "source": "RESCUE_GEMSTONE_CANLI_RGB.zip",
+      "member": "edge_live.py",
+      "source_sha256": "7d5d7872ff277e232ce9cc01cfa3490024cdc4022e1b5571d118c9b6238cdb3e",
+      "published_sha256": "7d5d7872ff277e232ce9cc01cfa3490024cdc4022e1b5571d118c9b6238cdb3e",
+      "edited": false
+    },
+    {
+      "path": "gemstone/live_rgb/live_client.py",
+      "source": "RESCUE_GEMSTONE_CANLI_RGB.zip",
+      "member": "live_client.py",
+      "source_sha256": "82ccfe988a8cde52cfc087b3c1babef9c90d002c409a92f7cf746822697a6742",
+      "published_sha256": "0e7be721ee950b5e8aa38c6470356fea224996fe1ded0f24abd3592f065fa9f3",
+      "edited": true
+    },
+    {
+      "path": "gemstone/live_rgb/run.sh",
+      "source": "RESCUE_GEMSTONE_CANLI_RGB.zip",
+      "member": "run.sh",
+      "source_sha256": "7a30a9bbb6244632baec50e416d1058295688841ecdbb00a73efc4c8b099eb95",
+      "published_sha256": "dadcd7e81bfd2e6bc14e27bc6ec54b54eb26bc01790e253245ca91b77130125f",
+      "edited": true
+    },
+    {
+      "path": "gemstone/live_rgb/test_live.py",
+      "source": "RESCUE_GEMSTONE_CANLI_RGB.zip",
+      "member": "test_live.py",
+      "source_sha256": "b7966e8d0a2d29ba14fc9687b7d63fb7b3156a2e7863c86d1bd492f775144c53",
+      "published_sha256": "b7966e8d0a2d29ba14fc9687b7d63fb7b3156a2e7863c86d1bd492f775144c53",
+      "edited": false
+    },
+    {
+      "path": "gemstone/multimodal/fusion.py",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "fusion.py",
+      "source_sha256": "ee584a951c65bc45578f22c349c5b59db003d21d40dfb0b91a3e7462dc800bf7",
+      "published_sha256": "ee584a951c65bc45578f22c349c5b59db003d21d40dfb0b91a3e7462dc800bf7",
+      "edited": false
+    },
+    {
+      "path": "gemstone/multimodal/edge_multi.py",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "edge_multi.py",
+      "source_sha256": "1243ead0903af35108f19f6a7a87e4560cc57342716d89a8eeded1fffd4d514a",
+      "published_sha256": "1243ead0903af35108f19f6a7a87e4560cc57342716d89a8eeded1fffd4d514a",
+      "edited": false
+    },
+    {
+      "path": "gemstone/multimodal/multi_client.py",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "multi_client.py",
+      "source_sha256": "dc78a666572e2c20e021ac88e843c2baa65d23afb42625346ec91f4737b62ea0",
+      "published_sha256": "a6e184f07a6808462c6a9d543027f904e3219cb37c4d5e87089f3dad2d45f010",
+      "edited": true
+    },
+    {
+      "path": "gemstone/multimodal/live_client.py",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "live_client.py",
+      "source_sha256": "82ccfe988a8cde52cfc087b3c1babef9c90d002c409a92f7cf746822697a6742",
+      "published_sha256": "0e7be721ee950b5e8aa38c6470356fea224996fe1ded0f24abd3592f065fa9f3",
+      "edited": true
+    },
+    {
+      "path": "gemstone/multimodal/run_multi.sh",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "run_multi.sh",
+      "source_sha256": "a8b00b6c5c83f13fd726b7506fcd6f14c28770653b9a88fab5ad89801772b0b5",
+      "published_sha256": "00efb58b0b00522553b50a17ba294a934e16b079798ec2d74439e82e189849e5",
+      "edited": true
+    },
+    {
+      "path": "gemstone/multimodal/test_multi.py",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "test_multi.py",
+      "source_sha256": "26296a12d084c61a6b3effaba9c8e6dbd4f82c6b25ad4fb438062a9033955adf",
+      "published_sha256": "26296a12d084c61a6b3effaba9c8e6dbd4f82c6b25ad4fb438062a9033955adf",
+      "edited": false
+    },
+    {
+      "path": "gemstone/multimodal/test_live.py",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "test_live.py",
+      "source_sha256": "b7966e8d0a2d29ba14fc9687b7d63fb7b3156a2e7863c86d1bd492f775144c53",
+      "published_sha256": "b7966e8d0a2d29ba14fc9687b7d63fb7b3156a2e7863c86d1bd492f775144c53",
+      "edited": false
+    },
+    {
+      "path": "gemstone/multimodal/TEST_RESULTS.txt",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "TEST_RESULTS.txt",
+      "source_sha256": "1cdc88a13a8498818d14600f15861a458dbb4341ef7e63876205f1053e9258ac",
+      "published_sha256": "1cdc88a13a8498818d14600f15861a458dbb4341ef7e63876205f1053e9258ac",
+      "edited": false
+    },
+    {
+      "path": "gemstone/multimodal/README.md",
+      "source": "RESCUE_GEMSTONE_MULTIMODAL.zip",
+      "member": "README.md",
+      "source_sha256": "2ec9acba000156b7c4bf5685f4fdfc529f9076458b5b1885cdd3b75b26ffa609",
+      "published_sha256": "2ec9acba000156b7c4bf5685f4fdfc529f9076458b5b1885cdd3b75b26ffa609",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/README.md",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "README.md",
+      "source_sha256": "f1a1a0f911fc94f0545f051de6e62b55f3fa206b71d1fe8a822c4645c3e3ce5e",
+      "published_sha256": "f1a1a0f911fc94f0545f051de6e62b55f3fa206b71d1fe8a822c4645c3e3ce5e",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/spatial.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "spatial.py",
+      "source_sha256": "87f4d2b347bc8c53137357bb062d7aa972c661c9e00dc696490a5e549faa352e",
+      "published_sha256": "87f4d2b347bc8c53137357bb062d7aa972c661c9e00dc696490a5e549faa352e",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/pretrain.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "pretrain.py",
+      "source_sha256": "da3c087cfcf0091337f4028ba8f8139a4a31a22aeb91c8ece748c48338b79903",
+      "published_sha256": "da3c087cfcf0091337f4028ba8f8139a4a31a22aeb91c8ece748c48338b79903",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/features.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "features.py",
+      "source_sha256": "dc44f72a5f9746997de74c547069e75803d1a0a0eae3e18ca0a72a23b280205b",
+      "published_sha256": "dc44f72a5f9746997de74c547069e75803d1a0a0eae3e18ca0a72a23b280205b",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/temporal.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "temporal.py",
+      "source_sha256": "c61e239ec9a28058abc72b559bd98d39321e55233c9a5c1925d992dfd5d0de7c",
+      "published_sha256": "c61e239ec9a28058abc72b559bd98d39321e55233c9a5c1925d992dfd5d0de7c",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/trajectory.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "trajectory.py",
+      "source_sha256": "52c4b3c1962e46001349cf55486f590393b3652f19c6af1bbd60975b1dc0ebfa",
+      "published_sha256": "52c4b3c1962e46001349cf55486f590393b3652f19c6af1bbd60975b1dc0ebfa",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/train.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "train.py",
+      "source_sha256": "b29aa4945015e05a9f7ae6abf6c90bd1de57ae26b5c7ab664773a329310c7d19",
+      "published_sha256": "b29aa4945015e05a9f7ae6abf6c90bd1de57ae26b5c7ab664773a329310c7d19",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/episode_example.json",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "episode_example.json",
+      "source_sha256": "eaea89f79320e14b5122f1269ce75bf98e6cb58b2bda6f0b8ac49790d157a6e4",
+      "published_sha256": "eaea89f79320e14b5122f1269ce75bf98e6cb58b2bda6f0b8ac49790d157a6e4",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/test_next.py",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "test_next.py",
+      "source_sha256": "cf51d991144ebb364f977f1798374889c04ac28071b86c22ee321704cc3ff1c2",
+      "published_sha256": "cf51d991144ebb364f977f1798374889c04ac28071b86c22ee321704cc3ff1c2",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/TEST_RESULTS.txt",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "TEST_RESULTS.txt",
+      "source_sha256": "c35cf7eafc5a9f4a17fa3f69a18d280df46550b6914ed0556ba7baee9dd9a92d",
+      "published_sha256": "c35cf7eafc5a9f4a17fa3f69a18d280df46550b6914ed0556ba7baee9dd9a92d",
+      "edited": false
+    },
+    {
+      "path": "temporal_v2/pretrained/PRETRAIN_RAPOR.json",
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "pretrained/PRETRAIN_RAPOR.json",
+      "source_sha256": "14fb22a859284070548cea83f5cf0d2d43b3636c9bfc7e044776a2a48a224f19",
+      "published_sha256": "14fb22a859284070548cea83f5cf0d2d43b3636c9bfc7e044776a2a48a224f19",
+      "edited": false
+    },
+    {
+      "path": "expert/open_scene/teacher.py",
+      "source": "RESCUE_UZMAN_PILOT_POSE_FIX.zip",
+      "member": "teacher.py",
+      "source_sha256": "beff63163f8457bfa26c98e770ba8caac57d7a01b6f01d045838c3aa3c0cf3f3",
+      "published_sha256": "beff63163f8457bfa26c98e770ba8caac57d7a01b6f01d045838c3aa3c0cf3f3",
+      "edited": false
+    },
+    {
+      "path": "expert/open_scene/run.sh",
+      "source": "RESCUE_UZMAN_PILOT_POSE_FIX.zip",
+      "member": "run.sh",
+      "source_sha256": "1c707c10e695ae970116e974760ec184002e4f06fd58fb03306c7a5a17801fec",
+      "published_sha256": "2b54d626e37745e84efa28f8b0d4ff05bcc0a723e8bcda146668424390a93619",
+      "edited": true
+    },
+    {
+      "path": "expert/open_scene/reference.sdf",
+      "source": "RESCUE_UZMAN_PILOT_POSE_FIX.zip",
+      "member": "reference.sdf",
+      "source_sha256": "e4894efe5645a495166cbc6bbefbf2402bc579acaf12e7a275b3a099dd946806",
+      "published_sha256": "e4894efe5645a495166cbc6bbefbf2402bc579acaf12e7a275b3a099dd946806",
+      "edited": false
+    },
+    {
+      "path": "expert/open_scene/test_teacher.py",
+      "source": "RESCUE_UZMAN_PILOT_POSE_FIX.zip",
+      "member": "test_teacher.py",
+      "source_sha256": "bda09d3075130da60e8f99bb3f780d1669c15654d39fe42612970ff9061dfa97",
+      "published_sha256": "bda09d3075130da60e8f99bb3f780d1669c15654d39fe42612970ff9061dfa97",
+      "edited": false
+    },
+    {
+      "path": "expert/open_scene/README.md",
+      "source": "RESCUE_UZMAN_PILOT_POSE_FIX.zip",
+      "member": "README.md",
+      "source_sha256": "b88aae57828c01cda5c5f9fb30259fa2260cb9d8562cd95219df8248ab38795c",
+      "published_sha256": "b88aae57828c01cda5c5f9fb30259fa2260cb9d8562cd95219df8248ab38795c",
+      "edited": false
+    },
+    {
+      "path": "expert/open_scene/TEST_RESULTS.txt",
+      "source": "RESCUE_UZMAN_PILOT_POSE_FIX.zip",
+      "member": "TEST_RESULTS.txt",
+      "source_sha256": "9bbd3370e569a1a0725207ec86775f7fd4a5a97a72008a6c6f6f9be94768b502",
+      "published_sha256": "9bbd3370e569a1a0725207ec86775f7fd4a5a97a72008a6c6f6f9be94768b502",
+      "edited": false
+    },
+    {
+      "path": "expert/large_world/README.md",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "README.md",
+      "source_sha256": "8072aa23249b29b25c21dd6150c8327219e0961fc9a43466d7ed1d72f646558c",
+      "published_sha256": "8072aa23249b29b25c21dd6150c8327219e0961fc9a43466d7ed1d72f646558c",
+      "edited": false
+    },
+    {
+      "path": "expert/large_world/TEST_RESULTS.txt",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "TEST_RESULTS.txt",
+      "source_sha256": "2eb52b19134993882057e9a5baa00d03b14bddb1f543974dff9ee024cbd27eda",
+      "published_sha256": "2eb52b19134993882057e9a5baa00d03b14bddb1f543974dff9ee024cbd27eda",
+      "edited": false
+    },
+    {
+      "path": "expert/large_world/teacher.py",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "teacher.py",
+      "source_sha256": "536e0b7ce0d64b8fd97d81ca5998ac67464a23265d2a7e64d993f0c3d0df4b5b",
+      "published_sha256": "536e0b7ce0d64b8fd97d81ca5998ac67464a23265d2a7e64d993f0c3d0df4b5b",
+      "edited": false
+    },
+    {
+      "path": "expert/large_world/route.py",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "route.py",
+      "source_sha256": "41563f8ab62734917dd035222dfbfc329b3697243bc88c4a127b32224993cfb4",
+      "published_sha256": "41563f8ab62734917dd035222dfbfc329b3697243bc88c4a127b32224993cfb4",
+      "edited": false
+    },
+    {
+      "path": "expert/large_world/run.sh",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "run.sh",
+      "source_sha256": "6256608c06be1bc0d3676640360be035b20484461dee883815608499bf0017ed",
+      "published_sha256": "a1648537330b4d0e0b8b81aa62c4069b9c212819768523cbb86791e5451e57db",
+      "edited": true
+    },
+    {
+      "path": "expert/large_world/test_large.py",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "test_large.py",
+      "source_sha256": "66cbd8188285c2fbf78d7a15c8e40d1d7357fb609ff848d339cca344ed791871",
+      "published_sha256": "66cbd8188285c2fbf78d7a15c8e40d1d7357fb609ff848d339cca344ed791871",
+      "edited": false
+    },
+    {
+      "path": "expert/large_world/large_reference.sdf",
+      "source": "RESCUE_BUYUK_DUNYA_UZMAN.zip",
+      "member": "large_reference.sdf",
+      "source_sha256": "30cf7c4de6d484677bc035ee7b6a65375b7046323658b0ffa6e5ab7391bf46b5",
+      "published_sha256": "30cf7c4de6d484677bc035ee7b6a65375b7046323658b0ffa6e5ab7391bf46b5",
+      "edited": false
+    },
+    {
+      "path": "geometry_audit/route_clipped.py",
+      "source": "RESCUE_BUYUK_DUNYA_GEOMETRI_AUDIT.zip",
+      "member": "route_clipped.py",
+      "source_sha256": "6a5058dd20f0bf555753b63899eb60bc41efa4e5828a2d048f022ef0abc3c909",
+      "published_sha256": "6a5058dd20f0bf555753b63899eb60bc41efa4e5828a2d048f022ef0abc3c909",
+      "edited": false
+    },
+    {
+      "path": "geometry_audit/run_audit.sh",
+      "source": "RESCUE_BUYUK_DUNYA_GEOMETRI_AUDIT.zip",
+      "member": "run_audit.sh",
+      "source_sha256": "cc332c5d57f0ff469c8396846a1f46700312dfe1d156a61cbd4f52c3e5dda135",
+      "published_sha256": "fc60cf025505d7383e0661d72191201862a418b6b510f9ba3c94ee0015309ecc",
+      "edited": true
+    },
+    {
+      "path": "geometry_audit/audit.py",
+      "source": "RESCUE_BUYUK_DUNYA_GEOMETRI_AUDIT.zip",
+      "member": "audit.py",
+      "source_sha256": "7e07b9ae7451e9af0dbd1b37680ce35afc4f8f6be477c914779bd2b63270eecd",
+      "published_sha256": "7e07b9ae7451e9af0dbd1b37680ce35afc4f8f6be477c914779bd2b63270eecd",
+      "edited": false
+    },
+    {
+      "path": "geometry_audit/route_original.py",
+      "source": "RESCUE_BUYUK_DUNYA_GEOMETRI_AUDIT.zip",
+      "member": "route_original.py",
+      "source_sha256": "41563f8ab62734917dd035222dfbfc329b3697243bc88c4a127b32224993cfb4",
+      "published_sha256": "41563f8ab62734917dd035222dfbfc329b3697243bc88c4a127b32224993cfb4",
+      "edited": false
+    },
+    {
+      "path": "geometry_audit/PREVIOUS_GRID_ANALYSIS.json",
+      "source": "RESCUE_BUYUK_DUNYA_GEOMETRI_AUDIT.zip",
+      "member": "PREVIOUS_GRID_ANALYSIS.json",
+      "source_sha256": "9c29390c6379cc6ca65b850c40223f88403025da02e398b33ac9793f71326dfa",
+      "published_sha256": "9c29390c6379cc6ca65b850c40223f88403025da02e398b33ac9793f71326dfa",
+      "edited": false
+    },
+    {
+      "path": "geometry_audit/README.md",
+      "source": "RESCUE_BUYUK_DUNYA_GEOMETRI_AUDIT.zip",
+      "member": "README.md",
+      "source_sha256": "7788daa77b891508252e6f178e42b3beeda786b34adb8712928e0a319ed5fef7",
+      "published_sha256": "7788daa77b891508252e6f178e42b3beeda786b34adb8712928e0a319ed5fef7",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/README.md",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "README.md",
+      "source_sha256": "c140a1185d54bd6f2e4378128f1d165fb2325f32c0d54826b84345d03709f16f",
+      "published_sha256": "72c45ce334168b4a0c6152a5277d7d3c6e2014ac3c520b821b0a76117614b1d9",
+      "edited": true
+    },
+    {
+      "path": "v4_verification/README_DOGRULAMA.md",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "README_DOGRULAMA.md",
+      "source_sha256": "990ec18a564ccfec7a7e6ad344fa659112fbe9e15c95aa68b8d7bb7d98cc79ca",
+      "published_sha256": "853b37bd948d9a933b59e9894e7c51cae63ac6293fdaa863df102fd9aa7c3a73",
+      "edited": true
+    },
+    {
+      "path": "v4_verification/README_V2.md",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "README_V2.md",
+      "source_sha256": "ef203be68bc5783e7c5efd923a518cf84ba02c095a5ca303c7c3af0f9465e068",
+      "published_sha256": "f4760d1c598f17c9dca709bd8ea23a0700da029cddc46cbf56ea144d041c7304",
+      "edited": true
+    },
+    {
+      "path": "v4_verification/README_V3.md",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "README_V3.md",
+      "source_sha256": "9891fe113caa207a57984559218c595790d477137be96c373e91fe53989e2f25",
+      "published_sha256": "9891fe113caa207a57984559218c595790d477137be96c373e91fe53989e2f25",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/README_V4.md",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "README_V4.md",
+      "source_sha256": "ca6d7c4ca296904ef962ecf7c76ec3a89cd5cef0fd0ec15b826bab5315d3c5ac",
+      "published_sha256": "ca6d7c4ca296904ef962ecf7c76ec3a89cd5cef0fd0ec15b826bab5315d3c5ac",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/REPLAY_REPORT.json",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "REPLAY_REPORT.json",
+      "source_sha256": "c8bdcec9a512117496fdcd5149903c8588a3d3da3112f56487017305088b0ace",
+      "published_sha256": "c8bdcec9a512117496fdcd5149903c8588a3d3da3112f56487017305088b0ace",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/REPLAY_REPORT_V3.json",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "REPLAY_REPORT_V3.json",
+      "source_sha256": "c0999707fff8a391d1333cfe090302e752d1c8bd082a5864eebfb144a4e08bc7",
+      "published_sha256": "c0999707fff8a391d1333cfe090302e752d1c8bd082a5864eebfb144a4e08bc7",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/TEST_RESULTS.txt",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "TEST_RESULTS.txt",
+      "source_sha256": "08d53133927d649393f205381c964caeedce50e3511fc4f6bb0b68bf982e1bba",
+      "published_sha256": "08d53133927d649393f205381c964caeedce50e3511fc4f6bb0b68bf982e1bba",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/TEST_RESULTS_V2.txt",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "TEST_RESULTS_V2.txt",
+      "source_sha256": "cb114e3e790aae6c373ddc68b1b9bdeb66a499d13fb065e20029c64e94342a99",
+      "published_sha256": "cb114e3e790aae6c373ddc68b1b9bdeb66a499d13fb065e20029c64e94342a99",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/TEST_RESULTS_V3.txt",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "TEST_RESULTS_V3.txt",
+      "source_sha256": "11aa2018c3defc4d0770592f961568875d1bf18f8dea88c72ee3d73f2f135d3b",
+      "published_sha256": "11aa2018c3defc4d0770592f961568875d1bf18f8dea88c72ee3d73f2f135d3b",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/TEST_RESULTS_V4.txt",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "TEST_RESULTS_V4.txt",
+      "source_sha256": "3d98f7707c19675145d8aca4ff5d2ec11361144b5de81194dc4895b2d359b362",
+      "published_sha256": "3d98f7707c19675145d8aca4ff5d2ec11361144b5de81194dc4895b2d359b362",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/TRAIN_REPORT.json",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "TRAIN_REPORT.json",
+      "source_sha256": "6031c4ebdd74b6175c93d08d42ce75ab574de48621d43e94052e473155dd3fd6",
+      "published_sha256": "6031c4ebdd74b6175c93d08d42ce75ab574de48621d43e94052e473155dd3fd6",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/V4_IDENTITY_REPLAY.json",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "V4_IDENTITY_REPLAY.json",
+      "source_sha256": "25ee802b8b655f683172b120a49c3dea0226dc28e9e4d312c67ab331b695e314",
+      "published_sha256": "25ee802b8b655f683172b120a49c3dea0226dc28e9e4d312c67ab331b695e314",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/bootstrap_guard.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "bootstrap_guard.py",
+      "source_sha256": "0e424b8b30468633e8c3d7612007788695cb45cc6bc9e67005a1ba5f231ac638",
+      "published_sha256": "0e424b8b30468633e8c3d7612007788695cb45cc6bc9e67005a1ba5f231ac638",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/evaluate.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "evaluate.py",
+      "source_sha256": "8c9bcbac16f21b5742849748044d5e75042464d1b448ce194a04d95578070cdc",
+      "published_sha256": "8c9bcbac16f21b5742849748044d5e75042464d1b448ce194a04d95578070cdc",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/mission.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "mission.py",
+      "source_sha256": "9704664532ef702f17be1957418b133274fb2b30ba4720ab79c31f99b465d365",
+      "published_sha256": "9704664532ef702f17be1957418b133274fb2b30ba4720ab79c31f99b465d365",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/mission_core.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "mission_core.py",
+      "source_sha256": "5ec45cd93006bc625a27d17a4e28d6304e620560ccba775a9b2c558bc0ce71c2",
+      "published_sha256": "5ec45cd93006bc625a27d17a4e28d6304e620560ccba775a9b2c558bc0ce71c2",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/policy.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "policy.py",
+      "source_sha256": "e03802e73bda0d3b11dbc83f1e3b45ca06e54620ba994dcd18a222c63a615d0e",
+      "published_sha256": "e03802e73bda0d3b11dbc83f1e3b45ca06e54620ba994dcd18a222c63a615d0e",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/record_utils.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "record_utils.py",
+      "source_sha256": "fabda5f87724ae164a048889309a233b1e2d7752c98c527e9e83d6d5e6b27d92",
+      "published_sha256": "fabda5f87724ae164a048889309a233b1e2d7752c98c527e9e83d6d5e6b27d92",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/recovery.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "recovery.py",
+      "source_sha256": "e118f779ae343ec4df83c21fa423d4fdf03ed8abfd8272cc9dc058f0030f7561",
+      "published_sha256": "e118f779ae343ec4df83c21fa423d4fdf03ed8abfd8272cc9dc058f0030f7561",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/replay.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "replay.py",
+      "source_sha256": "9adefd5bf1ec8c9b7b80101c8d2386264779080302bb273048a84db07fbe90c0",
+      "published_sha256": "9adefd5bf1ec8c9b7b80101c8d2386264779080302bb273048a84db07fbe90c0",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/replay_v4_identity.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "replay_v4_identity.py",
+      "source_sha256": "e52bae9dc602d3d6b72bb178dfa95d54a0f4de3799be1a54f6a61248ff0d931c",
+      "published_sha256": "e52bae9dc602d3d6b72bb178dfa95d54a0f4de3799be1a54f6a61248ff0d931c",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/run.sh",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "run.sh",
+      "source_sha256": "56c134bb0a0f1dfe81109618f6b9e2bd64e91d0d41b61e3afd1f9c190dd4648d",
+      "published_sha256": "16ec70e798421bcb581f1a9324324df2d5f3ad3cdaae0edec740c2804fabc28a",
+      "edited": true
+    },
+    {
+      "path": "v4_verification/sahra_evidence.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "sahra_evidence.py",
+      "source_sha256": "0493f647183d5c8079fc6ded63a0f9402089c62a877d0706aa6858d2929f5363",
+      "published_sha256": "0493f647183d5c8079fc6ded63a0f9402089c62a877d0706aa6858d2929f5363",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/sahra_reference/camera_lidar_calibration.yaml",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "sahra_reference/camera_lidar_calibration.yaml",
+      "source_sha256": "5e642be9cf2d1ec0f6bf3fcd8a01e0ac8311e330d609e29b90a04f2956761db0",
+      "published_sha256": "5e642be9cf2d1ec0f6bf3fcd8a01e0ac8311e330d609e29b90a04f2956761db0",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/sahra_reference/localization_report.json",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "sahra_reference/localization_report.json",
+      "source_sha256": "f3520dfc7ffba75c78e1961ab45269fdd6f85291fdc912ca2c999efc3e1fef1b",
+      "published_sha256": "f3520dfc7ffba75c78e1961ab45269fdd6f85291fdc912ca2c999efc3e1fef1b",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/sahra_reference/localization_test.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "sahra_reference/localization_test.py",
+      "source_sha256": "ebc5addc7178360df87d83513ef30f172fc223791074b2ca1600f21157c43807",
+      "published_sha256": "ebc5addc7178360df87d83513ef30f172fc223791074b2ca1600f21157c43807",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/sahra_reference/thermal_localizer.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "sahra_reference/thermal_localizer.py",
+      "source_sha256": "24f77297728e379855ff458e1e1859b09ba124e706dde23ad17c946f69261640",
+      "published_sha256": "24f77297728e379855ff458e1e1859b09ba124e706dde23ad17c946f69261640",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/sahra_reference/victim_localization.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "sahra_reference/victim_localization.py",
+      "source_sha256": "2f650cc6b731f4ef73199be365b89fb28419fd2889483069bff96375a069ae34",
+      "published_sha256": "2f650cc6b731f4ef73199be365b89fb28419fd2889483069bff96375a069ae34",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/spin_policy.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "spin_policy.py",
+      "source_sha256": "a9e4f482790ceab53c2cd2b696a1cc123bc9f203de48e3074260bd856c3807c5",
+      "published_sha256": "a9e4f482790ceab53c2cd2b696a1cc123bc9f203de48e3074260bd856c3807c5",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/test_bootstrap.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "test_bootstrap.py",
+      "source_sha256": "fc269506e565d0987b0cc98bdd118fa19a38fff34233f3b1cfc35ee0e595e36f",
+      "published_sha256": "fc269506e565d0987b0cc98bdd118fa19a38fff34233f3b1cfc35ee0e595e36f",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/test_integration.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "test_integration.py",
+      "source_sha256": "dfae28f4a28002e3a2585f0baeb4ed0e79e4bc3699aa3d0206ec3afa4a95c8be",
+      "published_sha256": "dfae28f4a28002e3a2585f0baeb4ed0e79e4bc3699aa3d0206ec3afa4a95c8be",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/test_recovery.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "test_recovery.py",
+      "source_sha256": "bf86030a61f08a9eba6300cf10f8601fd5b6dc277cd3850b9025c2b9a0a021f4",
+      "published_sha256": "bf86030a61f08a9eba6300cf10f8601fd5b6dc277cd3850b9025c2b9a0a021f4",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/test_unified.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "test_unified.py",
+      "source_sha256": "bfbe819381164c360ed27c313f23dc944c9dee10b27fb9355ca23885ebb4e449",
+      "published_sha256": "bfbe819381164c360ed27c313f23dc944c9dee10b27fb9355ca23885ebb4e449",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/test_verification.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "test_verification.py",
+      "source_sha256": "1e622db5def61a619af7d97cf0215a7101e4dffb045a698405accc07d7cae6ff",
+      "published_sha256": "1e622db5def61a619af7d97cf0215a7101e4dffb045a698405accc07d7cae6ff",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/train_policy.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "train_policy.py",
+      "source_sha256": "0c03cab9e9afa0aa1c09bcb371688bf6962d7c3eda99d9fd6615770377696a68",
+      "published_sha256": "0c03cab9e9afa0aa1c09bcb371688bf6962d7c3eda99d9fd6615770377696a68",
+      "edited": false
+    },
+    {
+      "path": "v4_verification/verification.py",
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "verification.py",
+      "source_sha256": "8ceb8135ba3aa554863cdd8fd859d432d84a85f1bfae7ac3e905aff91eb0f62c",
+      "published_sha256": "8ceb8135ba3aa554863cdd8fd859d432d84a85f1bfae7ac3e905aff91eb0f62c",
+      "edited": false
+    },
+    {
+      "path": "evidence/live_rgb/LIVE_RAPOR.json",
+      "source": "GEMSTONE_CANLI_KANIT.zip",
+      "member": "LIVE_RAPOR.json",
+      "source_sha256": "a64597207cbfcd93dcffd40151aec11e941e923be4638307cf79254cd043319b",
+      "published_sha256": "a64597207cbfcd93dcffd40151aec11e941e923be4638307cf79254cd043319b",
+      "edited": false
+    },
+    {
+      "path": "evidence/multimodal/MULTI_RAPOR.json",
+      "source": "GEMSTONE_MULTIMODAL_KANIT.zip",
+      "member": "MULTI_RAPOR.json",
+      "source_sha256": "d6d14bd534b6329137cd6f6cfb57e06c3c23da557bfc25ae7c579e97a8968e40",
+      "published_sha256": "d6d14bd534b6329137cd6f6cfb57e06c3c23da557bfc25ae7c579e97a8968e40",
+      "edited": false
+    },
+    {
+      "path": "evidence/expert_open/INITIAL_POSE_DIAGNOSTIC.json",
+      "source": "RESCUE_UZMAN_PILOT_KANIT_pilot_20261208_145009_6929.zip",
+      "member": "INITIAL_POSE_DIAGNOSTIC.json",
+      "source_sha256": "db755abf4ba9f4eac439d145d276ce48eba12f485ae72e0aac9db29966d58c54",
+      "published_sha256": "db755abf4ba9f4eac439d145d276ce48eba12f485ae72e0aac9db29966d58c54",
+      "edited": false
+    },
+    {
+      "path": "evidence/expert_open/RECORDER_STATUS.json",
+      "source": "RESCUE_UZMAN_PILOT_KANIT_pilot_20261208_145009_6929.zip",
+      "member": "RECORDER_STATUS.json",
+      "source_sha256": "1c3893ed5736bb266b9ea4012eff08fe8bb4e5b963692a25a236356a8879e041",
+      "published_sha256": "1c3893ed5736bb266b9ea4012eff08fe8bb4e5b963692a25a236356a8879e041",
+      "edited": false
+    },
+    {
+      "path": "evidence/expert_open/episode_draft.json",
+      "source": "RESCUE_UZMAN_PILOT_KANIT_pilot_20261208_145009_6929.zip",
+      "member": "episode_draft.json",
+      "source_sha256": "713de7673d24e0ce45d44d89b5c28daf9316d82ff33268b7f68892799e09468d",
+      "published_sha256": "713de7673d24e0ce45d44d89b5c28daf9316d82ff33268b7f68892799e09468d",
+      "edited": false
+    },
+    {
+      "path": "evidence/expert_open/TEACHER_ORACLE_REPORT.json",
+      "source": "RESCUE_UZMAN_PILOT_KANIT_pilot_20261208_145009_6929.zip",
+      "member": "TEACHER_ORACLE_REPORT.json",
+      "source_sha256": "e53f7b990bb29d3b98db2ead54d02c8a86b420cc589582593b1672b2bc533d1c",
+      "published_sha256": "e53f7b990bb29d3b98db2ead54d02c8a86b420cc589582593b1672b2bc533d1c",
+      "edited": false
+    },
+    {
+      "path": "evidence/geometry/GEOMETRY_AUDIT.json",
+      "source": "RESCUE_GEOMETRY_AUDIT_KANIT_rescue_geometry_audit_20261208_151148.zip",
+      "member": "GEOMETRY_AUDIT.json",
+      "source_sha256": "2908dd805db218b6a2c08d50bba663273a44effdc06f82c69eb582e3057a1bfc",
+      "published_sha256": "2908dd805db218b6a2c08d50bba663273a44effdc06f82c69eb582e3057a1bfc",
+      "edited": false
+    },
+    {
+      "path": "evidence/v4/POSTRUN_EVALUATION.json",
+      "source": "VLA_BUTUNLESIK_V4_KANIT.zip",
+      "member": "POSTRUN_EVALUATION.json",
+      "source_sha256": "90a953d7aaea1000ad4c7fb636985e2771dd904a323b288c4a9d0db82448b4ce",
+      "published_sha256": "90a953d7aaea1000ad4c7fb636985e2771dd904a323b288c4a9d0db82448b4ce",
+      "edited": false
+    },
+    {
+      "path": "evidence/v4/mission/MISSION_REPORT.json",
+      "source": "VLA_BUTUNLESIK_V4_KANIT.zip",
+      "member": "mission/MISSION_REPORT.json",
+      "source_sha256": "f1a6d93f0260c2e1441cec1335e4d4c6b143206943a9f803bb5274a1d6c3a73d",
+      "published_sha256": "f1a6d93f0260c2e1441cec1335e4d4c6b143206943a9f803bb5274a1d6c3a73d",
+      "edited": false
+    },
+    {
+      "path": "evidence/GEMSTONE_FULL_RAPOR.json",
+      "source": "GEMSTONE_FULL_RAPOR.json",
+      "source_sha256": "7f6cb12103efdac1ee16249c5fd4da758051101dc00a3f9d7d9d549e81f4ce5e",
+      "published_sha256": "7f6cb12103efdac1ee16249c5fd4da758051101dc00a3f9d7d9d549e81f4ce5e",
+      "edited": false
+    }
+  ],
+  "local_only_binary_files": [
+    {
+      "source": "RESCUE_GEMSTONE_EDGE_PILOT.zip",
+      "member": "policy.npz",
+      "sha256": "f2de0f56d1b322734f2e0869abe9b0108ec683dbb2cf23ac40de58e8e55888e2",
+      "bytes": 22998
+    },
+    {
+      "source": "RESCUE_GEMSTONE_EDGE_PILOT.zip",
+      "member": "arzu_best.pt",
+      "sha256": "ccb75cb66af0bf9c45e78f397c8cc3097da52a344de0a76b665298fd2e4fc06b",
+      "bytes": 5484698
+    },
+    {
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "pretrained/rgb.pt",
+      "sha256": "e0341794127b804fc7a4c750e052d82fbca15c2d9ad4a89e225a6b04829fe09d",
+      "bytes": 117191
+    },
+    {
+      "source": "RESCUE_TEMPORAL_MULTIMODAL_V2.zip",
+      "member": "pretrained/rgbd.pt",
+      "sha256": "65baab46ddfad91589ea75767e817b7972bab606a54f31609db3e0f10958915b",
+      "bytes": 117225
+    },
+    {
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "arzu_best.pt",
+      "sha256": "ccb75cb66af0bf9c45e78f397c8cc3097da52a344de0a76b665298fd2e4fc06b",
+      "bytes": 5484698
+    },
+    {
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "policy.npz",
+      "sha256": "f2de0f56d1b322734f2e0869abe9b0108ec683dbb2cf23ac40de58e8e55888e2",
+      "bytes": 22998
+    },
+    {
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "replay_v2/global_map.npz",
+      "sha256": "fd4ff3fa0987ba6268ae9a1e35c75c7356cf38feef728d4e8b778fd497117eeb",
+      "bytes": 3251
+    },
+    {
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "replay_v2/lidar.npz",
+      "sha256": "e4f0365f9a454a4d9d40a01f372db09058fbd561b6b1d521fb9b11fea7582411",
+      "bytes": 2192
+    },
+    {
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "replay_v2/local_map.npz",
+      "sha256": "7b12a4c34f6dc3a4e3d3bfd195c527afa77317a89dbe932cfd218efb0cce57c3",
+      "bytes": 1176
+    },
+    {
+      "source": "RESCUE_VLA_V4_DOGRULAMA_DUZELTMESI.zip",
+      "member": "replay_v2/slam_map.npz",
+      "sha256": "547cefa7958e457e276692dad53c1f9befcea7fdad04758b6c3131d396b48c26",
+      "bytes": 1642
+    }
+  ]
+}

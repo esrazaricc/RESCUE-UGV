@@ -1,0 +1,9 @@
+test_clone (test_teacher.Tests.test_clone) ... ok
+test_guard (test_teacher.Tests.test_guard) ... ok
+test_pose_plugin (test_teacher.Tests.test_pose_plugin) ... ok
+test_relative (test_teacher.Tests.test_relative) ... ok
+test_sync (test_teacher.Tests.test_sync) ... ok
+test_truth_model (test_teacher.Tests.test_truth_model) ... ok
+test_truth_sync (test_teacher.Tests.test_truth_sync) ... ok
+Ran 7 tests in 0.007s
+OK

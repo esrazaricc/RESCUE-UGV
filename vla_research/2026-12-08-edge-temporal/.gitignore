@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv*/
+*.pt
+*.pth
+*.onnx
+*.npz
+*.npy
+*.zip
+*.tar.gz
+.env
+*.pem
+*.key

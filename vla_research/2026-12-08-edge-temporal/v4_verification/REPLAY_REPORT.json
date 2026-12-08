@@ -1,0 +1,399 @@
+{
+  "source": "previous actual YOLO predictions + actual stored depth; no new detector inference; one observation per independent scene view; no motion, no trajectory",
+  "n": 48,
+  "candidate_count": 32,
+  "depth_candidate_count": 17,
+  "actions": {
+    "EXPLORE": 16,
+    "VERIFY": 32,
+    "APPROACH": 0,
+    "REPORT": 0,
+    "STOP": 0
+  },
+  "rows": [
+    {
+      "id": "complex_002/view0",
+      "split": "val",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": 2.2194945335388185,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_002/view1",
+      "split": "val",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": 2.466244697570801,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_002/view2",
+      "split": "val",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": 2.1779855251312257,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_002/view3",
+      "split": "val",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_006/view0",
+      "split": "val",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_006/view1",
+      "split": "val",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_006/view2",
+      "split": "val",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_006/view3",
+      "split": "val",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_010/view0",
+      "split": "val",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": 1.393637228012085,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_010/view1",
+      "split": "val",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": 1.4713078737258911,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_010/view2",
+      "split": "val",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": 1.2680741548538208,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_010/view3",
+      "split": "val",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_014/view0",
+      "split": "val",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": 3.017727994918823,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_014/view1",
+      "split": "val",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": 3.3998040199279784,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_014/view2",
+      "split": "val",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_014/view3",
+      "split": "val",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_016/view0",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_016/view1",
+      "split": "test",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_016/view2",
+      "split": "test",
+      "recorded_label": "right",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_016/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_017/view0",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_017/view1",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_017/view2",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_017/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_018/view0",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": 2.1760455131530763,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_018/view1",
+      "split": "test",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": 2.467880630493164,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_018/view2",
+      "split": "test",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": 2.2330775260925293,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_018/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": true,
+      "depth_candidate": 0.6614071130752563,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_019/view0",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_019/view1",
+      "split": "test",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_019/view2",
+      "split": "test",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": 2.7709898948669434,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_019/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_020/view0",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_020/view1",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": 1.888873553276062,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_020/view2",
+      "split": "test",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": 2.1034984588623047,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_020/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": true,
+      "depth_candidate": 4.115341663360596,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_021/view0",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": 3.3499772548675537,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_021/view1",
+      "split": "test",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_021/view2",
+      "split": "test",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_021/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_022/view0",
+      "split": "test",
+      "recorded_label": "left",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_022/view1",
+      "split": "test",
+      "recorded_label": "center",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_022/view2",
+      "split": "test",
+      "recorded_label": "right",
+      "candidate": true,
+      "depth_candidate": null,
+      "first_action": "VERIFY"
+    },
+    {
+      "id": "complex_022/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_023/view0",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_023/view1",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_023/view2",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    },
+    {
+      "id": "complex_023/view3",
+      "split": "test",
+      "recorded_label": "none",
+      "candidate": false,
+      "depth_candidate": null,
+      "first_action": "EXPLORE"
+    }
+  ]
+}

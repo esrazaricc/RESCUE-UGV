@@ -1,0 +1,1 @@
+21/21 unittest cases passed (9 unified, 6 integration, 6 bootstrap). Python py_compile and bash -n passed. Real V2 archived map/scan replay: conditional spin gate passes with test-supplied valid TF/freshness. Original SLAM gate fails; strict path guard still fails. No live ROS/Gazebo run.\n

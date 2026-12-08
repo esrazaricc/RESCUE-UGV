@@ -1,0 +1,15 @@
+{
+  "type": "TRAINING_ORACLE_REPORT",
+  "victim_world_xy": [
+    3.0,
+    0.0
+  ],
+  "robot_world_pose": [
+    1.0151118663103886,
+    0.0007187712955031711,
+    -0.0004901153167122954,
+    0.2271982108060748
+  ],
+  "distance_to_model_origin_m": 1.9848882638309906,
+  "not_learned_localization": true
+}

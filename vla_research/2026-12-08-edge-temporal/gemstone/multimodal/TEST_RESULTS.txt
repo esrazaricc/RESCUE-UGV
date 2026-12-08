@@ -1,0 +1,17 @@
+test_candidate (test_multi.Tests.test_candidate) ... ok
+test_depth_layout (test_multi.Tests.test_depth_layout) ... ok
+test_depth_spread (test_multi.Tests.test_depth_spread) ... ok
+test_payload_invalid (test_multi.Tests.test_payload_invalid) ... ok
+test_pick (test_multi.Tests.test_pick) ... ok
+test_roundtrip (test_multi.Tests.test_roundtrip) ... ok
+test_stamps (test_multi.Tests.test_stamps) ... ok
+test_thermal_layout (test_multi.Tests.test_thermal_layout) ... ok
+test_decode (test_live.Tests.test_decode) ... ok
+test_match (test_live.Tests.test_match) ... ok
+test_receive (test_live.Tests.test_receive) ... REMOTE banner
+ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.033s
+
+OK

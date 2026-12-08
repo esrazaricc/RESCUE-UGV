@@ -1,0 +1,320 @@
+{
+  "no_motion": true,
+  "source": "live native Gazebo RGB; stationary scene",
+  "prompt": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "samples": [
+    {
+      "kind": "result",
+      "id": 0,
+      "stamp_ns": 2000000,
+      "png_sha256": "631f8c40140f5631a54d9cda40adeaa10186fc65fc31e4bba12643a73b21510b",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.542327880859375,
+            101.72518920898438,
+            162.4674072265625,
+            140.38888549804688
+          ],
+          "confidence": 0.7964192628860474
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.00015313060430344194,
+        "VERIFY": 0.9998468160629272,
+        "APPROACH": 1.1963337438747335e-11,
+        "REPORT": 1.3930888560775845e-11,
+        "STOP": 7.060553855985086e-13
+      },
+      "visual_ms": 434.018041996751,
+      "language_policy_ms": 16.017739006201737,
+      "rss_kib": 99852,
+      "file": "frame_000.png",
+      "round_trip_ms": 594.8356689996217
+    },
+    {
+      "kind": "result",
+      "id": 1,
+      "stamp_ns": 500000000,
+      "png_sha256": "a889dfd39c2768325056f0ed4da7909c3efa52f6e16447865cda40de2435511d",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            28.681884765625,
+            101.82839965820312,
+            162.51925659179688,
+            140.30929565429688
+          ],
+          "confidence": 0.7926387786865234
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.00016324414173141122,
+        "VERIFY": 0.9998366832733154,
+        "APPROACH": 1.2587325279311834e-11,
+        "REPORT": 1.4645035184557287e-11,
+        "STOP": 7.3218541689693e-13
+      },
+      "visual_ms": 371.09129699820187,
+      "language_policy_ms": 12.48045900138095,
+      "rss_kib": 99852,
+      "file": "frame_001.png",
+      "round_trip_ms": 506.11703300000954
+    },
+    {
+      "kind": "result",
+      "id": 2,
+      "stamp_ns": 1000000000,
+      "png_sha256": "c8ed0541474228b9271b4541dfe298b1cec746aa3a48de46c9c58a53a834df2e",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.475860595703125,
+            101.7625732421875,
+            162.42828369140625,
+            140.3980712890625
+          ],
+          "confidence": 0.7875111699104309
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.0001780368766048923,
+        "VERIFY": 0.9998219609260559,
+        "APPROACH": 1.3486011786467689e-11,
+        "REPORT": 1.5672478939632306e-11,
+        "STOP": 7.691777445008319e-13
+      },
+      "visual_ms": 370.9088210016489,
+      "language_policy_ms": 12.43561299634166,
+      "rss_kib": 99852,
+      "file": "frame_002.png",
+      "round_trip_ms": 488.3715369996935
+    },
+    {
+      "kind": "result",
+      "id": 3,
+      "stamp_ns": 1500000000,
+      "png_sha256": "a3be9d9af159df47aab3632b6f1745f8b743081b3e6fa812d4398f74d63cbcb4",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.093185424804688,
+            101.863037109375,
+            162.3740234375,
+            140.44305419921875
+          ],
+          "confidence": 0.7865750789642334
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.0001808788365451619,
+        "VERIFY": 0.9998190999031067,
+        "APPROACH": 1.365686643634012e-11,
+        "REPORT": 1.5867675229319644e-11,
+        "STOP": 7.761285104185278e-13
+      },
+      "visual_ms": 371.60270400636364,
+      "language_policy_ms": 12.404512002831325,
+      "rss_kib": 99852,
+      "file": "frame_003.png",
+      "round_trip_ms": 505.2066319994992
+    },
+    {
+      "kind": "result",
+      "id": 4,
+      "stamp_ns": 2000000000,
+      "png_sha256": "3655504082befce192e7e22d7f1321d5aec4d5827ebdda99beb7e3c159b2c310",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.345443725585938,
+            101.89791870117188,
+            162.3860321044922,
+            140.51675415039062
+          ],
+          "confidence": 0.7896255254745483
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.00017178156122099608,
+        "VERIFY": 0.9998282194137573,
+        "APPROACH": 1.3107923600708116e-11,
+        "REPORT": 1.5240357587043007e-11,
+        "STOP": 7.537027100525118e-13
+      },
+      "visual_ms": 370.5404599895701,
+      "language_policy_ms": 12.294724001549184,
+      "rss_kib": 99852,
+      "file": "frame_004.png",
+      "round_trip_ms": 638.0310229997121
+    },
+    {
+      "kind": "result",
+      "id": 5,
+      "stamp_ns": 2600000000,
+      "png_sha256": "bfd6750f235d37d6564199e0113723977b7174e9adb7a8449f17365883045b06",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.460861206054688,
+            101.94223022460938,
+            162.3573760986328,
+            140.50906372070312
+          ],
+          "confidence": 0.7887850999832153
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.00017424118414055556,
+        "VERIFY": 0.9998257756233215,
+        "APPROACH": 1.3256939816741475e-11,
+        "REPORT": 1.5410677942084838e-11,
+        "STOP": 7.598164718930489e-13
+      },
+      "visual_ms": 370.66790599783417,
+      "language_policy_ms": 12.37856099032797,
+      "rss_kib": 99852,
+      "file": "frame_005.png",
+      "round_trip_ms": 473.647961000097
+    },
+    {
+      "kind": "result",
+      "id": 6,
+      "stamp_ns": 3100000000,
+      "png_sha256": "436ab55a0355acb8a7f5d342d2ebdfc56c843c8988da0267e36ebde1af092d05",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.49810791015625,
+            102.05607604980469,
+            162.35403442382812,
+            140.4854278564453
+          ],
+          "confidence": 0.7865520715713501
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.000180949064088054,
+        "VERIFY": 0.9998190999031067,
+        "APPROACH": 1.3661087018557172e-11,
+        "REPORT": 1.5872487352242004e-11,
+        "STOP": 7.76301765925691e-13
+      },
+      "visual_ms": 370.94569799955934,
+      "language_policy_ms": 12.398277001921088,
+      "rss_kib": 99852,
+      "file": "frame_006.png",
+      "round_trip_ms": 540.701750000153
+    },
+    {
+      "kind": "result",
+      "id": 7,
+      "stamp_ns": 3600000000,
+      "png_sha256": "3596d688e46dc9aaaa2651c1c922b40681205132225c90190bd09935ac6530d0",
+      "intent": "FIND_APPROACH_REPORT",
+      "language_scores": {
+        "FIND_APPROACH_REPORT": 0.9808741211891174,
+        "FIND_REPORT": 0.015711281448602676,
+        "STOP": 0.002206008182838559,
+        "UNSUPPORTED": 0.0012085310881957412
+      },
+      "boxes": [
+        {
+          "xyxy": [
+            27.576248168945312,
+            102.15118408203125,
+            162.38412475585938,
+            140.47598266601562
+          ],
+          "confidence": 0.7826018929481506
+        }
+      ],
+      "proposal_only": "VERIFY",
+      "policy_scores": {
+        "EXPLORE": 0.0001934535539476201,
+        "VERIFY": 0.9998065829277039,
+        "APPROACH": 1.4406472542694004e-11,
+        "REPORT": 1.6723599935430933e-11,
+        "STOP": 8.063434360321142e-13
+      },
+      "visual_ms": 371.27074899035506,
+      "language_policy_ms": 12.387520997435786,
+      "rss_kib": 99852,
+      "file": "frame_007.png",
+      "round_trip_ms": 466.719903000012
+    }
+  ],
+  "status": "LIVE_RGB_LINK_PASS",
+  "limitations": [
+    "RGB only, no depth/thermal/odometry input",
+    "independent per-frame proposals; no temporal policy training",
+    "no physical camera or motor commands"
+  ],
+  "board": {
+    "kind": "ready",
+    "machine": "aarch64",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "model_sha256": "8bdddc48ccaa4fe71a67fbc8a19b34b8422e1ade21e9c1ded5596b723923637f",
+    "policy_sha256": "f2de0f56d1b322734f2e0869abe9b0108ec683dbb2cf23ac40de58e8e55888e2",
+    "no_motion": true
+  },
+  "unique_image_hashes": 8
+}

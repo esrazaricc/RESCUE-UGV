@@ -1,0 +1,31 @@
+test_grid_and_path (test_unified.Test.test_grid_and_path) ... ok
+test_language_changes_action (test_unified.Test.test_language_changes_action) ... ok
+test_no_invalid_depth (test_unified.Test.test_no_invalid_depth) ... ok
+test_prompt (test_unified.Test.test_prompt) ... ok
+test_scan (test_unified.Test.test_scan) ... ok
+test_sequence (test_unified.Test.test_sequence) ... ok
+test_stop_and_unsupported (test_unified.Test.test_stop_and_unsupported) ... ok
+test_sync (test_unified.Test.test_sync) ... ok
+test_track (test_unified.Test.test_track) ... ok
+test_45_degree_only_and_retry (test_integration.Integration.test_45_degree_only_and_retry) ... ok
+test_prior_spin_unknown_inside_rejected (test_integration.Integration.test_prior_spin_unknown_inside_rejected) ... ok
+test_spin_obstacle_rejected (test_integration.Integration.test_spin_obstacle_rejected) ... ok
+test_terminal_memory (test_integration.Integration.test_terminal_memory) ... ok
+test_thermal_candidate (test_integration.Integration.test_thermal_candidate) ... ok
+test_thermal_decode (test_integration.Integration.test_thermal_decode) ... ok
+test_actual_recorded_geometry (test_bootstrap.TestBootstrap.test_actual_recorded_geometry) ... ok
+test_bad_scan (test_bootstrap.TestBootstrap.test_bad_scan) ... ok
+test_combination_gate (test_bootstrap.TestBootstrap.test_combination_gate) ... ok
+test_no_mutation (test_bootstrap.TestBootstrap.test_no_mutation) ... ok
+test_obstacle_unknown_and_inflation (test_bootstrap.TestBootstrap.test_obstacle_unknown_and_inflation) ... ok
+test_stale_or_bad_tf (test_bootstrap.TestBootstrap.test_stale_or_bad_tf) ... ok
+test_bounded (test_recovery.RecoveryTest.test_bounded) ... ok
+test_pose_error (test_recovery.RecoveryTest.test_pose_error) ... ok
+test_pose_transform (test_recovery.RecoveryTest.test_pose_transform) ... ok
+test_stale_global_only (test_recovery.RecoveryTest.test_stale_global_only) ... ok
+test_verified_stop (test_recovery.RecoveryTest.test_verified_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.049s
+
+OK

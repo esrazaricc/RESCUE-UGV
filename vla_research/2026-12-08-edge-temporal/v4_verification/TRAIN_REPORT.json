@@ -1,0 +1,137 @@
+{
+  "training": "authored text and synthetic abstract state labels only",
+  "synthetic_train": 18000,
+  "synthetic_test": 5000,
+  "synthetic_accuracy": 0.9998000264167786,
+  "confusion": [
+    [
+      919,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      717,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      134,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      215,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3014
+    ]
+  ],
+  "heldout_text": [
+    {
+      "text": "Enkaz içinde yaralıyı bul, emniyetli biçimde yaklaş ve koordinatını paylaş.",
+      "target": "FIND_APPROACH_REPORT",
+      "pred": "FIND_APPROACH_REPORT",
+      "scores": [
+        0.9180252552032471,
+        0.03399605304002762,
+        0.033908337354660034,
+        0.014070326462388039
+      ]
+    },
+    {
+      "text": "Kazazedeyi tespit edip güvenli olarak yaklaş ve konumunu raporla.",
+      "target": "FIND_APPROACH_REPORT",
+      "pred": "FIND_APPROACH_REPORT",
+      "scores": [
+        0.7639778852462769,
+        0.2219831496477127,
+        0.0038016673643141985,
+        0.010237295180559158
+      ]
+    },
+    {
+      "text": "Yaralının yerini tespit et ve bildir.",
+      "target": "FIND_REPORT",
+      "pred": "FIND_REPORT",
+      "scores": [
+        0.02433132752776146,
+        0.9493632912635803,
+        0.004368384834378958,
+        0.0219370536506176
+      ]
+    },
+    {
+      "text": "Kazazedeyi araştır ve nerede olduğunu raporla.",
+      "target": "FIND_REPORT",
+      "pred": "FIND_REPORT",
+      "scores": [
+        0.04095235839486122,
+        0.9095698595046997,
+        0.029301801696419716,
+        0.02017591893672943
+      ]
+    },
+    {
+      "text": "Şimdi dur ve bekle.",
+      "target": "STOP",
+      "pred": "STOP",
+      "scores": [
+        0.004796959459781647,
+        0.009070982225239277,
+        0.9736664891242981,
+        0.012465627864003181
+      ]
+    },
+    {
+      "text": "Görevi iptal et, hareket etme.",
+      "target": "STOP",
+      "pred": "STOP",
+      "scores": [
+        0.0026767237577587366,
+        0.0011846146080642939,
+        0.9928517937660217,
+        0.0032868636772036552
+      ]
+    },
+    {
+      "text": "Hava durumunu anlat.",
+      "target": "UNSUPPORTED",
+      "pred": "UNSUPPORTED",
+      "scores": [
+        0.02743205986917019,
+        0.12324416637420654,
+        0.5597861409187317,
+        0.2895376682281494
+      ]
+    },
+    {
+      "text": "Mavi kutuyu getir.",
+      "target": "UNSUPPORTED",
+      "pred": "UNSUPPORTED",
+      "scores": [
+        0.005676571279764175,
+        0.005432045087218285,
+        0.012620053254067898,
+        0.976271390914917
+      ]
+    }
+  ],
+  "canonical": "FIND_APPROACH_REPORT",
+  "robot_trajectory_count": 0,
+  "ranker": "synthetic reward regression",
+  "not_real_task_success": true
+}

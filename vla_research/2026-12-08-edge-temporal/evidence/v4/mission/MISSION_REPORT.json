@@ -1,0 +1,2586 @@
+{
+  "prompt": "Enkaz alanındaki kazazedeyi bul, doğrula, güvenli şekilde yaklaş ve konumunu bildir.",
+  "intent": "FIND_APPROACH_REPORT",
+  "language_scores": {
+    "FIND_APPROACH_REPORT": 0.9808741211891174,
+    "FIND_REPORT": 0.015711279585957527,
+    "STOP": 0.0022060091141611338,
+    "UNSUPPORTED": 0.0012085310881957412
+  },
+  "status": "CANDIDATE_REPORTED",
+  "steps": [
+    {
+      "step": 0,
+      "stamps_ns": {
+        "rgb": 29700000000,
+        "depth": 29700000000,
+        "lidar": 29600000000,
+        "odom": 29700000000
+      },
+      "pose": [
+        1.3448243544822328e-18,
+        1.0520874321171341e-35,
+        1.7260169336117908e-17
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999690055847168,
+        "VERIFY": 3.103791823377833e-05,
+        "APPROACH": 1.1007520443100452e-13,
+        "REPORT": 7.842614361749933e-14,
+        "STOP": 3.277918572425903e-13
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 29700000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.3458522008066063e-18,
+        1.0538641644159662e-35,
+        1.7164941342640453e-17,
+        -4.338902938767496e-20,
+        1.0025272200157822e-18
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 2.046862869259201,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.577187870846475,
+          "scan": {
+            "ok": true,
+            "valid": 328,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.130129098892212
+          },
+          "age_sim_s": 0.3,
+          "age_wall_s": 0.3856823040000563,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 2.046862840652466,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 2,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              1.3448243544822328e-18,
+              1.0520874321171341e-35
+            ],
+            "yaw": -0.7853981633974483,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 2.046862869259201,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.577187870846475,
+              "scan": {
+                "ok": true,
+                "valid": 328,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.130129098892212
+              },
+              "age_sim_s": 0.3,
+              "age_wall_s": 0.3949440430001232,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            5.365238340895055e-11,
+            -4.146666523570436e-11,
+            -0.7923999985445174
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          1.3448243544822328e-18,
+          1.0520874321171341e-35
+        ],
+        "yaw": -0.7853981633974483,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    },
+    {
+      "step": 1,
+      "stamps_ns": {
+        "rgb": 37200000000,
+        "depth": 37200000000,
+        "lidar": 37200000000,
+        "odom": 37200000000
+      },
+      "pose": [
+        5.365238340895055e-11,
+        -4.146666523570436e-11,
+        -0.7923999985445174
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999685287475586,
+        "VERIFY": 3.149726035189815e-05,
+        "APPROACH": 1.0724138455519769e-13,
+        "REPORT": 7.570455899533549e-14,
+        "STOP": 3.0529723714367574e-13
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 37200000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        5.365238340895055e-11,
+        -4.146666523570436e-11,
+        -0.7923999985445174,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 2.0215291200856678,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.577187870810419,
+          "scan": {
+            "ok": true,
+            "valid": 328,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.1301088333129883
+          },
+          "age_sim_s": 0.143,
+          "age_wall_s": 0.10990295600004174,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 2.021529197692871,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 1,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              5.365238340895055e-11,
+              -4.146666523570436e-11
+            ],
+            "yaw": -1.5777981619419656,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 2.0215291200856678,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.577187870810419,
+              "scan": {
+                "ok": true,
+                "valid": 328,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.1301088333129883
+              },
+              "age_sim_s": 0.143,
+              "age_wall_s": 0.12251952999986315,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            8.1125663667046e-11,
+            -2.4815158406039767e-11,
+            -1.5859999972639047
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          5.365238340895055e-11,
+          -4.146666523570436e-11
+        ],
+        "yaw": -1.5777981619419656,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    },
+    {
+      "step": 2,
+      "stamps_ns": {
+        "rgb": 44800000000,
+        "depth": 44800000000,
+        "lidar": 44800000000,
+        "odom": 44800000000
+      },
+      "pose": [
+        8.1125663667046e-11,
+        -2.4815158406039767e-11,
+        -1.5859999972639047
+      ],
+      "boxes": [],
+      "candidate": null,
+      "track_count": 0,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9999680519104004,
+        "VERIFY": 3.1963423680281267e-05,
+        "APPROACH": 1.0447991484561353e-13,
+        "REPORT": 7.30772931859143e-14,
+        "STOP": 2.8434681909397796e-13
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 44800000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        8.1125663667046e-11,
+        -2.4815158406039767e-11,
+        -1.5859999972639045,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9989234755217837,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.5771878707788878,
+          "scan": {
+            "ok": true,
+            "valid": 328,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.129905939102173
+          },
+          "age_sim_s": 0.146,
+          "age_wall_s": 0.11092166400021597,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 1.998923420906067,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 1,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              8.1125663667046e-11,
+              -2.4815158406039767e-11
+            ],
+            "yaw": -2.371398160661353,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.24999999999999992,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.23106118387278374,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9989234755217837,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.5771878707788878,
+              "scan": {
+                "ok": true,
+                "valid": 328,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.129905939102173
+              },
+              "age_sim_s": 0.146,
+              "age_wall_s": 0.12721908200001053,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            9.190953890199773e-11,
+            3.9903614248024625e-11,
+            -2.383399995802338
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          8.1125663667046e-11,
+          -2.4815158406039767e-11
+        ],
+        "yaw": -2.371398160661353,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.24999999999999992,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.23106118387278374
+    },
+    {
+      "step": 3,
+      "stamps_ns": {
+        "rgb": 52400000000,
+        "depth": 52400000000,
+        "lidar": 52400000000,
+        "odom": 52400000000
+      },
+      "pose": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            197.42221069335938,
+            81.32293701171875,
+            319.7388610839844,
+            149.48495483398438
+          ],
+          "conf": 0.8711913824081421
+        }
+      ],
+      "candidate": {
+        "conf": 0.8711913824081421,
+        "box": [
+          197.42221069335938,
+          81.32293701171875,
+          319.7388610839844,
+          149.48495483398438
+        ],
+        "bearing": -0.44337083175258696,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.4123094081878662,
+        "pose": [
+          9.190953890199773e-11,
+          3.9903614248024625e-11,
+          -2.383399995802338
+        ]
+      },
+      "track_count": 1,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 3.910283794539282e-06,
+        "VERIFY": 0.9999960660934448,
+        "APPROACH": 7.690491039130665e-13,
+        "REPORT": 6.7767444216979e-13,
+        "STOP": 6.523035963375973e-14
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 52400000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 4,
+      "stamps_ns": {
+        "rgb": 52600000000,
+        "depth": 52600000000,
+        "lidar": 52600000000,
+        "odom": 52600000000
+      },
+      "pose": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            197.42221069335938,
+            81.32293701171875,
+            319.7388610839844,
+            149.48495483398438
+          ],
+          "conf": 0.8711913824081421
+        }
+      ],
+      "candidate": {
+        "conf": 0.8711913824081421,
+        "box": [
+          197.42221069335938,
+          81.32293701171875,
+          319.7388610839844,
+          149.48495483398438
+        ],
+        "bearing": -0.44337083175258696,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.4123094081878662,
+        "pose": [
+          9.190953890199773e-11,
+          3.9903614248024625e-11,
+          -2.383399995802338
+        ]
+      },
+      "track_count": 2,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 4.162355253356509e-06,
+        "VERIFY": 0.9999958276748657,
+        "APPROACH": 2.070672744380886e-09,
+        "REPORT": 2.234929130651153e-09,
+        "STOP": 1.8189086575890606e-13
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 52600000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 5,
+      "stamps_ns": {
+        "rgb": 52800000000,
+        "depth": 52800000000,
+        "lidar": 52800000000,
+        "odom": 52800000000
+      },
+      "pose": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            197.42221069335938,
+            81.32293701171875,
+            319.7388610839844,
+            149.48495483398438
+          ],
+          "conf": 0.8711913824081421
+        }
+      ],
+      "candidate": {
+        "conf": 0.8711913824081421,
+        "box": [
+          197.42221069335938,
+          81.32293701171875,
+          319.7388610839844,
+          149.48495483398438
+        ],
+        "bearing": -0.44337083175258696,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.4123094081878662,
+        "pose": [
+          9.190953890199773e-11,
+          3.9903614248024625e-11,
+          -2.383399995802338
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 1.837078707467299e-05,
+        "VERIFY": 0.9998551607131958,
+        "APPROACH": 4.5449276512954384e-05,
+        "REPORT": 8.109391637844965e-05,
+        "STOP": 9.842168746665436e-12
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 52800000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 6,
+      "stamps_ns": {
+        "rgb": 53000000000,
+        "depth": 53000000000,
+        "lidar": 53000000000,
+        "odom": 53000000000
+      },
+      "pose": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            197.42221069335938,
+            81.32293701171875,
+            319.7388610839844,
+            149.48495483398438
+          ],
+          "conf": 0.8711913824081421
+        }
+      ],
+      "candidate": {
+        "conf": 0.8711913824081421,
+        "box": [
+          197.42221069335938,
+          81.32293701171875,
+          319.7388610839844,
+          149.48495483398438
+        ],
+        "bearing": -0.44337083175258696,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.4123094081878662,
+        "pose": [
+          9.190953890199773e-11,
+          3.9903614248024625e-11,
+          -2.383399995802338
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 0.004470351617783308,
+        "VERIFY": 0.9940133690834045,
+        "APPROACH": 0.0005756612517870963,
+        "REPORT": 0.0009405852761119604,
+        "STOP": 5.158183213893608e-08
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 53000000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 7,
+      "stamps_ns": {
+        "rgb": 53200000000,
+        "depth": 53200000000,
+        "lidar": 53200000000,
+        "odom": 53200000000
+      },
+      "pose": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            197.42221069335938,
+            81.32293701171875,
+            319.7388610839844,
+            149.48495483398438
+          ],
+          "conf": 0.8711913824081421
+        }
+      ],
+      "candidate": {
+        "conf": 0.8711913824081421,
+        "box": [
+          197.42221069335938,
+          81.32293701171875,
+          319.7388610839844,
+          149.48495483398438
+        ],
+        "bearing": -0.44337083175258696,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.4123094081878662,
+        "pose": [
+          9.190953890199773e-11,
+          3.9903614248024625e-11,
+          -2.383399995802338
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.9878550171852112,
+        "VERIFY": 0.004409325774759054,
+        "APPROACH": 0.0007703689625486732,
+        "REPORT": 0.0010709543712437153,
+        "STOP": 0.005894331261515617
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 53200000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        9.190953890199773e-11,
+        3.9903614248024625e-11,
+        -2.383399995802338,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9806632432672622,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.577187870746442,
+          "scan": {
+            "ok": true,
+            "valid": 327,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.1299214363098145
+          },
+          "age_sim_s": 0.153,
+          "age_wall_s": 0.09670681800025704,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 1.9806634187698364,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 1,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              9.190953890199773e-11,
+              3.9903614248024625e-11
+            ],
+            "yaw": 3.1143871479798,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.24999999999999978,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.23106118387278368,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9806632432672622,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.577187870746442,
+              "scan": {
+                "ok": true,
+                "valid": 327,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.1299214363098145
+              },
+              "age_sim_s": 0.153,
+              "age_wall_s": 0.1115821280000091,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            1.4553746482517995e-11,
+            3.036619079759249e-11,
+            3.0975336057083145
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          9.190953890199773e-11,
+          3.9903614248024625e-11
+        ],
+        "yaw": 3.1143871479798,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.24999999999999978,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.23106118387278368
+    },
+    {
+      "step": 8,
+      "stamps_ns": {
+        "rgb": 60800000000,
+        "depth": 60800000000,
+        "lidar": 60800000000,
+        "odom": 60800000000
+      },
+      "pose": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            80.16079711914062,
+            60.56565856933594,
+            320.0,
+            168.2588653564453
+          ],
+          "conf": 0.6924697756767273
+        }
+      ],
+      "candidate": {
+        "conf": 0.6924697756767273,
+        "box": [
+          80.16079711914062,
+          60.56565856933594,
+          320.0,
+          168.2588653564453
+        ],
+        "bearing": -0.18410394046046502,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.1633672714233398,
+        "pose": [
+          1.4553746482517995e-11,
+          3.036619079759249e-11,
+          3.0975336057083145
+        ]
+      },
+      "track_count": 1,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 0.00018466604524292052,
+        "VERIFY": 0.9998154044151306,
+        "APPROACH": 1.4588269828252898e-11,
+        "REPORT": 1.3715812340053812e-11,
+        "STOP": 4.847855515459354e-13
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 60800000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 9,
+      "stamps_ns": {
+        "rgb": 61000000000,
+        "depth": 61000000000,
+        "lidar": 61000000000,
+        "odom": 61000000000
+      },
+      "pose": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            80.16079711914062,
+            60.56565856933594,
+            320.0,
+            168.2588653564453
+          ],
+          "conf": 0.6924697756767273
+        }
+      ],
+      "candidate": {
+        "conf": 0.6924697756767273,
+        "box": [
+          80.16079711914062,
+          60.56565856933594,
+          320.0,
+          168.2588653564453
+        ],
+        "bearing": -0.18410394046046502,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.1633672714233398,
+        "pose": [
+          1.4553746482517995e-11,
+          3.036619079759249e-11,
+          3.0975336057083145
+        ]
+      },
+      "track_count": 2,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 1.100975805456983e-05,
+        "VERIFY": 0.9999890327453613,
+        "APPROACH": 1.0030373864822195e-08,
+        "REPORT": 1.123721560247759e-08,
+        "STOP": 8.437484651929728e-13
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 61000000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 10,
+      "stamps_ns": {
+        "rgb": 61200000000,
+        "depth": 61200000000,
+        "lidar": 61200000000,
+        "odom": 61200000000
+      },
+      "pose": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            80.16079711914062,
+            60.56565856933594,
+            320.0,
+            168.2588653564453
+          ],
+          "conf": 0.6924697756767273
+        }
+      ],
+      "candidate": {
+        "conf": 0.6924697756767273,
+        "box": [
+          80.16079711914062,
+          60.56565856933594,
+          320.0,
+          168.2588653564453
+        ],
+        "bearing": -0.18410394046046502,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.1633672714233398,
+        "pose": [
+          1.4553746482517995e-11,
+          3.036619079759249e-11,
+          3.0975336057083145
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 4.0519462345400825e-05,
+        "VERIFY": 0.9994035959243774,
+        "APPROACH": 0.00019253774371463805,
+        "REPORT": 0.00036332185845822096,
+        "STOP": 4.036749406965967e-11
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 61200000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 11,
+      "stamps_ns": {
+        "rgb": 61400000000,
+        "depth": 61400000000,
+        "lidar": 61400000000,
+        "odom": 61400000000
+      },
+      "pose": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            80.16079711914062,
+            60.56565856933594,
+            320.0,
+            168.2588653564453
+          ],
+          "conf": 0.6924697756767273
+        }
+      ],
+      "candidate": {
+        "conf": 0.6924697756767273,
+        "box": [
+          80.16079711914062,
+          60.56565856933594,
+          320.0,
+          168.2588653564453
+        ],
+        "bearing": -0.18410394046046502,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.1633672714233398,
+        "pose": [
+          1.4553746482517995e-11,
+          3.036619079759249e-11,
+          3.0975336057083145
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 0.011133492924273014,
+        "VERIFY": 0.9819082617759705,
+        "APPROACH": 0.002454197034239769,
+        "REPORT": 0.004503800068050623,
+        "STOP": 2.5663405267550843e-07
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 61400000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 12,
+      "stamps_ns": {
+        "rgb": 61600000000,
+        "depth": 61600000000,
+        "lidar": 61600000000,
+        "odom": 61600000000
+      },
+      "pose": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            80.16079711914062,
+            60.56565856933594,
+            320.0,
+            168.2588653564453
+          ],
+          "conf": 0.6924697756767273
+        }
+      ],
+      "candidate": {
+        "conf": 0.6924697756767273,
+        "box": [
+          80.16079711914062,
+          60.56565856933594,
+          320.0,
+          168.2588653564453
+        ],
+        "bearing": -0.18410394046046502,
+        "distance": null,
+        "xy": null,
+        "depth_spread": 1.1633672714233398,
+        "pose": [
+          1.4553746482517995e-11,
+          3.036619079759249e-11,
+          3.0975336057083145
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": false,
+      "action": "EXPLORE",
+      "scores": {
+        "EXPLORE": 0.985116183757782,
+        "VERIFY": 0.0018479605205357075,
+        "APPROACH": 0.0012169649126008153,
+        "REPORT": 0.0016770955407992005,
+        "STOP": 0.010141750797629356
+      },
+      "execution": "succeeded",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 61600000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.4553746482517995e-11,
+        3.036619079759249e-11,
+        3.0975336057083145,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert",
+      "spin_preflight": {
+        "global": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "slam": {
+          "ok": false,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9668628710473404,
+          "unknown_cells": 11,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "local": {
+          "ok": true,
+          "radius_m": 0.8832035411094441,
+          "center_cost": 0,
+          "clearance_m": 1.9730076405748416,
+          "unknown_cells": 0,
+          "lethal_cells": 0,
+          "outside_cells": 0,
+          "inflated_253_cells": 0
+        },
+        "sensor_support": {
+          "ok": true,
+          "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+          "unknown_fraction": 0.02576112412177986,
+          "unknown_cells": 11,
+          "nearest_unknown_m": 0.57718787082234,
+          "scan": {
+            "ok": true,
+            "valid": 327,
+            "rays": 360,
+            "invalid": 0,
+            "min_m": 2.129991292953491
+          },
+          "age_sim_s": 0.142,
+          "age_wall_s": 0.09726333500020701,
+          "no_map_edit": true,
+          "path_permission": false
+        }
+      },
+      "path_preflight": {
+        "global": {
+          "clearance_m": 1.9668627977371216,
+          "safe": true
+        },
+        "slam": {
+          "clearance_m": 0.496124804019928,
+          "safe": false
+        },
+        "local": {
+          "clearance_m": 1.9730077981948853,
+          "safe": true
+        }
+      },
+      "ranked_candidates": 1,
+      "candidate_attempts": [
+        {
+          "candidate": {
+            "kind": "spin",
+            "xy": [
+              1.4553746482517995e-11,
+              3.036619079759249e-11
+            ],
+            "yaw": 2.312135442310866,
+            "delta": -0.7853981633974483,
+            "features": [
+              0,
+              0.25,
+              0.5236447520184544,
+              0.25,
+              0.6556209325790405,
+              1
+            ],
+            "target": null
+          },
+          "score": 0.2310611838727838,
+          "reason": "succeeded",
+          "gates": {
+            "global": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "slam": {
+              "ok": false,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9668628710473404,
+              "unknown_cells": 11,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "local": {
+              "ok": true,
+              "radius_m": 0.8832035411094441,
+              "center_cost": 0,
+              "clearance_m": 1.9730076405748416,
+              "unknown_cells": 0,
+              "lethal_cells": 0,
+              "outside_cells": 0,
+              "inflated_253_cells": 0
+            },
+            "sensor_support": {
+              "ok": true,
+              "reason": "SIM_SPIN_SENSOR_CORROBORATION",
+              "unknown_fraction": 0.02576112412177986,
+              "unknown_cells": 11,
+              "nearest_unknown_m": 0.57718787082234,
+              "scan": {
+                "ok": true,
+                "valid": 327,
+                "rays": 360,
+                "invalid": 0,
+                "min_m": 2.129991292953491
+              },
+              "age_sim_s": 0.142,
+              "age_wall_s": 0.11385358799998357,
+              "no_map_edit": true,
+              "path_permission": false
+            }
+          },
+          "terminal_pose": [
+            1.921047373177251e-11,
+            -6.6066307461402175e-12,
+            2.2983736069965492
+          ]
+        }
+      ],
+      "selected_candidate": {
+        "kind": "spin",
+        "xy": [
+          1.4553746482517995e-11,
+          3.036619079759249e-11
+        ],
+        "yaw": 2.312135442310866,
+        "delta": -0.7853981633974483,
+        "features": [
+          0,
+          0.25,
+          0.5236447520184544,
+          0.25,
+          0.6556209325790405,
+          1
+        ],
+        "target": null
+      },
+      "candidate_score": 0.2310611838727838
+    },
+    {
+      "step": 13,
+      "stamps_ns": {
+        "rgb": 69200000000,
+        "depth": 69200000000,
+        "lidar": 69200000000,
+        "odom": 69200000000
+      },
+      "pose": [
+        1.921047373177251e-11,
+        -6.6066307461402175e-12,
+        2.2983736069965492
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            78.4582290649414,
+            56.177738189697266,
+            319.9437561035156,
+            173.51931762695312
+          ],
+          "conf": 0.6769841313362122
+        }
+      ],
+      "candidate": {
+        "conf": 0.6769841313362122,
+        "box": [
+          78.4582290649414,
+          56.177738189697266,
+          319.9437561035156,
+          173.51931762695312
+        ],
+        "bearing": -0.1801360559499656,
+        "distance": 1.7119847536087036,
+        "xy": [
+          -1.1305175244315235,
+          1.7306375060239296
+        ],
+        "depth_spread": 0.36926424503326416,
+        "pose": [
+          1.921047373177251e-11,
+          -6.6066307461402175e-12,
+          2.2983736069965492
+        ]
+      },
+      "track_count": 1,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 0.00022750732023268938,
+        "VERIFY": 0.9997724890708923,
+        "APPROACH": 1.4752478752488862e-11,
+        "REPORT": 1.319604234911731e-11,
+        "STOP": 3.6806720323488695e-13
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 69200000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.921047373177251e-11,
+        -6.6066307461402175e-12,
+        2.2983736069965492,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 14,
+      "stamps_ns": {
+        "rgb": 69400000000,
+        "depth": 69400000000,
+        "lidar": 69400000000,
+        "odom": 69400000000
+      },
+      "pose": [
+        1.921047373177251e-11,
+        -6.6066307461402175e-12,
+        2.2983736069965492
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            78.4582290649414,
+            56.177738189697266,
+            319.9437561035156,
+            173.51931762695312
+          ],
+          "conf": 0.6769841313362122
+        }
+      ],
+      "candidate": {
+        "conf": 0.6769841313362122,
+        "box": [
+          78.4582290649414,
+          56.177738189697266,
+          319.9437561035156,
+          173.51931762695312
+        ],
+        "bearing": -0.1801360559499656,
+        "distance": 1.7119847536087036,
+        "xy": [
+          -1.1305175244315235,
+          1.7306375060239296
+        ],
+        "depth_spread": 0.36926424503326416,
+        "pose": [
+          1.921047373177251e-11,
+          -6.6066307461402175e-12,
+          2.2983736069965492
+        ]
+      },
+      "track_count": 2,
+      "repeat_depth_evidence": false,
+      "action": "VERIFY",
+      "scores": {
+        "EXPLORE": 1.0303310773451813e-05,
+        "VERIFY": 0.9999897480010986,
+        "APPROACH": 9.153100499759148e-09,
+        "REPORT": 9.811044421326187e-09,
+        "STOP": 5.974046127579791e-13
+      },
+      "execution": "fresh_stationary_observation",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 69400000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.921047373177251e-11,
+        -6.6066307461402175e-12,
+        2.2983736069965492,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    },
+    {
+      "step": 15,
+      "stamps_ns": {
+        "rgb": 69600000000,
+        "depth": 69600000000,
+        "lidar": 69600000000,
+        "odom": 69600000000
+      },
+      "pose": [
+        1.921047373177251e-11,
+        -6.6066307461402175e-12,
+        2.2983736069965492
+      ],
+      "boxes": [
+        {
+          "xyxy": [
+            78.4582290649414,
+            56.177738189697266,
+            319.9437561035156,
+            173.51931762695312
+          ],
+          "conf": 0.6769841313362122
+        }
+      ],
+      "candidate": {
+        "conf": 0.6769841313362122,
+        "box": [
+          78.4582290649414,
+          56.177738189697266,
+          319.9437561035156,
+          173.51931762695312
+        ],
+        "bearing": -0.1801360559499656,
+        "distance": 1.7119847536087036,
+        "xy": [
+          -1.1305175244315235,
+          1.7306375060239296
+        ],
+        "depth_spread": 0.36926424503326416,
+        "pose": [
+          1.921047373177251e-11,
+          -6.6066307461402175e-12,
+          2.2983736069965492
+        ]
+      },
+      "track_count": 3,
+      "repeat_depth_evidence": true,
+      "action": "REPORT",
+      "scores": {
+        "EXPLORE": 5.214450993662467e-06,
+        "VERIFY": 0.0032535141799598932,
+        "APPROACH": 0.15332499146461487,
+        "REPORT": 0.8434162735939026,
+        "STOP": 1.1498795839115505e-11
+      },
+      "execution": "candidate_reported",
+      "sahra_surface_evidence": {
+        "status": "NO_RGB_THERMAL_MATCH",
+        "motion_authorized": false,
+        "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+        "lidar_verified": false,
+        "locations": [],
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "thermal_components": 0,
+        "thermal_stamp_ns": 69600000000,
+        "depth_sync_ms": 0.0
+      },
+      "odom": [
+        1.921047373177251e-11,
+        -6.6066307461402175e-12,
+        2.2983736069965492,
+        0.0,
+        0.0
+      ],
+      "source": "policy_execution_not_expert"
+    }
+  ],
+  "simulation_only": true,
+  "teacher_at_runtime": false,
+  "depth_projection": "candidate only; RGB/depth registration and depth convention not independently validated",
+  "task_success_verified": false,
+  "no_raw_motor_publisher": true,
+  "device": "0",
+  "startup_wait": "GRAPH /model/rescue_ugv/cmd_vel",
+  "initial_odom_pose": [
+    1.350342096937867e-18,
+    1.0616131816264482e-35,
+    1.7328056426754712e-17
+  ],
+  "initial_odom_stamp_ns": 29860000000,
+  "victim_candidate": {
+    "map_xy_estimate": [
+      -1.1305175244315235,
+      1.7306375060239296
+    ],
+    "camera_depth_lower_quantile_m": 1.7119847536087036,
+    "robot_map_pose": [
+      1.921047373177251e-11,
+      -6.6066307461402175e-12,
+      2.2983736069965492
+    ],
+    "confidence": 0.6769841313362122,
+    "consistent_frames": 3,
+    "ground_truth_confirmed": false,
+    "location_uncertainty": "unvalidated projection and box depth",
+    "sahra_surface_evidence": {
+      "status": "NO_RGB_THERMAL_MATCH",
+      "motion_authorized": false,
+      "projection": "Sahra pinhole approximation; not calibrated for current stereographic world",
+      "lidar_verified": false,
+      "locations": [],
+      "temperature_range_k": [
+        293.1499938964844,
+        293.1499938964844
+      ],
+      "thermal_components": 0,
+      "thermal_stamp_ns": 69600000000,
+      "depth_sync_ms": 0.0
+    }
+  },
+  "final_stationary": true,
+  "final_odom_pose": [
+    1.921047373177251e-11,
+    -6.6066307461402175e-12,
+    2.2983736069965492
+  ],
+  "final_odom_stamp_ns": 70200000000,
+  "map_cadence": {
+    "global": [
+      {
+        "wall_gap_s": 0.09797730199989019,
+        "sim_gap_s": 1.251
+      },
+      {
+        "wall_gap_s": 2.9996029710000585,
+        "sim_gap_s": 1.349
+      },
+      {
+        "wall_gap_s": 3.0004300489999878,
+        "sim_gap_s": 1.3
+      },
+      {
+        "wall_gap_s": 3.000684031000219,
+        "sim_gap_s": 1.109
+      },
+      {
+        "wall_gap_s": 2.999133507999886,
+        "sim_gap_s": 1.191
+      },
+      {
+        "wall_gap_s": 2.9999165479998737,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 2.999876002000292,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 3.000429789000009,
+        "sim_gap_s": 1.322
+      },
+      {
+        "wall_gap_s": 3.00850066699968,
+        "sim_gap_s": 1.227
+      },
+      {
+        "wall_gap_s": 2.9913635860002614,
+        "sim_gap_s": 1.151
+      },
+      {
+        "wall_gap_s": 3.003747548999854,
+        "sim_gap_s": 1.253
+      },
+      {
+        "wall_gap_s": 2.9960376919998453,
+        "sim_gap_s": 1.247
+      },
+      {
+        "wall_gap_s": 3.0005115580001984,
+        "sim_gap_s": 1.197
+      },
+      {
+        "wall_gap_s": 2.9999967439998727,
+        "sim_gap_s": 1.203
+      },
+      {
+        "wall_gap_s": 3.0000823250002213,
+        "sim_gap_s": 1.045
+      },
+      {
+        "wall_gap_s": 2.9998174959996504,
+        "sim_gap_s": 1.255
+      },
+      {
+        "wall_gap_s": 2.9999658840001757,
+        "sim_gap_s": 1.409
+      },
+      {
+        "wall_gap_s": 1.9999121149999155,
+        "sim_gap_s": 1.03
+      },
+      {
+        "wall_gap_s": 2.00092835400028,
+        "sim_gap_s": 1.093
+      },
+      {
+        "wall_gap_s": 2.998665695999989,
+        "sim_gap_s": 1.468
+      },
+      {
+        "wall_gap_s": 2.0002892269999393,
+        "sim_gap_s": 1.032
+      },
+      {
+        "wall_gap_s": 2.0041518230000293,
+        "sim_gap_s": 1.223
+      },
+      {
+        "wall_gap_s": 1.9961201430000983,
+        "sim_gap_s": 1.154
+      },
+      {
+        "wall_gap_s": 2.0087922899997466,
+        "sim_gap_s": 1.113
+      },
+      {
+        "wall_gap_s": 1.992225741999846,
+        "sim_gap_s": 1.025
+      },
+      {
+        "wall_gap_s": 2.999248574000376,
+        "sim_gap_s": 1.436
+      },
+      {
+        "wall_gap_s": 2.000802583999757,
+        "sim_gap_s": 1.123
+      },
+      {
+        "wall_gap_s": 1.9988753309999083,
+        "sim_gap_s": 1.122
+      },
+      {
+        "wall_gap_s": 2.000152920000346,
+        "sim_gap_s": 1.072
+      },
+      {
+        "wall_gap_s": 1.9998451829997066,
+        "sim_gap_s": 1.06
+      },
+      {
+        "wall_gap_s": 2.000783393999882,
+        "sim_gap_s": 1.14
+      },
+      {
+        "wall_gap_s": 2.005555963000006,
+        "sim_gap_s": 1.122
+      },
+      {
+        "wall_gap_s": 1.994320250000328,
+        "sim_gap_s": 1.158
+      },
+      {
+        "wall_gap_s": 2.0001055409998116,
+        "sim_gap_s": 1.157
+      },
+      {
+        "wall_gap_s": 2.026283992000117,
+        "sim_gap_s": 1.363
+      }
+    ],
+    "local": [
+      {
+        "wall_gap_s": 1.4009550380001201,
+        "sim_gap_s": 0.557
+      },
+      {
+        "wall_gap_s": 1.1984864999999445,
+        "sim_gap_s": 0.543
+      },
+      {
+        "wall_gap_s": 1.2021363019998716,
+        "sim_gap_s": 0.522
+      },
+      {
+        "wall_gap_s": 1.1980673690000003,
+        "sim_gap_s": 0.578
+      },
+      {
+        "wall_gap_s": 1.400669483999991,
+        "sim_gap_s": 0.569
+      },
+      {
+        "wall_gap_s": 1.3996890270000222,
+        "sim_gap_s": 0.531
+      },
+      {
+        "wall_gap_s": 1.602517024000008,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 1.3976953510000385,
+        "sim_gap_s": 0.513
+      },
+      {
+        "wall_gap_s": 1.3994395510003415,
+        "sim_gap_s": 0.587
+      },
+      {
+        "wall_gap_s": 1.2006183439998495,
+        "sim_gap_s": 0.502
+      },
+      {
+        "wall_gap_s": 1.1993870259998403,
+        "sim_gap_s": 0.598
+      },
+      {
+        "wall_gap_s": 1.2022904630002813,
+        "sim_gap_s": 0.557
+      },
+      {
+        "wall_gap_s": 1.1976488709997284,
+        "sim_gap_s": 0.543
+      },
+      {
+        "wall_gap_s": 1.2004984770001101,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 1.201229253999827,
+        "sim_gap_s": 0.539
+      },
+      {
+        "wall_gap_s": 1.19833743900017,
+        "sim_gap_s": 0.528
+      },
+      {
+        "wall_gap_s": 1.1998523359998217,
+        "sim_gap_s": 0.533
+      },
+      {
+        "wall_gap_s": 1.4003370990003532,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 1.6007446209996488,
+        "sim_gap_s": 0.534
+      },
+      {
+        "wall_gap_s": 1.3992064250001022,
+        "sim_gap_s": 0.566
+      },
+      {
+        "wall_gap_s": 1.4027953400000115,
+        "sim_gap_s": 0.581
+      },
+      {
+        "wall_gap_s": 1.3973551100002624,
+        "sim_gap_s": 0.552
+      },
+      {
+        "wall_gap_s": 1.399579206999988,
+        "sim_gap_s": 0.567
+      },
+      {
+        "wall_gap_s": 1.203233753999939,
+        "sim_gap_s": 0.533
+      },
+      {
+        "wall_gap_s": 1.3968928189997314,
+        "sim_gap_s": 0.567
+      },
+      {
+        "wall_gap_s": 1.4002082440001686,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 1.603037502999996,
+        "sim_gap_s": 0.597
+      },
+      {
+        "wall_gap_s": 1.3966992059999939,
+        "sim_gap_s": 0.503
+      },
+      {
+        "wall_gap_s": 1.3998182469999847,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 1.4005074719998447,
+        "sim_gap_s": 0.55
+      },
+      {
+        "wall_gap_s": 1.6006409609999537,
+        "sim_gap_s": 0.55
+      },
+      {
+        "wall_gap_s": 1.4121691540003667,
+        "sim_gap_s": 0.542
+      },
+      {
+        "wall_gap_s": 1.1881125859999884,
+        "sim_gap_s": 0.502
+      },
+      {
+        "wall_gap_s": 1.1994117780000124,
+        "sim_gap_s": 0.535
+      },
+      {
+        "wall_gap_s": 1.2011692399996718,
+        "sim_gap_s": 0.55
+      },
+      {
+        "wall_gap_s": 1.1981285860001663,
+        "sim_gap_s": 0.571
+      },
+      {
+        "wall_gap_s": 1.0007138519999899,
+        "sim_gap_s": 0.51
+      },
+      {
+        "wall_gap_s": 1.1996556519998194,
+        "sim_gap_s": 0.604
+      },
+      {
+        "wall_gap_s": 1.0025182950003,
+        "sim_gap_s": 0.561
+      },
+      {
+        "wall_gap_s": 0.9985023629997158,
+        "sim_gap_s": 0.538
+      },
+      {
+        "wall_gap_s": 1.1998586140002772,
+        "sim_gap_s": 0.587
+      },
+      {
+        "wall_gap_s": 1.2013608259999273,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 0.9983085549997668,
+        "sim_gap_s": 0.501
+      },
+      {
+        "wall_gap_s": 1.1998304860003373,
+        "sim_gap_s": 0.59
+      },
+      {
+        "wall_gap_s": 1.0279474019998815,
+        "sim_gap_s": 0.57
+      },
+      {
+        "wall_gap_s": 0.9718216850001227,
+        "sim_gap_s": 0.616
+      },
+      {
+        "wall_gap_s": 0.7999742729998616,
+        "sim_gap_s": 0.516
+      },
+      {
+        "wall_gap_s": 0.9996471240001483,
+        "sim_gap_s": 0.6
+      },
+      {
+        "wall_gap_s": 1.0009792269997888,
+        "sim_gap_s": 0.547
+      },
+      {
+        "wall_gap_s": 1.000139850999858,
+        "sim_gap_s": 0.558
+      },
+      {
+        "wall_gap_s": 0.9991861820003578,
+        "sim_gap_s": 0.502
+      },
+      {
+        "wall_gap_s": 1.000697752999713,
+        "sim_gap_s": 0.532
+      },
+      {
+        "wall_gap_s": 0.9992967580001277,
+        "sim_gap_s": 0.509
+      },
+      {
+        "wall_gap_s": 1.19950840599995,
+        "sim_gap_s": 0.559
+      },
+      {
+        "wall_gap_s": 1.203966844000206,
+        "sim_gap_s": 0.576
+      },
+      {
+        "wall_gap_s": 0.998026328999913,
+        "sim_gap_s": 0.544
+      },
+      {
+        "wall_gap_s": 0.9984073279997574,
+        "sim_gap_s": 0.565
+      },
+      {
+        "wall_gap_s": 1.0001157800002147,
+        "sim_gap_s": 0.551
+      },
+      {
+        "wall_gap_s": 0.9997651170001518,
+        "sim_gap_s": 0.564
+      },
+      {
+        "wall_gap_s": 1.0000494139999319,
+        "sim_gap_s": 0.546
+      },
+      {
+        "wall_gap_s": 1.0003350619999765,
+        "sim_gap_s": 0.551
+      },
+      {
+        "wall_gap_s": 1.0008286809998026,
+        "sim_gap_s": 0.505
+      },
+      {
+        "wall_gap_s": 1.0006366729999172,
+        "sim_gap_s": 0.545
+      },
+      {
+        "wall_gap_s": 0.9983166780002648,
+        "sim_gap_s": 0.554
+      },
+      {
+        "wall_gap_s": 0.9997605429998657,
+        "sim_gap_s": 0.581
+      },
+      {
+        "wall_gap_s": 1.0009545610000714,
+        "sim_gap_s": 0.556
+      },
+      {
+        "wall_gap_s": 0.9991997699999047,
+        "sim_gap_s": 0.562
+      },
+      {
+        "wall_gap_s": 0.9998147609999251,
+        "sim_gap_s": 0.584
+      },
+      {
+        "wall_gap_s": 1.0005074600003354,
+        "sim_gap_s": 0.562
+      },
+      {
+        "wall_gap_s": 0.9999987139999575,
+        "sim_gap_s": 0.581
+      },
+      {
+        "wall_gap_s": 0.9996714099997916,
+        "sim_gap_s": 0.607
+      },
+      {
+        "wall_gap_s": 1.0055770009998923,
+        "sim_gap_s": 0.606
+      },
+      {
+        "wall_gap_s": 0.7951248210001722,
+        "sim_gap_s": 0.549
+      },
+      {
+        "wall_gap_s": 0.8005779449999864,
+        "sim_gap_s": 0.583
+      },
+      {
+        "wall_gap_s": 0.8008020930001294,
+        "sim_gap_s": 0.608
+      }
+    ],
+    "slam": [
+      {
+        "wall_gap_s": 2.7617524920001415,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 2.990766714000074,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 3.002025456999945,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 2.9992948399999477,
+        "sim_gap_s": 1.0
+      },
+      {
+        "wall_gap_s": 3.0049017619999177,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 2.995002802000272,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 3.000210163999782,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 3.0037513550000767,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 2.9952903359999254,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 2.9994754909998846,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 3.000191757000266,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 3.001461281000047,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 3.0016919279996728,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 3.0088632460001463,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 2.988541044000158,
+        "sim_gap_s": 1.2
+      },
+      {
+        "wall_gap_s": 2.999950613999772,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 2.999687976000132,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 3.0007255099999384,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 3.0233386579998296,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 2.975935132000359,
+        "sim_gap_s": 1.8
+      },
+      {
+        "wall_gap_s": 3.002681374999611,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 2.9968570020000698,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 3.0033989840003414,
+        "sim_gap_s": 1.4
+      },
+      {
+        "wall_gap_s": 3.05329919299993,
+        "sim_gap_s": 1.8
+      },
+      {
+        "wall_gap_s": 2.9429222909998316,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 3.0008361889999833,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 2.999558787999831,
+        "sim_gap_s": 1.6
+      },
+      {
+        "wall_gap_s": 3.000666442000238,
+        "sim_gap_s": 1.8
+      },
+      {
+        "wall_gap_s": 3.0002380529999755,
+        "sim_gap_s": 2.0
+      }
+    ]
+  }
+}
