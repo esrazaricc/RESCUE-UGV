@@ -1,0 +1,392 @@
+{
+  "count": 15,
+  "localized_visible": 14,
+  "unexpected_localizations": 0,
+  "median_xy_origin_error_m": 0.8126382514413127,
+  "max_xy_origin_error_m": 1.5399785679219573,
+  "motion_authorized": false,
+  "localization_validated": false,
+  "registration_validated": false,
+  "cached_boxes": true,
+  "pose_source": "archived Gazebo measured pose; not time-verified live TF",
+  "limitations": [
+    "same selected development viewpoints, not independent test",
+    "visible surface median versus world model origin, not anatomical center",
+    "assumes camera pose and projection from Sevde report, no current TF or calibrated uncertainty",
+    "no robot control or action authorization"
+  ],
+  "samples": [
+    {
+      "file": "victim_01_bakis1.npz",
+      "victim_reference_id": "victim_01",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 5860,
+      "optical_median_m": [
+        -0.0414105375323967,
+        0.09585914747038887,
+        1.4239951372146606
+      ],
+      "body_median_m": [
+        1.7839951372146605,
+        0.0414105375323967,
+        0.024140852529611116
+      ],
+      "world_visible_surface_median_m": [
+        9.719491325010893,
+        -10.779455857882905,
+        0.26413985252961114
+      ],
+      "world_xy_surface_radius_p90_m": 0.7851634604390959,
+      "reference_origin_xy_error_m": 0.8129372687299055
+    },
+    {
+      "file": "victim_01_bakis2.npz",
+      "victim_reference_id": "victim_01",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 4834,
+      "optical_median_m": [
+        -0.16518583118597796,
+        0.10013695059944307,
+        0.8436565399169922
+      ],
+      "body_median_m": [
+        1.203656539916992,
+        0.16518583118597796,
+        0.01986304940055693
+      ],
+      "world_visible_surface_median_m": [
+        9.424454965677608,
+        -11.52506017171755,
+        0.2598620494005569
+      ],
+      "world_xy_surface_radius_p90_m": 0.8257589126291012,
+      "reference_origin_xy_error_m": 0.11471417713679015
+    },
+    {
+      "file": "victim_01_bakis3.npz",
+      "victim_reference_id": "victim_01",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 5492,
+      "optical_median_m": [
+        0.16572294296923418,
+        0.10178383723997642,
+        1.306560754776001
+      ],
+      "body_median_m": [
+        1.6665607547760009,
+        -0.16572294296923418,
+        0.018216162760023587
+      ],
+      "world_visible_surface_median_m": [
+        9.307566295837184,
+        -11.008051716824596,
+        0.25821516276002354
+      ],
+      "world_xy_surface_radius_p90_m": 0.7319663864499001,
+      "reference_origin_xy_error_m": 0.6043696101818614
+    },
+    {
+      "file": "victim_01_bakis4.npz",
+      "victim_reference_id": "victim_01",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 4795,
+      "optical_median_m": [
+        -0.08363382030102423,
+        0.06617798391398418,
+        0.9824318885803223
+      ],
+      "body_median_m": [
+        1.3424318885803221,
+        0.08363382030102423,
+        0.05382201608601582
+      ],
+      "world_visible_surface_median_m": [
+        9.464540464522859,
+        -10.03464902296944,
+        0.2938200160860158
+      ],
+      "world_xy_surface_radius_p90_m": 0.2585977161555395,
+      "reference_origin_xy_error_m": 1.5367457738525199
+    },
+    {
+      "file": "victim_01_bakis5.npz",
+      "victim_reference_id": "victim_01",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 6239,
+      "optical_median_m": [
+        -0.09739133701180121,
+        0.06008103495837394,
+        0.8525648713111877
+      ],
+      "body_median_m": [
+        1.2125648713111876,
+        0.09739133701180121,
+        0.059918965041626054
+      ],
+      "world_visible_surface_median_m": [
+        9.460986165848409,
+        -10.03156862994976,
+        0.299916965041626
+      ],
+      "world_xy_surface_radius_p90_m": 0.2558157229671031,
+      "reference_origin_xy_error_m": 1.5399785679219573
+    },
+    {
+      "file": "victim_02_bakis1.npz",
+      "victim_reference_id": "victim_02",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 5870,
+      "optical_median_m": [
+        -0.041775865577455926,
+        0.09601594162963328,
+        1.423733651638031
+      ],
+      "body_median_m": [
+        1.7837336516380309,
+        0.041775865577455926,
+        0.02398405837036672
+      ],
+      "world_visible_surface_median_m": [
+        -11.590298044108433,
+        -9.43422757271577,
+        0.26398305837036673
+      ],
+      "world_xy_surface_radius_p90_m": 0.784391520932481,
+      "reference_origin_xy_error_m": 0.8180712610127078
+    },
+    {
+      "file": "victim_02_bakis2.npz",
+      "victim_reference_id": "victim_02",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 4894,
+      "optical_median_m": [
+        -0.021297612676309585,
+        0.0890508959800973,
+        0.7748519778251648
+      ],
+      "body_median_m": [
+        1.1348519778251647,
+        0.021297612676309585,
+        0.030949104019902703
+      ],
+      "world_visible_surface_median_m": [
+        -11.801304901844652,
+        -10.205948096809141,
+        0.2709461040199027
+      ],
+      "world_xy_surface_radius_p90_m": 0.7416970664950584,
+      "reference_origin_xy_error_m": 0.03213087128779348
+    },
+    {
+      "file": "victim_02_bakis3.npz",
+      "victim_reference_id": "victim_02",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 6033,
+      "optical_median_m": [
+        -0.2253048649286166,
+        0.06418660429925936,
+        1.2052971124649048
+      ],
+      "body_median_m": [
+        1.5652971124649047,
+        0.2253048649286166,
+        0.055813395700740634
+      ],
+      "world_visible_surface_median_m": [
+        -11.981584127291113,
+        -8.91106258949435,
+        0.29581239570074064
+      ],
+      "world_xy_surface_radius_p90_m": 0.838936457579544,
+      "reference_origin_xy_error_m": 1.3342533691945737
+    },
+    {
+      "file": "victim_02_bakis4.npz",
+      "victim_reference_id": "victim_02",
+      "expected_visible": false,
+      "status": "NO_RGB_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false
+    },
+    {
+      "file": "victim_02_bakis5.npz",
+      "victim_reference_id": "victim_02",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 9956,
+      "optical_median_m": [
+        -0.2615485954372604,
+        0.1141120268899993,
+        0.8918856978416443
+      ],
+      "body_median_m": [
+        1.2518856978416442,
+        0.2615485954372604,
+        0.005887973110000694
+      ],
+      "world_visible_surface_median_m": [
+        -11.585949812441214,
+        -9.849096084817653,
+        0.24588597311000068
+      ],
+      "world_xy_surface_radius_p90_m": 0.6722375747115503,
+      "reference_origin_xy_error_m": 0.4274848159792823
+    },
+    {
+      "file": "victim_03_bakis1.npz",
+      "victim_reference_id": "victim_03",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 5857,
+      "optical_median_m": [
+        -0.04303667975286404,
+        0.09624321819388756,
+        1.4232583045959473
+      ],
+      "body_median_m": [
+        1.7832583045959471,
+        0.04303667975286404,
+        0.02375678180611243
+      ],
+      "world_visible_surface_median_m": [
+        -8.381157621803442,
+        10.580084544552603,
+        0.2637557818061124
+      ],
+      "world_xy_surface_radius_p90_m": 0.7825599159088216,
+      "reference_origin_xy_error_m": 0.81233923415272
+    },
+    {
+      "file": "victim_03_bakis2.npz",
+      "victim_reference_id": "victim_03",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 4838,
+      "optical_median_m": [
+        -0.16556093060599325,
+        0.10013331706523781,
+        0.843738317489624
+      ],
+      "body_median_m": [
+        1.203738317489624,
+        0.16556093060599325,
+        0.019866682934762188
+      ],
+      "world_visible_surface_median_m": [
+        -8.676247476159414,
+        9.837064018653162,
+        0.2598656829347622
+      ],
+      "world_xy_surface_radius_p90_m": 0.8235430868526716,
+      "reference_origin_xy_error_m": 0.11620476772504008
+    },
+    {
+      "file": "victim_03_bakis3.npz",
+      "victim_reference_id": "victim_03",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 5915,
+      "optical_median_m": [
+        -0.07019974955824827,
+        0.08478267495337691,
+        1.423723578453064
+      ],
+      "body_median_m": [
+        1.7837235784530638,
+        0.07019974955824827,
+        0.03521732504662309
+      ],
+      "world_visible_surface_median_m": [
+        -8.787276421546936,
+        10.744899749558249,
+        0.2752133250466231
+      ],
+      "world_xy_surface_radius_p90_m": 0.8246227245890161,
+      "reference_origin_xy_error_m": 0.979307191368801
+    },
+    {
+      "file": "victim_03_bakis4.npz",
+      "victim_reference_id": "victim_03",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 5368,
+      "optical_median_m": [
+        -0.16335361843708607,
+        0.0555652638626189,
+        0.9944069683551788
+      ],
+      "body_median_m": [
+        1.3544069683551787,
+        0.16335361843708607,
+        0.0644347361373811
+      ],
+      "world_visible_surface_median_m": [
+        -8.658056278443219,
+        11.31830872180306,
+        0.3044337361373811
+      ],
+      "world_xy_surface_radius_p90_m": 0.3791332426815861,
+      "reference_origin_xy_error_m": 1.5308433810526063
+    },
+    {
+      "file": "victim_03_bakis5.npz",
+      "victim_reference_id": "victim_03",
+      "expected_visible": true,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "motion_authorized": false,
+      "localization_validated": false,
+      "support_pixels": 6422,
+      "optical_median_m": [
+        0.08321817707548518,
+        0.10664605233398883,
+        0.7928195893764496
+      ],
+      "body_median_m": [
+        1.1528195893764495,
+        -0.08321817707548518,
+        0.01335394766601116
+      ],
+      "world_visible_surface_median_m": [
+        -8.692626717237882,
+        9.880137954760333,
+        0.25335294766601113
+      ],
+      "world_xy_surface_radius_p90_m": 0.7548297133655228,
+      "reference_origin_xy_error_m": 0.15219120430864375
+    }
+  ]
+}

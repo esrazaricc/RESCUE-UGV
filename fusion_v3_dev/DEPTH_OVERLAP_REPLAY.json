@@ -1,0 +1,605 @@
+{
+  "status": "DEPTH_OVERLAP_COMPLETE",
+  "mode": "replay_nominal_camera",
+  "completed": 15,
+  "error": null,
+  "last_reason": "OK",
+  "motion_authorized": false,
+  "clearance_validated": false,
+  "registration_validated": false,
+  "samples": [
+    {
+      "file": "victim_01_bakis1.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66420,
+      "invalid_pixels": 10380,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907573556900023
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220743989944457
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.934434220790863
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_01_bakis2.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 59692,
+      "invalid_pixels": 17108,
+      "low": {
+        "pixels": 4179,
+        "nearest_x_from_chassis_m": 1.076813027858734
+      },
+      "higher": {
+        "pixels": 330,
+        "nearest_x_from_chassis_m": 1.0792501425743102
+      },
+      "floor": {
+        "pixels": 14824,
+        "nearest_x_from_chassis_m": 0.9344342803955078
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 4179,
+          "warm_and_rgb_box": 4179,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 330,
+          "warm_and_rgb_box": 330,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_01_bakis3.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 52554,
+      "invalid_pixels": 24246,
+      "low": {
+        "pixels": 2881,
+        "nearest_x_from_chassis_m": 1.4130622005462645
+      },
+      "higher": {
+        "pixels": 180,
+        "nearest_x_from_chassis_m": 1.7437065696716307
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344339227676391
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2881,
+          "warm_and_rgb_box": 2881,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 180,
+          "warm_and_rgb_box": 180,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_01_bakis4.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 67875,
+      "invalid_pixels": 8925,
+      "low": {
+        "pixels": 3608,
+        "nearest_x_from_chassis_m": 1.1107480978965758
+      },
+      "higher": {
+        "pixels": 1135,
+        "nearest_x_from_chassis_m": 1.1111802315711974
+      },
+      "floor": {
+        "pixels": 15083,
+        "nearest_x_from_chassis_m": 0.9344041800498962
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 3608,
+          "warm_and_rgb_box": 3608,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 1135,
+          "warm_and_rgb_box": 1135,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_01_bakis5.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 68053,
+      "invalid_pixels": 8747,
+      "low": {
+        "pixels": 4595,
+        "nearest_x_from_chassis_m": 0.9888764476776123
+      },
+      "higher": {
+        "pixels": 1602,
+        "nearest_x_from_chassis_m": 0.9900690770149231
+      },
+      "floor": {
+        "pixels": 14868,
+        "nearest_x_from_chassis_m": 0.9344091272354126
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 4595,
+          "warm_and_rgb_box": 4595,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 1602,
+          "warm_and_rgb_box": 1602,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_02_bakis1.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 55922,
+      "invalid_pixels": 20878,
+      "low": {
+        "pixels": 2694,
+        "nearest_x_from_chassis_m": 1.590767250061035
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220581865310668
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344175910949707
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2694,
+          "warm_and_rgb_box": 2694,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_02_bakis2.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 59147,
+      "invalid_pixels": 17653,
+      "low": {
+        "pixels": 4229,
+        "nearest_x_from_chassis_m": 1.099187180995941
+      },
+      "higher": {
+        "pixels": 391,
+        "nearest_x_from_chassis_m": 1.0955015277862548
+      },
+      "floor": {
+        "pixels": 14633,
+        "nearest_x_from_chassis_m": 0.9344043588638306
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 4229,
+          "warm_and_rgb_box": 4229,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 391,
+          "warm_and_rgb_box": 391,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_02_bakis3.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 50437,
+      "invalid_pixels": 26363,
+      "low": {
+        "pixels": 3202,
+        "nearest_x_from_chassis_m": 1.4430401182174681
+      },
+      "higher": {
+        "pixels": 455,
+        "nearest_x_from_chassis_m": 1.5239621257781981
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344336247444153
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 3202,
+          "warm_and_rgb_box": 3202,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 455,
+          "warm_and_rgb_box": 455,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_02_bakis4.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 76800,
+      "invalid_pixels": 0,
+      "low": {
+        "pixels": 38400,
+        "nearest_x_from_chassis_m": 0.503267273902893
+      },
+      "higher": {
+        "pixels": 38400,
+        "nearest_x_from_chassis_m": 0.5040549194812775
+      },
+      "floor": {
+        "pixels": 0,
+        "nearest_x_from_chassis_m": null
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 38400,
+          "warm_and_rgb_box": 0,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 38400,
+          "joint_fraction": 0.0
+        },
+        "higher": {
+          "pixels": 38400,
+          "warm_and_rgb_box": 0,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 38400,
+          "joint_fraction": 0.0
+        }
+      }
+    },
+    {
+      "file": "victim_02_bakis5.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 60881,
+      "invalid_pixels": 15919,
+      "low": {
+        "pixels": 7343,
+        "nearest_x_from_chassis_m": 0.9227201795578003
+      },
+      "higher": {
+        "pixels": 442,
+        "nearest_x_from_chassis_m": 1.4623776531219481
+      },
+      "floor": {
+        "pixels": 14954,
+        "nearest_x_from_chassis_m": 0.9344146704673767
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 7343,
+          "warm_and_rgb_box": 7285,
+          "warm_only": 58,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 0.992101320985973
+        },
+        "higher": {
+          "pixels": 442,
+          "warm_and_rgb_box": 442,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_03_bakis1.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 43120,
+      "invalid_pixels": 33680,
+      "low": {
+        "pixels": 2694,
+        "nearest_x_from_chassis_m": 1.5907783365249633
+      },
+      "higher": {
+        "pixels": 302,
+        "nearest_x_from_chassis_m": 1.8219818925857543
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344324326515198
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2694,
+          "warm_and_rgb_box": 2694,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 302,
+          "warm_and_rgb_box": 302,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_03_bakis2.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 49259,
+      "invalid_pixels": 27541,
+      "low": {
+        "pixels": 4181,
+        "nearest_x_from_chassis_m": 1.076825246810913
+      },
+      "higher": {
+        "pixels": 333,
+        "nearest_x_from_chassis_m": 1.0792444801330565
+      },
+      "floor": {
+        "pixels": 14824,
+        "nearest_x_from_chassis_m": 0.9344311213493347
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 4181,
+          "warm_and_rgb_box": 4181,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 333,
+          "warm_and_rgb_box": 333,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_03_bakis3.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 69024,
+      "invalid_pixels": 7776,
+      "low": {
+        "pixels": 2811,
+        "nearest_x_from_chassis_m": 1.597879991531372
+      },
+      "higher": {
+        "pixels": 401,
+        "nearest_x_from_chassis_m": 1.80419527053833
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9343987560272217
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2811,
+          "warm_and_rgb_box": 2811,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 401,
+          "warm_and_rgb_box": 401,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_03_bakis4.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 62513,
+      "invalid_pixels": 14287,
+      "low": {
+        "pixels": 3864,
+        "nearest_x_from_chassis_m": 1.1543054437637328
+      },
+      "higher": {
+        "pixels": 1358,
+        "nearest_x_from_chassis_m": 1.1551067686080931
+      },
+      "floor": {
+        "pixels": 15088,
+        "nearest_x_from_chassis_m": 0.9344338035583496
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 3864,
+          "warm_and_rgb_box": 3864,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 1358,
+          "warm_and_rgb_box": 1358,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "file": "victim_03_bakis5.npz",
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 54050,
+      "invalid_pixels": 22750,
+      "low": {
+        "pixels": 5308,
+        "nearest_x_from_chassis_m": 0.9849865293502807
+      },
+      "higher": {
+        "pixels": 447,
+        "nearest_x_from_chassis_m": 0.98740159034729
+      },
+      "floor": {
+        "pixels": 14620,
+        "nearest_x_from_chassis_m": 0.9344341611862182
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 5308,
+          "warm_and_rgb_box": 5308,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 447,
+          "warm_and_rgb_box": 447,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "joint thermal and RGB box overlap is not semantic ground truth",
+    "no point-level LiDAR/depth correspondence or verified free space",
+    "nominal ground plane and observed front corridor only",
+    "live scan matching within 100ms is not exact cross-sensor synchronization",
+    "replay uses nominal camera transform, cached boxes, no scan",
+    "no control publishers"
+  ]
+}

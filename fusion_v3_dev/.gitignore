@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv*/
+.env*
+*.zip
+*.tar.gz
+*.npz
+*.npy
+*.onnx
+*.pt
+*.pth
+*.log
+datasets/
+runs/
+arzu_v3_delivery/
+vla_capture_*/

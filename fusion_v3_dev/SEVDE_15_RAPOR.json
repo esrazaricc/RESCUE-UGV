@@ -1,0 +1,1011 @@
+{
+  "count": 15,
+  "model_sha256": "2080c8284de177c74c6e8d794f439fdea5e96648cd1531e8f505d3f9083c8811",
+  "policy_sha256": "f2de0f56d1b322734f2e0869abe9b0108ec683dbb2cf23ac40de58e8e55888e2",
+  "provider": "CPUExecutionProvider",
+  "threads": 4,
+  "motion_authorized": false,
+  "registration_validated": false,
+  "rgb_metrics": {
+    "tp": 14,
+    "tn": 1,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "fusion_metrics": {
+    "tp": 7,
+    "tn": 1,
+    "fp": 0,
+    "fn": 7,
+    "accuracy": 0.5333333333333333,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+  },
+  "median_compute_ms": 248.89325200001622,
+  "peak_rss_kib": 91768,
+  "limitations": [
+    "15 selected static viewpoints of three simulated victims; one negative; not independent world",
+    "visibility reference from Sevde geometric expected visible pixels; thermal proxy bbox is not independent RGB ground truth",
+    "fusion evidence deterministic; policy RGB-conditioned; no movement, no aerial replay"
+  ],
+  "samples": [
+    {
+      "file": "victim_01_bakis1.npz",
+      "sha256": "7e33a65be66184bb05963402def8638906db42d47fe77e9972b4b0af79ef0dd1",
+      "victim": "victim_01",
+      "stamps_ns": {
+        "rgb": 62900000000,
+        "depth": 62900000000,
+        "thermal": 62900000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5872,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            31.709381103515625,
+            106.82159423828125,
+            254.82928466796875,
+            153.800048828125
+          ],
+          "confidence": 0.9153784513473511
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 5872,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              31.709381103515625,
+              106.82159423828125,
+              254.82928466796875,
+              153.800048828125
+            ],
+            "confidence": 0.9153784513473511,
+            "warm_pixels_in_box": 5860,
+            "warm_box_fraction": 0.5450148809523809,
+            "warm_capture_fraction": 0.9979564032697548,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.4239951372146606,
+            "depth_spread_m": 0.4020876407623293
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        32,
+        107,
+        254,
+        156
+      ],
+      "top_box_thermal_proxy_iou": 0.9470742870546217,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 256.6788069998438,
+      "fusion_ms": 7.723059999989346,
+      "policy_ms": 0.7110819997251383,
+      "compute_ms": 265.1129489995583
+    },
+    {
+      "file": "victim_01_bakis2.npz",
+      "sha256": "b625118fca69eaaf4fe8992e6c88f54c680eebbf75a3a321851048fedfb8270a",
+      "victim": "victim_01",
+      "stamps_ns": {
+        "rgb": 64800000000,
+        "depth": 64800000000,
+        "thermal": 64800000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 4955,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            63.663299560546875,
+            109.39643859863281,
+            208.8702392578125,
+            179.3191375732422
+          ],
+          "confidence": 0.9248741269111633
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 4834,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              63.663299560546875,
+              109.39643859863281,
+              208.8702392578125,
+              179.3191375732422
+            ],
+            "confidence": 0.9248741269111633,
+            "warm_pixels_in_box": 4834,
+            "warm_box_fraction": 0.46633224001543505,
+            "warm_capture_fraction": 1.0,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 0.8436565399169922,
+            "depth_spread_m": 0.7579671978950502
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        63,
+        110,
+        209,
+        179
+      ],
+      "top_box_thermal_proxy_iou": 0.9815141278842465,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 241.79903200001718,
+      "fusion_ms": 6.148485999801778,
+      "policy_ms": 0.47759599965502275,
+      "compute_ms": 248.42511399947398
+    },
+    {
+      "file": "victim_01_bakis3.npz",
+      "sha256": "dc711c59b9aa8284660ae851c9913abcf123293d7d50223bf25f145860fe4c1c",
+      "victim": "victim_01",
+      "stamps_ns": {
+        "rgb": 66800000000,
+        "depth": 66800000000,
+        "thermal": 66800000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5504,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            87.09121704101562,
+            106.08663940429688,
+            284.68896484375,
+            162.29928588867188
+          ],
+          "confidence": 0.920329749584198
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 5504,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              87.09121704101562,
+              106.08663940429688,
+              284.68896484375,
+              162.29928588867188
+            ],
+            "confidence": 0.920329749584198,
+            "warm_pixels_in_box": 5492,
+            "warm_box_fraction": 0.4866205918837498,
+            "warm_capture_fraction": 0.9978197674418605,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 1.306560754776001,
+            "depth_spread_m": 0.7142123460769655
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        89,
+        108,
+        286,
+        164
+      ],
+      "top_box_thermal_proxy_iou": 0.9228789523477943,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 240.61820299993997,
+      "fusion_ms": 6.403967000551347,
+      "policy_ms": 0.6366709994836128,
+      "compute_ms": 247.65884099997493
+    },
+    {
+      "file": "victim_01_bakis4.npz",
+      "sha256": "7df6f2cfeab10201cc4906bbb87313574ff07fea92bf2f3396cb4ee462844b58",
+      "victim": "victim_01",
+      "stamps_ns": {
+        "rgb": 68700000000,
+        "depth": 68700000000,
+        "thermal": 68700000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 4800,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            95.83635711669922,
+            92.80123901367188,
+            208.20208740234375,
+            163.60684204101562
+          ],
+          "confidence": 0.9309585094451904
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 4795,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              95.83635711669922,
+              92.80123901367188,
+              208.20208740234375,
+              163.60684204101562
+            ],
+            "confidence": 0.9309585094451904,
+            "warm_pixels_in_box": 4795,
+            "warm_box_fraction": 0.5841861598440545,
+            "warm_capture_fraction": 1.0,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.9824318885803223,
+            "depth_spread_m": 0.331894087791443
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        97,
+        92,
+        208,
+        164
+      ],
+      "top_box_thermal_proxy_iou": 0.9716543595431614,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 243.40884199955326,
+      "fusion_ms": 6.02960299966071,
+      "policy_ms": 0.5275880002955091,
+      "compute_ms": 249.96603299950948
+    },
+    {
+      "file": "victim_01_bakis5.npz",
+      "sha256": "196b6d9ec06629c65d14de43de1eb86f7ebfd18d68b8347ed1e448bff63cf921",
+      "victim": "victim_01",
+      "stamps_ns": {
+        "rgb": 70700000000,
+        "depth": 70700000000,
+        "thermal": 70700000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 6236,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            87.10065460205078,
+            84.69758605957031,
+            212.99652099609375,
+            168.96876525878906
+          ],
+          "confidence": 0.916730523109436
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 6239,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              87.10065460205078,
+              84.69758605957031,
+              212.99652099609375,
+              168.96876525878906
+            ],
+            "confidence": 0.916730523109436,
+            "warm_pixels_in_box": 6239,
+            "warm_box_fraction": 0.5825396825396826,
+            "warm_capture_fraction": 1.0,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.8525648713111877,
+            "depth_spread_m": 0.3266624569892883
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        87,
+        87,
+        212,
+        169
+      ],
+      "top_box_thermal_proxy_iou": 0.9638750519445263,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 244.23825699977897,
+      "fusion_ms": 6.242288000066765,
+      "policy_ms": 0.5549440002141637,
+      "compute_ms": 251.0354890000599
+    },
+    {
+      "file": "victim_02_bakis1.npz",
+      "sha256": "22e70d55d4f914ceec765799a4a901950ce8c603b5917e33153080be9dfde29d",
+      "victim": "victim_02",
+      "stamps_ns": {
+        "rgb": 72800000000,
+        "depth": 72800000000,
+        "thermal": 72800000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5872,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            32.755767822265625,
+            107.96826171875,
+            254.36175537109375,
+            154.4117431640625
+          ],
+          "confidence": 0.9049253463745117
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 5871,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              32.755767822265625,
+              107.96826171875,
+              254.36175537109375,
+              154.4117431640625
+            ],
+            "confidence": 0.9049253463745117,
+            "warm_pixels_in_box": 5870,
+            "warm_box_fraction": 0.5483931240657698,
+            "warm_capture_fraction": 0.9998296712655425,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.4237337112426758,
+            "depth_spread_m": 0.4014470458030701
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        32,
+        107,
+        254,
+        156
+      ],
+      "top_box_thermal_proxy_iou": 0.9431427176442845,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 241.38410199975624,
+      "fusion_ms": 6.3330259999929694,
+      "policy_ms": 0.5044420004196581,
+      "compute_ms": 248.22157000016887
+    },
+    {
+      "file": "victim_02_bakis2.npz",
+      "sha256": "07ceb9886ec8b939b445dd3c1a41ff375ba0ac3ce76bd979cf25e11a89e97e43",
+      "victim": "victim_02",
+      "stamps_ns": {
+        "rgb": 75100000000,
+        "depth": 75100000000,
+        "thermal": 75100000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5007,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            97.3760986328125,
+            109.2591552734375,
+            216.82760620117188,
+            179.4581298828125
+          ],
+          "confidence": 0.910545825958252
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 4894,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              97.3760986328125,
+              109.2591552734375,
+              216.82760620117188,
+              179.4581298828125
+            ],
+            "confidence": 0.910545825958252,
+            "warm_pixels_in_box": 4894,
+            "warm_box_fraction": 0.5744131455399061,
+            "warm_capture_fraction": 1.0,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 0.7748519778251648,
+            "depth_spread_m": 0.7684483766555786
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        97,
+        110,
+        217,
+        178
+      ],
+      "top_box_thermal_proxy_iou": 0.9643856060004902,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 242.99485600022308,
+      "fusion_ms": 6.077799999729905,
+      "policy_ms": 0.6007989995850949,
+      "compute_ms": 249.67345499953808
+    },
+    {
+      "file": "victim_02_bakis3.npz",
+      "sha256": "fca685bf1ecc168ced494633dd9cb9995174ecab01228d98e6dc32f23ea6c286",
+      "victim": "victim_02",
+      "stamps_ns": {
+        "rgb": 77000000000,
+        "depth": 77000000000,
+        "thermal": 77000000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 6122,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            38.655029296875,
+            102.40383911132812,
+            247.84158325195312,
+            159.00784301757812
+          ],
+          "confidence": 0.8909810781478882
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 6116,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              38.655029296875,
+              102.40383911132812,
+              247.84158325195312,
+              159.00784301757812
+            ],
+            "confidence": 0.8909810781478882,
+            "warm_pixels_in_box": 6033,
+            "warm_box_fraction": 0.495320197044335,
+            "warm_capture_fraction": 0.986429038587312,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 1.2052971124649048,
+            "depth_spread_m": 0.5721383810043335
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        34,
+        100,
+        247,
+        158
+      ],
+      "top_box_thermal_proxy_iou": 0.9184533137042696,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 241.6241130003982,
+      "fusion_ms": 6.459807999817713,
+      "policy_ms": 0.48363200039602816,
+      "compute_ms": 248.56755300061195
+    },
+    {
+      "file": "victim_02_bakis4.npz",
+      "sha256": "43ee634f3a5c064dade39bca978bae6d726b014c614f7d25d01212069cf4f807",
+      "victim": "victim_02",
+      "stamps_ns": {
+        "rgb": 78900000000,
+        "depth": 78900000000,
+        "thermal": 78900000000
+      },
+      "expected_visible": false,
+      "expected_visible_pixels": 0,
+      "skew_ms": 0.0,
+      "rgb_detected": false,
+      "fusion_candidate": false,
+      "boxes": [],
+      "evidence": {
+        "status": "NO_RGB_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          293.1499938964844
+        ],
+        "warm_pixels": 0,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": []
+      },
+      "thermal_proxy_bbox": null,
+      "top_box_thermal_proxy_iou": null,
+      "rgb_policy_proposal_only": "EXPLORE",
+      "motion_authorized": false,
+      "vision_ms": 241.12006500035932,
+      "fusion_ms": 1.7927740000232006,
+      "policy_ms": 0.6729870001436211,
+      "compute_ms": 243.58582600052614
+    },
+    {
+      "file": "victim_02_bakis5.npz",
+      "sha256": "70446e507f79168c3b3e306a107a39bdadcce97b3aa9979515dea04a620e426c",
+      "victim": "victim_02",
+      "stamps_ns": {
+        "rgb": 81000000000,
+        "depth": 81000000000,
+        "thermal": 81000000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 10234,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            0.0,
+            107.43505859375,
+            233.96224975585938,
+            187.74365234375
+          ],
+          "confidence": 0.8051626682281494
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 10212,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              0.0,
+              107.43505859375,
+              233.96224975585938,
+              187.74365234375
+            ],
+            "confidence": 0.8051626682281494,
+            "warm_pixels_in_box": 9956,
+            "warm_box_fraction": 0.5252717104568957,
+            "warm_capture_fraction": 0.9749314531923228,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 0.8918856978416443,
+            "depth_spread_m": 0.7397672533988953
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        0,
+        107,
+        232,
+        198
+      ],
+      "top_box_thermal_proxy_iou": 0.8759735225593644,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 242.495143999804,
+      "fusion_ms": 7.024483000350301,
+      "policy_ms": 0.49085699993156595,
+      "compute_ms": 250.01048400008585
+    },
+    {
+      "file": "victim_03_bakis1.npz",
+      "sha256": "0705e6e0cb1b43df62b8da2fb0330eecb01bc4d8c63a367a5279855b10e11353",
+      "victim": "victim_03",
+      "stamps_ns": {
+        "rgb": 82900000000,
+        "depth": 82900000000,
+        "thermal": 82900000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5871,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            31.7833251953125,
+            108.14724731445312,
+            255.14794921875,
+            154.91537475585938
+          ],
+          "confidence": 0.9067196846008301
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 5870,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              31.7833251953125,
+              108.14724731445312,
+              255.14794921875,
+              154.91537475585938
+            ],
+            "confidence": 0.9067196846008301,
+            "warm_pixels_in_box": 5857,
+            "warm_box_fraction": 0.5538534278959811,
+            "warm_capture_fraction": 0.9977853492333901,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.4232583045959473,
+            "depth_spread_m": 0.39753513336181645
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        32,
+        107,
+        254,
+        156
+      ],
+      "top_box_thermal_proxy_iou": 0.9488845026039281,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 243.21295600020676,
+      "fusion_ms": 7.908434999990277,
+      "policy_ms": 0.5006019991924404,
+      "compute_ms": 251.62199299938948
+    },
+    {
+      "file": "victim_03_bakis2.npz",
+      "sha256": "3a53cd60311c0b36974e93ae3b3979efd66700e0c20fb021f9a1b909b6f91f35",
+      "victim": "victim_03",
+      "stamps_ns": {
+        "rgb": 84800000000,
+        "depth": 84800000000,
+        "thermal": 84800000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 4960,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            63.27397918701172,
+            109.67469787597656,
+            208.4781494140625,
+            179.6822052001953
+          ],
+          "confidence": 0.9165284633636475
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 4838,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              63.27397918701172,
+              109.67469787597656,
+              208.4781494140625,
+              179.6822052001953
+            ],
+            "confidence": 0.9165284633636475,
+            "warm_pixels_in_box": 4838,
+            "warm_box_fraction": 0.4667181169207023,
+            "warm_capture_fraction": 1.0,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 0.843738317489624,
+            "depth_spread_m": 0.7577915251255035
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        63,
+        110,
+        209,
+        179
+      ],
+      "top_box_thermal_proxy_iou": 0.9803130404930526,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 241.2543589998677,
+      "fusion_ms": 6.070504000490473,
+      "policy_ms": 0.47938700026861625,
+      "compute_ms": 247.80425000062678
+    },
+    {
+      "file": "victim_03_bakis3.npz",
+      "sha256": "6974545456c0ad2835fbe4fc92c6aebeab2e519db889ed0bb29e9308cd62346c",
+      "victim": "victim_03",
+      "stamps_ns": {
+        "rgb": 86900000000,
+        "depth": 86900000000,
+        "thermal": 86900000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5929,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            54.230499267578125,
+            106.84950256347656,
+            289.03399658203125,
+            153.25926208496094
+          ],
+          "confidence": 0.8538991212844849
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 5930,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              54.230499267578125,
+              106.84950256347656,
+              289.03399658203125,
+              153.25926208496094
+            ],
+            "confidence": 0.8538991212844849,
+            "warm_pixels_in_box": 5915,
+            "warm_box_fraction": 0.5221574858757062,
+            "warm_capture_fraction": 0.9974704890387859,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.423723578453064,
+            "depth_spread_m": 0.27702808380126953
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        53,
+        105,
+        282,
+        152
+      ],
+      "top_box_thermal_proxy_iou": 0.9039789351812871,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 241.41088299984403,
+      "fusion_ms": 6.134799999927054,
+      "policy_ms": 0.5462139997689519,
+      "compute_ms": 248.09189699954004
+    },
+    {
+      "file": "victim_03_bakis4.npz",
+      "sha256": "8e1ee6fb4882b4237b86b78b67bf2bc0703dfa37951e2547c89972f807b7cac7",
+      "victim": "victim_03",
+      "stamps_ns": {
+        "rgb": 88900000000,
+        "depth": 88900000000,
+        "thermal": 88900000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 5371,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": true,
+      "boxes": [
+        {
+          "xyxy": [
+            74.29336547851562,
+            93.55464172363281,
+            208.02523803710938,
+            162.66905212402344
+          ],
+          "confidence": 0.9332615733146667
+        }
+      ],
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 5368,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              74.29336547851562,
+              93.55464172363281,
+              208.02523803710938,
+              162.66905212402344
+            ],
+            "confidence": 0.9332615733146667,
+            "warm_pixels_in_box": 5368,
+            "warm_box_fraction": 0.568042328042328,
+            "warm_capture_fraction": 1.0,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.9944069385528564,
+            "depth_spread_m": 0.4544399142265322
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        75,
+        93,
+        209,
+        163
+      ],
+      "top_box_thermal_proxy_iou": 0.975089431236098,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 243.4312420000424,
+      "fusion_ms": 6.1264359992492246,
+      "policy_ms": 0.6684210002276814,
+      "compute_ms": 250.2260989995193
+    },
+    {
+      "file": "victim_03_bakis5.npz",
+      "sha256": "121e6dce55eea5178276166d8d291b966d36ab331d20c455a5fea81838444260",
+      "victim": "victim_03",
+      "stamps_ns": {
+        "rgb": 90900000000,
+        "depth": 90900000000,
+        "thermal": 90900000000
+      },
+      "expected_visible": true,
+      "expected_visible_pixels": 6539,
+      "skew_ms": 0.0,
+      "rgb_detected": true,
+      "fusion_candidate": false,
+      "boxes": [
+        {
+          "xyxy": [
+            108.36544799804688,
+            108.14964294433594,
+            276.0173645019531,
+            185.3830108642578
+          ],
+          "confidence": 0.9143153429031372
+        }
+      ],
+      "evidence": {
+        "status": "NO_RGB_THERMAL_DEPTH_SUPPORT",
+        "temperature_range_k": [
+          293.1499938964844,
+          308.3999938964844
+        ],
+        "warm_pixels": 6426,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              108.36544799804688,
+              108.14964294433594,
+              276.0173645019531,
+              185.3830108642578
+            ],
+            "confidence": 0.9143153429031372,
+            "warm_pixels_in_box": 6422,
+            "warm_box_fraction": 0.48717948717948717,
+            "warm_capture_fraction": 0.9993775287892935,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "DEPTH_SPREAD_REJECT",
+            "depth_median_m": 0.792819619178772,
+            "depth_spread_m": 0.8169184744358065
+          }
+        ]
+      },
+      "thermal_proxy_bbox": [
+        109,
+        108,
+        278,
+        185
+      ],
+      "top_box_thermal_proxy_iou": 0.9778581104049808,
+      "rgb_policy_proposal_only": "VERIFY",
+      "motion_authorized": false,
+      "vision_ms": 241.85431900059484,
+      "fusion_ms": 6.56314099978772,
+      "policy_ms": 0.4757919996336568,
+      "compute_ms": 248.89325200001622
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "status": "AERIAL_PREFLIGHT_PASS",
+  "requested": 10,
+  "completed": 10,
+  "target_frame": "world",
+  "sensor_counts": {
+    "rgb": 10,
+    "depth": 10,
+    "thermal": 10
+  },
+  "map_world_tf_available_samples": 0,
+  "lidar": {
+    "samples": 1440,
+    "range_min_m": 0.11999999731779099,
+    "range_max_m": 45.0,
+    "frame": "rescue_ugv/chassis/lidar"
+  },
+  "last_reason": "OK",
+  "error": null,
+  "samples": [
+    {
+      "stamps_ns": {
+        "rgb": 509000000000,
+        "depth": 509000000000,
+        "thermal": 509000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 509000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 509000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 509000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 510000000000,
+        "depth": 510000000000,
+        "thermal": 510000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 510000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 510000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 510000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 511000000000,
+        "depth": 511000000000,
+        "thermal": 511000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 511000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 511000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 511000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 512000000000,
+        "depth": 512000000000,
+        "thermal": 512000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 512000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 512000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 512000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 513000000000,
+        "depth": 513000000000,
+        "thermal": 513000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 513000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 513000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 513000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 514000000000,
+        "depth": 514000000000,
+        "thermal": 514000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 514000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 514000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 514000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 515000000000,
+        "depth": 515000000000,
+        "thermal": 515000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 515000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 515000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 515000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 516000000000,
+        "depth": 516000000000,
+        "thermal": 516000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 516000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 516000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 516000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 517000000000,
+        "depth": 517000000000,
+        "thermal": 517000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 517000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 517000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 517000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 518000000000,
+        "depth": 518000000000,
+        "thermal": 518000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 518000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 518000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 518000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    }
+  ],
+  "motion_authorized": false,
+  "registration_validated": false,
+  "localization_validated": false,
+  "limitations": [
+    "TF availability at image timestamps, not TF accuracy",
+    "no YOLO inference, no depth geometry validation, no motion",
+    "map frame is not assumed equal to Gazebo world",
+    "scan metadata only, not obstacle safety validation"
+  ]
+}

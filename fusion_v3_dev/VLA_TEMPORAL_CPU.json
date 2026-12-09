@@ -1,0 +1,75 @@
+{
+  "status": "VLA_TEMPORAL_SMOKE_PASS",
+  "device": "cpu",
+  "rows": 6,
+  "replay_rows": 1,
+  "parameters": 243607,
+  "base_parameters": 183959,
+  "added_parameters": 59648,
+  "fp32_parameter_bytes": 974428,
+  "hidden_shape": [
+    1,
+    64
+  ],
+  "state_fields": [
+    "map_x_over_30m",
+    "map_y_over_30m",
+    "sin_yaw",
+    "cos_yaw",
+    "linear_x_over_1mps",
+    "angular_z_over_1radps",
+    "dt_over_2s"
+  ],
+  "observed_robot_pose_rows": 0,
+  "observed_robot_velocity_rows": 0,
+  "previous_executed_action_rows": 0,
+  "observed_dt_rows": 5,
+  "actual_score_available": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "expert_labeled_rows": 0,
+  "median_step_ms": 6.284193499823232,
+  "timing_repeats": 10,
+  "gradient_groups": {
+    "base": true,
+    "robot": true,
+    "gru": true,
+    "task_fuse": true,
+    "target_fuse": true
+  },
+  "tests": [
+    "recorded_missing_preserved",
+    "shapes",
+    "finite",
+    "history_sensitive",
+    "episode_reset",
+    "causal_prefix",
+    "unknown_state_masked",
+    "observed_robot_state_sensitive",
+    "previous_execution_sensitive",
+    "previous_execution_reset",
+    "missing_command_clears_history",
+    "missing_context_clears_history",
+    "target_permutation",
+    "gap_and_task_reset",
+    "nonmonotonic_time_rejected",
+    "backprop_through_time",
+    "no_weight_update"
+  ],
+  "trained": false,
+  "weights_updated": false,
+  "motion_authorized": false,
+  "limitations": [
+    "random weights; synthetic sequence tests only, no learned temporal behavior",
+    "Capture V1 lacks measured robot pose, velocity and executed actions; only timestamp delta is populated",
+    "current target slots only; no persistent target identity or recovery of disappeared candidates",
+    "caller must reset state for task, episode, timestamp or source change; gap threshold 2 s experimental",
+    "no ROS, safety clearance, execution, ONNX or Gemstone test",
+    "timing excludes I/O, tokenization, spatial preprocessing and YOLO"
+  ]
+}

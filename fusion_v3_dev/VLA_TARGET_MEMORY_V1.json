@@ -1,0 +1,844 @@
+{
+  "status": "VLA_TARGET_MEMORY_COMPLETE",
+  "capture_sha256": "49646f7637acde8d0706f5736d3d275033e07c9711f26a53acfa5202e8dc1f89",
+  "source_sha256": {
+    "aerial": "ef6e314ab41292af7ca6ead57d50245fac73074e08608e35c59edbaa32e715c2",
+    "ground": "8931f4ea01ec7c1a03dc4e872a6e133b79faae1d35b425d112c8a0915707cb05",
+    "safety": "262435f12c7a948cf820430ca58406044a8d84511103415af08cdb1eb4a72926"
+  },
+  "rows": 6,
+  "replay_rows": 1,
+  "target_ids_created": 3,
+  "visible_per_row": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "retained_per_row": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "unresolved_per_row": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "expert_labeled_rows": 0,
+  "motion_authorized": false,
+  "registration_validated": false,
+  "gate_m": 1.0,
+  "ttl_s": 5.0,
+  "reset_gap_s": 2.0,
+  "limitations": [
+    "stationary development only, no moving-frame registration or identity truth",
+    "same-modality position gate, ambiguity unresolved, not semantic re-identification",
+    "stale observations are historical only, never current target slots",
+    "RGB evidence only exact replay row, no propagation as fresh observation",
+    "blank annotation template not training data; no labels generated",
+    "no executed action, reachability or motor authorization"
+  ],
+  "samples": [
+    {
+      "stamp_ns": 243000000000,
+      "epoch": 1,
+      "reset": true,
+      "current_slots": [
+        {
+          "slot": 0,
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "reason": "new_provisional_track",
+          "observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": true,
+            "rgb_supported": true
+          }
+        },
+        {
+          "slot": 1,
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "reason": "new_provisional_track",
+          "observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": true,
+            "rgb_supported": true
+          }
+        },
+        {
+          "slot": 2,
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "reason": "new_provisional_track",
+          "observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": true,
+            "rgb_supported": true
+          }
+        }
+      ],
+      "retained": [
+        {
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 243000000000,
+          "age_ms": 0.0,
+          "observations": 1,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": true,
+            "rgb_supported": true
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 243000000000,
+          "age_ms": 0.0,
+          "observations": 1,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": true,
+            "rgb_supported": true
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 243000000000,
+          "age_ms": 0.0,
+          "observations": 1,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": true,
+            "rgb_supported": true
+          },
+          "motion_authorized": false
+        }
+      ],
+      "expired_ids": [],
+      "unresolved": 0,
+      "motion_authorized": false
+    },
+    {
+      "stamp_ns": 244000000000,
+      "epoch": 1,
+      "reset": false,
+      "current_slots": [
+        {
+          "slot": 0,
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 1,
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 2,
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        }
+      ],
+      "retained": [
+        {
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 244000000000,
+          "age_ms": 0.0,
+          "observations": 2,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 244000000000,
+          "age_ms": 0.0,
+          "observations": 2,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 244000000000,
+          "age_ms": 0.0,
+          "observations": 2,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        }
+      ],
+      "expired_ids": [],
+      "unresolved": 0,
+      "motion_authorized": false
+    },
+    {
+      "stamp_ns": 245000000000,
+      "epoch": 1,
+      "reset": false,
+      "current_slots": [
+        {
+          "slot": 0,
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 1,
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 2,
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        }
+      ],
+      "retained": [
+        {
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 245000000000,
+          "age_ms": 0.0,
+          "observations": 3,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 245000000000,
+          "age_ms": 0.0,
+          "observations": 3,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 245000000000,
+          "age_ms": 0.0,
+          "observations": 3,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        }
+      ],
+      "expired_ids": [],
+      "unresolved": 0,
+      "motion_authorized": false
+    },
+    {
+      "stamp_ns": 246000000000,
+      "epoch": 1,
+      "reset": false,
+      "current_slots": [
+        {
+          "slot": 0,
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 1,
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 2,
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        }
+      ],
+      "retained": [
+        {
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 246000000000,
+          "age_ms": 0.0,
+          "observations": 4,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 246000000000,
+          "age_ms": 0.0,
+          "observations": 4,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 246000000000,
+          "age_ms": 0.0,
+          "observations": 4,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        }
+      ],
+      "expired_ids": [],
+      "unresolved": 0,
+      "motion_authorized": false
+    },
+    {
+      "stamp_ns": 247000000000,
+      "epoch": 1,
+      "reset": false,
+      "current_slots": [
+        {
+          "slot": 0,
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 1,
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 2,
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        }
+      ],
+      "retained": [
+        {
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 247000000000,
+          "age_ms": 0.0,
+          "observations": 5,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 247000000000,
+          "age_ms": 0.0,
+          "observations": 5,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 247000000000,
+          "age_ms": 0.0,
+          "observations": 5,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        }
+      ],
+      "expired_ids": [],
+      "unresolved": 0,
+      "motion_authorized": false
+    },
+    {
+      "stamp_ns": 248000000000,
+      "epoch": 1,
+      "reset": false,
+      "current_slots": [
+        {
+          "slot": 0,
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 1,
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        },
+        {
+          "slot": 2,
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "reason": "unique_provisional_match",
+          "observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          }
+        }
+      ],
+      "retained": [
+        {
+          "target_id": "49646f7637acde8d-E01-T0001",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 248000000000,
+          "age_ms": 0.0,
+          "observations": 6,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              23.92713725566864,
+              -17.473466992378235
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A01",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0002",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 248000000000,
+          "age_ms": 0.0,
+          "observations": 6,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              2.0907454937696457,
+              -0.25995620526373386
+            ],
+            "ground_xy": [
+              1.7840050533413887,
+              0.04138257005251944
+            ],
+            "association_ambiguous": false,
+            "air_id": "A02",
+            "ground_id": "G1",
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        },
+        {
+          "target_id": "49646f7637acde8d-E01-T0003",
+          "first_seen_ns": 243000000000,
+          "last_seen_ns": 248000000000,
+          "age_ms": 0.0,
+          "observations": 6,
+          "visible_now": true,
+          "last_observation": {
+            "air_xy": [
+              22.94941484928131,
+              3.2396216690540314
+            ],
+            "ground_xy": null,
+            "association_ambiguous": false,
+            "air_id": "A03",
+            "ground_id": null,
+            "rgb_observed": false,
+            "rgb_supported": null
+          },
+          "motion_authorized": false
+        }
+      ],
+      "expired_ids": [],
+      "unresolved": 0,
+      "motion_authorized": false
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "status": "OFFLINE_ASSOCIATION_COMPLETE",
+  "gate_m": 1.0,
+  "aerial_samples_with_anchor": 9,
+  "aerial_candidates": 3,
+  "ground_tracks": 1,
+  "associated": 1,
+  "targets": [
+    {
+      "candidate_id": "A01",
+      "aerial": {
+        "map_xy_m": [
+          2.090745501985711,
+          -0.259956217683317
+        ],
+        "world_surface_m": [
+          9.49134760353058,
+          -10.414372329445952,
+          0.3514656234573532
+        ],
+        "warm_pixels": 182,
+        "components": 1,
+        "stamp_ns": 1677000000000
+      },
+      "ground": {
+        "track_id": 1,
+        "map_xy_m": [
+          1.8751763963699344,
+          0.033092175434502435
+        ],
+        "surface_center_map_m": [
+          1.8751763963699344,
+          0.033092175434502435,
+          0.05188078751225444
+        ],
+        "frames": 60,
+        "last_stamp_ns": 174600000000
+      },
+      "status": "CROSS_SENSOR_ASSOCIATED_PROVISIONAL",
+      "separation_m": 0.3637958218629261,
+      "nearest_ground_distance_m": 0.3637958218629261,
+      "semantic_confirmed": false,
+      "localization_validated": false,
+      "motion_authorized": false
+    },
+    {
+      "candidate_id": "A02",
+      "aerial": {
+        "map_xy_m": [
+          22.949415592889206,
+          3.239621693825423
+        ],
+        "world_surface_m": [
+          -11.64926270027677,
+          -9.777379784413933,
+          0.27475475129626625
+        ],
+        "warm_pixels": 42,
+        "components": 4,
+        "stamp_ns": 1677000000000
+      },
+      "ground": null,
+      "status": "AERIAL_ONLY_UNVERIFIED",
+      "separation_m": null,
+      "nearest_ground_distance_m": 21.316786560465008,
+      "semantic_confirmed": false,
+      "localization_validated": false,
+      "motion_authorized": false
+    },
+    {
+      "candidate_id": "A03",
+      "aerial": {
+        "map_xy_m": [
+          23.92713763202279,
+          -17.473466781315494
+        ],
+        "world_surface_m": [
+          -8.567272672184213,
+          10.728456263686159,
+          0.33156475067138674
+        ],
+        "warm_pixels": 250,
+        "components": 1,
+        "stamp_ns": 1677000000000
+      },
+      "ground": null,
+      "status": "AERIAL_ONLY_UNVERIFIED",
+      "separation_m": null,
+      "nearest_ground_distance_m": 28.156146768421632,
+      "semantic_confirmed": false,
+      "localization_validated": false,
+      "motion_authorized": false
+    }
+  ],
+  "unmatched_ground": [],
+  "semantic_confirmed": false,
+  "registration_validated": false,
+  "localization_validated": false,
+  "motion_authorized": false,
+  "limitations": [
+    "operator asserts same stationary simulation session; not machine verified",
+    "sequential archived reports, not cross-source timestamp synchronization or live tracking",
+    "last valid aerial frame and accumulated ground surface center; no uncertainty fusion",
+    "heuristic distance gate, no independent ground truth, no navigation",
+    "aerial IDs are local to this replay, not persistent across sessions"
+  ],
+  "source_sha256": {
+    "aerial": "9490f03a8c6e9bdd9ab2360636e979c9a1c80240262fb4b0eb11651a974c40f5",
+    "ground": "c132d4f78d8cfd131d090552d07c4c2e85a802d8f395187a52c1376e35eb1665"
+  }
+}

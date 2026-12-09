@@ -1,0 +1,343 @@
+{
+  "count": 15,
+  "candidate_views": 14,
+  "associated_views": 14,
+  "tracks": 3,
+  "mixed_reference_tracks": 0,
+  "single_view_median_xy_center_error_m": 0.5967714166089282,
+  "single_view_max_xy_center_error_m": 0.8653769334051453,
+  "multi_view_median_xy_center_error_m": 0.018782740232780606,
+  "multi_view_max_xy_center_error_m": 0.032576097398201866,
+  "motion_authorized": false,
+  "localization_validated": false,
+  "registration_validated": false,
+  "cached_boxes": true,
+  "limitations": [
+    "same 15 development views; no independent test",
+    "archived teleported poses, no time-verified live TF",
+    "heuristic 2.5m association, 2.5cm voxel, 2-98 percentile bounding midpoint; not validated for nearby victims or outliers",
+    "only top supported detection per frame; not full multi-object tracker",
+    "reference identities and geometric centers used only in evaluation; not anatomical center",
+    "no robot control or safety clearance"
+  ],
+  "track_results": [
+    {
+      "track_id": 1,
+      "views": 5,
+      "voxel_count": 3134,
+      "center_m": [
+        9.524151829860752,
+        -10.700898579384502,
+        0.2921455873931583
+      ],
+      "observed_extent_m": [
+        0.7094945500699978,
+        1.7433909918517436,
+        0.31066422322212456
+      ],
+      "reference_ids_evaluation_only": [
+        "victim_01"
+      ],
+      "motion_authorized": false,
+      "localization_validated": false,
+      "xy_center_error_m": 0.014906293049195541,
+      "reference_center_m": [
+        9.529634,
+        -10.687037,
+        0.29335
+      ],
+      "per_view_xy_error_m": [
+        0.21115647857980804,
+        0.8445977793143008,
+        0.39033891656046593,
+        0.6556273461545644,
+        0.6590533382003954
+      ]
+    },
+    {
+      "track_id": 2,
+      "views": 4,
+      "voxel_count": 3122,
+      "center_m": [
+        -11.779386608602337,
+        -9.373404728851407,
+        0.2892258117125299
+      ],
+      "observed_extent_m": [
+        0.7065754878876582,
+        1.7021166509462304,
+        0.3031034167923708
+      ],
+      "reference_ids_evaluation_only": [
+        "victim_02"
+      ],
+      "motion_authorized": false,
+      "localization_validated": false,
+      "xy_center_error_m": 0.032576097398201866,
+      "reference_center_m": [
+        -11.779978,
+        -9.340834,
+        0.293355
+      ],
+      "per_view_xy_error_m": [
+        0.21142575217584597,
+        0.8653769334051453,
+        0.47470879388620646,
+        0.5440378719548263
+      ]
+    },
+    {
+      "track_id": 3,
+      "views": 5,
+      "voxel_count": 3393,
+      "center_m": [
+        -8.576434153238889,
+        10.656686740351121,
+        0.28935861245968425
+      ],
+      "observed_extent_m": [
+        0.7076667830150232,
+        1.7265276872183897,
+        0.30317452266022704
+      ],
+      "reference_ids_evaluation_only": [
+        "victim_03"
+      ],
+      "motion_authorized": false,
+      "localization_validated": false,
+      "xy_center_error_m": 0.018782740232780606,
+      "reference_center_m": [
+        -8.570996,
+        10.674665,
+        0.293415
+      ],
+      "per_view_xy_error_m": [
+        0.2120945329333409,
+        0.8441879056681206,
+        0.2273986296547081,
+        0.6495049612630301,
+        0.8037830451866691
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "file": "victim_01_bakis1.npz",
+      "stamp_ns": 62900000000,
+      "reference_id": "victim_01",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 1,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        9.719491360617152,
+        -10.779455835015995,
+        0.2641398916200754
+      ]
+    },
+    {
+      "file": "victim_01_bakis2.npz",
+      "stamp_ns": 64800000000,
+      "reference_id": "victim_01",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 1,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        9.42445503076199,
+        -11.525060146012494,
+        0.25986209023546936
+      ]
+    },
+    {
+      "file": "victim_01_bakis3.npz",
+      "stamp_ns": 66800000000,
+      "reference_id": "victim_01",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 1,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        9.307566238228862,
+        -11.008051608645083,
+        0.25821520426652095
+      ]
+    },
+    {
+      "file": "victim_01_bakis4.npz",
+      "stamp_ns": 68700000000,
+      "reference_id": "victim_01",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 1,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        9.464540421784012,
+        -10.034649045558231,
+        0.29382004307277904
+      ]
+    },
+    {
+      "file": "victim_01_bakis5.npz",
+      "stamp_ns": 70700000000,
+      "reference_id": "victim_01",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 1,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        9.460986140288124,
+        -10.031568637719971,
+        0.2999169895421105
+      ]
+    },
+    {
+      "file": "victim_02_bakis1.npz",
+      "stamp_ns": 72800000000,
+      "reference_id": "victim_02",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 2,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -11.59029802743161,
+        -9.434227558073225,
+        0.26398309752477017
+      ]
+    },
+    {
+      "file": "victim_02_bakis2.npz",
+      "stamp_ns": 75100000000,
+      "reference_id": "victim_02",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 2,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -11.801304893159685,
+        -10.205948096809113,
+        0.27094614033402564
+      ]
+    },
+    {
+      "file": "victim_02_bakis3.npz",
+      "stamp_ns": 77000000000,
+      "reference_id": "victim_02",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 2,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -11.981584117979185,
+        -8.911062651273424,
+        0.2958124218754379
+      ]
+    },
+    {
+      "file": "victim_02_bakis4.npz",
+      "stamp_ns": 78900000000,
+      "reference_id": "victim_02",
+      "expected_visible": false,
+      "motion_authorized": false,
+      "status": "NO_RGB_CANDIDATE"
+    },
+    {
+      "file": "victim_02_bakis5.npz",
+      "stamp_ns": 81000000000,
+      "reference_id": "victim_02",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 2,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -11.585949781383764,
+        -9.84909599592508,
+        0.24588601964381854
+      ]
+    },
+    {
+      "file": "victim_03_bakis1.npz",
+      "stamp_ns": 82900000000,
+      "reference_id": "victim_03",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 3,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -8.381157568393803,
+        10.580084553894519,
+        0.26375582105319717
+      ]
+    },
+    {
+      "file": "victim_03_bakis2.npz",
+      "stamp_ns": 84800000000,
+      "reference_id": "victim_03",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 3,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -8.676247411059238,
+        9.837064044564556,
+        0.25986572376819284
+      ]
+    },
+    {
+      "file": "victim_03_bakis3.npz",
+      "stamp_ns": 86900000000,
+      "reference_id": "victim_03",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 3,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -8.787276421546936,
+        10.744899720931446,
+        0.2752133596202054
+      ]
+    },
+    {
+      "file": "victim_03_bakis4.npz",
+      "stamp_ns": 88900000000,
+      "reference_id": "victim_03",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 3,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -8.65805636544221,
+        11.318308680520797,
+        0.3044337587963763
+      ]
+    },
+    {
+      "file": "victim_03_bakis5.npz",
+      "stamp_ns": 90900000000,
+      "reference_id": "victim_03",
+      "expected_visible": true,
+      "motion_authorized": false,
+      "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+      "track_id": 3,
+      "association": "ACCUMULATED",
+      "view_surface_median_m": [
+        -8.692626701359558,
+        9.880137998434705,
+        0.2533529911552744
+      ]
+    }
+  ]
+}

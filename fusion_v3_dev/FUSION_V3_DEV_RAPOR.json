@@ -1,0 +1,580 @@
+{
+  "count": 15,
+  "machine": "x86_64",
+  "source_model_sha256": "2080c8284de177c74c6e8d794f439fdea5e96648cd1531e8f505d3f9083c8811",
+  "cached_yolo_boxes": true,
+  "motion_authorized": false,
+  "registration_validated": false,
+  "old_metrics": {
+    "tp": 7,
+    "tn": 1,
+    "fp": 0,
+    "fn": 7,
+    "accuracy": 0.5333333333333333,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+  },
+  "new_metrics": {
+    "tp": 14,
+    "tn": 1,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "synthetic_checks": [
+    {
+      "name": "smooth_long_surface",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "name": "checkerboard_discontinuity",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "name": "missing_depth",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "name": "cold_region",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "name": "no_rgb_candidate",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "name": "smooth_warm_nonhuman_proxy_known_limitation",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "development replay on same 15 selected views; not independent test",
+    "one negative view; thermal proxy not independent RGB ground truth",
+    "no new YOLO inference; cached Gemstone boxes",
+    "candidate evidence only, no validated localization, no motion",
+    "local continuity can accept unrelated smooth warm surfaces; no connected component or semantic proof",
+    "latency measured on current host, not Gemstone"
+  ],
+  "samples": [
+    {
+      "file": "victim_01_bakis1.npz",
+      "sha256": "7e33a65be66184bb05963402def8638906db42d47fe77e9972b4b0af79ef0dd1",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              31.709381103515625,
+              106.82159423828125,
+              254.82928466796875,
+              153.800048828125
+            ],
+            "confidence": 0.9153784513473511,
+            "warm_pixels_in_box": 5860,
+            "warm_box_fraction": 0.5450148809523809,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.4239951372146606,
+            "depth_spread_m": 0.4020876884460449,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 11372,
+            "local_continuity": 0.9641224059092508,
+            "local_pixel_coverage": 0.9993174061433447
+          }
+        ]
+      },
+      "local_fusion_ms": 15.712155999608513
+    },
+    {
+      "file": "victim_01_bakis2.npz",
+      "sha256": "b625118fca69eaaf4fe8992e6c88f54c680eebbf75a3a321851048fedfb8270a",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              63.663299560546875,
+              109.39643859863281,
+              208.8702392578125,
+              179.3191375732422
+            ],
+            "confidence": 0.9248741269111633,
+            "warm_pixels_in_box": 4834,
+            "warm_box_fraction": 0.46633224001543505,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.8436565399169922,
+            "depth_spread_m": 0.7579671740531921,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 9296,
+            "local_continuity": 0.9596600688468159,
+            "local_pixel_coverage": 0.9968969797269343
+          }
+        ]
+      },
+      "local_fusion_ms": 0.5926020003244048
+    },
+    {
+      "file": "victim_01_bakis3.npz",
+      "sha256": "dc711c59b9aa8284660ae851c9913abcf123293d7d50223bf25f145860fe4c1c",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              87.09121704101562,
+              106.08663940429688,
+              284.68896484375,
+              162.29928588867188
+            ],
+            "confidence": 0.920329749584198,
+            "warm_pixels_in_box": 5492,
+            "warm_box_fraction": 0.4866205918837498,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.306560754776001,
+            "depth_spread_m": 0.7142123579978943,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 10679,
+            "local_continuity": 0.9619814589381028,
+            "local_pixel_coverage": 0.9992716678805535
+          }
+        ]
+      },
+      "local_fusion_ms": 0.5140840003150515
+    },
+    {
+      "file": "victim_01_bakis4.npz",
+      "sha256": "7df6f2cfeab10201cc4906bbb87313574ff07fea92bf2f3396cb4ee462844b58",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              95.83635711669922,
+              92.80123901367188,
+              208.20208740234375,
+              163.60684204101562
+            ],
+            "confidence": 0.9309585094451904,
+            "warm_pixels_in_box": 4795,
+            "warm_box_fraction": 0.5841861598440545,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.9824318885803223,
+            "depth_spread_m": 0.3318941593170166,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 9396,
+            "local_continuity": 0.9713707960834398,
+            "local_pixel_coverage": 0.9962460896767467
+          }
+        ]
+      },
+      "local_fusion_ms": 0.4020119995402638
+    },
+    {
+      "file": "victim_01_bakis5.npz",
+      "sha256": "196b6d9ec06629c65d14de43de1eb86f7ebfd18d68b8347ed1e448bff63cf921",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              87.10065460205078,
+              84.69758605957031,
+              212.99652099609375,
+              168.96876525878906
+            ],
+            "confidence": 0.916730523109436,
+            "warm_pixels_in_box": 6239,
+            "warm_box_fraction": 0.5825396825396826,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.8525648713111877,
+            "depth_spread_m": 0.32666242122650146,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 12256,
+            "local_continuity": 0.9756853785900783,
+            "local_pixel_coverage": 0.9983971790351018
+          }
+        ]
+      },
+      "local_fusion_ms": 0.36371500027598813
+    },
+    {
+      "file": "victim_02_bakis1.npz",
+      "sha256": "22e70d55d4f914ceec765799a4a901950ce8c603b5917e33153080be9dfde29d",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              32.755767822265625,
+              107.96826171875,
+              254.36175537109375,
+              154.4117431640625
+            ],
+            "confidence": 0.9049253463745117,
+            "warm_pixels_in_box": 5870,
+            "warm_box_fraction": 0.5483931240657698,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.4237337112426758,
+            "depth_spread_m": 0.401447057723999,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 11390,
+            "local_continuity": 0.9641791044776119,
+            "local_pixel_coverage": 0.9993185689948892
+          }
+        ]
+      },
+      "local_fusion_ms": 0.4832380000152625
+    },
+    {
+      "file": "victim_02_bakis2.npz",
+      "sha256": "07ceb9886ec8b939b445dd3c1a41ff375ba0ac3ce76bd979cf25e11a89e97e43",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              97.3760986328125,
+              109.2591552734375,
+              216.82760620117188,
+              179.4581298828125
+            ],
+            "confidence": 0.910545825958252,
+            "warm_pixels_in_box": 4894,
+            "warm_box_fraction": 0.5744131455399061,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.7748519778251648,
+            "depth_spread_m": 0.7684484124183655,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 9449,
+            "local_continuity": 0.9608424171870039,
+            "local_pixel_coverage": 0.9961176951369023
+          }
+        ]
+      },
+      "local_fusion_ms": 0.4030740001326194
+    },
+    {
+      "file": "victim_02_bakis3.npz",
+      "sha256": "fca685bf1ecc168ced494633dd9cb9995174ecab01228d98e6dc32f23ea6c286",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              38.655029296875,
+              102.40383911132812,
+              247.84158325195312,
+              159.00784301757812
+            ],
+            "confidence": 0.8909810781478882,
+            "warm_pixels_in_box": 6033,
+            "warm_box_fraction": 0.495320197044335,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.2052971124649048,
+            "depth_spread_m": 0.5721384286880493,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 11748,
+            "local_continuity": 0.9691011235955056,
+            "local_pixel_coverage": 0.9988397149013758
+          }
+        ]
+      },
+      "local_fusion_ms": 0.5714150001949747
+    },
+    {
+      "file": "victim_02_bakis4.npz",
+      "sha256": "43ee634f3a5c064dade39bca978bae6d726b014c614f7d25d01212069cf4f807",
+      "expected_visible": false,
+      "old_candidate": false,
+      "new_candidate": false,
+      "evidence": {
+        "status": "NO_RGB_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": []
+      },
+      "local_fusion_ms": 0.05421999958343804
+    },
+    {
+      "file": "victim_02_bakis5.npz",
+      "sha256": "70446e507f79168c3b3e306a107a39bdadcce97b3aa9979515dea04a620e426c",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              0.0,
+              107.43505859375,
+              233.96224975585938,
+              187.74365234375
+            ],
+            "confidence": 0.8051626682281494,
+            "warm_pixels_in_box": 9956,
+            "warm_box_fraction": 0.5252717104568957,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.8918856978416443,
+            "depth_spread_m": 0.7397671937942505,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 19550,
+            "local_continuity": 0.9730434782608696,
+            "local_pixel_coverage": 0.9991964644435516
+          }
+        ]
+      },
+      "local_fusion_ms": 0.5547529999603285
+    },
+    {
+      "file": "victim_03_bakis1.npz",
+      "sha256": "0705e6e0cb1b43df62b8da2fb0330eecb01bc4d8c63a367a5279855b10e11353",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              31.7833251953125,
+              108.14724731445312,
+              255.14794921875,
+              154.91537475585938
+            ],
+            "confidence": 0.9067196846008301,
+            "warm_pixels_in_box": 5857,
+            "warm_box_fraction": 0.5538534278959811,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.4232583045959473,
+            "depth_spread_m": 0.39753520488739014,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 11366,
+            "local_continuity": 0.9641034664789724,
+            "local_pixel_coverage": 0.9993170565135735
+          }
+        ]
+      },
+      "local_fusion_ms": 0.44597600026463624
+    },
+    {
+      "file": "victim_03_bakis2.npz",
+      "sha256": "3a53cd60311c0b36974e93ae3b3979efd66700e0c20fb021f9a1b909b6f91f35",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              63.27397918701172,
+              109.67469787597656,
+              208.4781494140625,
+              179.6822052001953
+            ],
+            "confidence": 0.9165284633636475,
+            "warm_pixels_in_box": 4838,
+            "warm_box_fraction": 0.4667181169207023,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.843738317489624,
+            "depth_spread_m": 0.7577915787696838,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 9305,
+            "local_continuity": 0.9602364320257926,
+            "local_pixel_coverage": 0.9971062422488631
+          }
+        ]
+      },
+      "local_fusion_ms": 0.49528999988979194
+    },
+    {
+      "file": "victim_03_bakis3.npz",
+      "sha256": "6974545456c0ad2835fbe4fc92c6aebeab2e519db889ed0bb29e9308cd62346c",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              54.230499267578125,
+              106.84950256347656,
+              289.03399658203125,
+              153.25926208496094
+            ],
+            "confidence": 0.8538991212844849,
+            "warm_pixels_in_box": 5915,
+            "warm_box_fraction": 0.5221574858757062,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 1.423723578453064,
+            "depth_spread_m": 0.27702808380126953,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 11477,
+            "local_continuity": 0.9731637187418315,
+            "local_pixel_coverage": 0.9994928148774302
+          }
+        ]
+      },
+      "local_fusion_ms": 0.4029000001537497
+    },
+    {
+      "file": "victim_03_bakis4.npz",
+      "sha256": "8e1ee6fb4882b4237b86b78b67bf2bc0703dfa37951e2547c89972f807b7cac7",
+      "expected_visible": true,
+      "old_candidate": true,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              74.29336547851562,
+              93.55464172363281,
+              208.02523803710938,
+              162.66905212402344
+            ],
+            "confidence": 0.9332615733146667,
+            "warm_pixels_in_box": 5368,
+            "warm_box_fraction": 0.568042328042328,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.9944069385528564,
+            "depth_spread_m": 0.4544399380683899,
+            "global_spread_flag": false,
+            "localization_validated": false,
+            "neighbor_pairs": 10499,
+            "local_continuity": 0.9751404895704353,
+            "local_pixel_coverage": 0.9986959761549925
+          }
+        ]
+      },
+      "local_fusion_ms": 0.42731799931061687
+    },
+    {
+      "file": "victim_03_bakis5.npz",
+      "sha256": "121e6dce55eea5178276166d8d291b966d36ab331d20c455a5fea81838444260",
+      "expected_visible": true,
+      "old_candidate": false,
+      "new_candidate": true,
+      "evidence": {
+        "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+        "registration_validated": false,
+        "motion_authorized": false,
+        "candidates": [
+          {
+            "bbox": [
+              108.36544799804688,
+              108.14964294433594,
+              276.0173645019531,
+              185.3830108642578
+            ],
+            "confidence": 0.9143153429031372,
+            "warm_pixels_in_box": 6422,
+            "warm_box_fraction": 0.48717948717948717,
+            "valid_warm_depth_fraction": 1.0,
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "depth_median_m": 0.792819619178772,
+            "depth_spread_m": 0.8169184923171997,
+            "global_spread_flag": true,
+            "localization_validated": false,
+            "neighbor_pairs": 12443,
+            "local_continuity": 0.9602989632725227,
+            "local_pixel_coverage": 0.9953285580815945
+          }
+        ]
+      },
+      "local_fusion_ms": 0.6324449996100157
+    }
+  ]
+}

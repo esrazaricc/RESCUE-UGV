@@ -1,0 +1,301 @@
+{
+  "status": "ARZU_FUSION_REPLAY_COMPLETE",
+  "matched_rows": 6,
+  "unique_visual_inputs": 1,
+  "model_sha256": {
+    "v2": "2080c8284de177c74c6e8d794f439fdea5e96648cd1531e8f505d3f9083c8811",
+    "v3": "300f8e113818d4d0ce5b4941460fa5461ea735193494c30f2dbba8035fbbe4cb",
+    "aerial": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70"
+  },
+  "source_sha256": {
+    "aerial": "ef6e314ab41292af7ca6ead57d50245fac73074e08608e35c59edbaa32e715c2",
+    "ground": "8931f4ea01ec7c1a03dc4e872a6e133b79faae1d35b425d112c8a0915707cb05",
+    "safety": "262435f12c7a948cf820430ca58406044a8d84511103415af08cdb1eb4a72926"
+  },
+  "samples": [
+    {
+      "aerial_stamp_ns": 243000000000,
+      "ground_file": "frame_002.npz",
+      "aerial_file": "frame_002.npz",
+      "ground": {
+        "v2_065": {
+          "confidence_threshold": 0.65,
+          "nms_threshold": 0.45,
+          "boxes": [
+            {
+              "xyxy": [
+                31.678382873535156,
+                106.83110046386719,
+                254.74343872070312,
+                153.82691955566406
+              ],
+              "confidence": 0.914793848991394
+            }
+          ],
+          "fusion": {
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "registration_validated": false,
+            "motion_authorized": false,
+            "candidates": [
+              {
+                "bbox": [
+                  31.678382873535156,
+                  106.83110046386719,
+                  254.74343872070312,
+                  153.82691955566406
+                ],
+                "confidence": 0.914793848991394,
+                "warm_pixels_in_box": 5861,
+                "warm_box_fraction": 0.5451078869047619,
+                "valid_warm_depth_fraction": 1.0,
+                "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+                "depth_median_m": 1.4240050315856934,
+                "depth_spread_m": 0.4020569324493408,
+                "global_spread_flag": false,
+                "localization_validated": false,
+                "neighbor_pairs": 11374,
+                "local_continuity": 0.9641287146122736,
+                "local_pixel_coverage": 0.9993175226070636
+              }
+            ]
+          }
+        },
+        "v3_065": {
+          "confidence_threshold": 0.65,
+          "nms_threshold": 0.45,
+          "boxes": [
+            {
+              "xyxy": [
+                30.30126953125,
+                104.95774841308594,
+                253.6922607421875,
+                155.39292907714844
+              ],
+              "confidence": 0.9335876107215881
+            }
+          ],
+          "fusion": {
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "registration_validated": false,
+            "motion_authorized": false,
+            "candidates": [
+              {
+                "bbox": [
+                  30.30126953125,
+                  104.95774841308594,
+                  253.6922607421875,
+                  155.39292907714844
+                ],
+                "confidence": 0.9335876107215881,
+                "warm_pixels_in_box": 5873,
+                "warm_box_fraction": 0.5042067307692307,
+                "valid_warm_depth_fraction": 1.0,
+                "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+                "depth_median_m": 1.4237016439437866,
+                "depth_spread_m": 0.401542067527771,
+                "global_spread_flag": false,
+                "localization_validated": false,
+                "neighbor_pairs": 11395,
+                "local_continuity": 0.9641948222904783,
+                "local_pixel_coverage": 0.9993189170781542
+              }
+            ]
+          }
+        },
+        "v3_050": {
+          "confidence_threshold": 0.5,
+          "nms_threshold": 0.45,
+          "boxes": [
+            {
+              "xyxy": [
+                30.30126953125,
+                104.95774841308594,
+                253.6922607421875,
+                155.39292907714844
+              ],
+              "confidence": 0.9335876107215881
+            }
+          ],
+          "fusion": {
+            "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+            "registration_validated": false,
+            "motion_authorized": false,
+            "candidates": [
+              {
+                "bbox": [
+                  30.30126953125,
+                  104.95774841308594,
+                  253.6922607421875,
+                  155.39292907714844
+                ],
+                "confidence": 0.9335876107215881,
+                "warm_pixels_in_box": 5873,
+                "warm_box_fraction": 0.5042067307692307,
+                "valid_warm_depth_fraction": 1.0,
+                "status": "RGB_THERMAL_DEPTH_CANDIDATE",
+                "depth_median_m": 1.4237016439437866,
+                "depth_spread_m": 0.401542067527771,
+                "global_spread_flag": false,
+                "localization_validated": false,
+                "neighbor_pairs": 11395,
+                "local_continuity": 0.9641948222904783,
+                "local_pixel_coverage": 0.9993189170781542
+              }
+            ]
+          }
+        }
+      },
+      "aerial": {
+        "candidates": [
+          {
+            "status": "THERMAL_DEPTH_HYPOTHESIS",
+            "warm_pixels": 250,
+            "valid_depth_pixels": 250,
+            "components": 1,
+            "bbox_uv": [
+              103,
+              472,
+              137,
+              486
+            ],
+            "visible_surface_world_m": [
+              -8.567272672184213,
+              10.728456263686159,
+              0.33156475067138674
+            ],
+            "extent_world_m": [
+              0.7716113652800836,
+              1.7640363973405009,
+              0.30136871337890625
+            ],
+            "semantic_confirmed": false,
+            "motion_authorized": false,
+            "provisional_map_xy_m": [
+              23.92713763202279,
+              -17.473466781315494
+            ],
+            "thermal_candidate_index": 0,
+            "registration_validated": false,
+            "rgb_support": true,
+            "rgb_box_index": 0,
+            "rgb_box": {
+              "xyxy": [
+                103.17095947265625,
+                472.0291442871094,
+                138.69232177734375,
+                487.0644226074219
+              ],
+              "confidence": 0.9444233179092407
+            },
+            "bbox_iou": 0.9698086181808028,
+            "priority_group": "RGB_THERMAL_DEPTH_SUPPORTED"
+          },
+          {
+            "status": "THERMAL_DEPTH_HYPOTHESIS",
+            "warm_pixels": 182,
+            "valid_depth_pixels": 182,
+            "components": 1,
+            "bbox_uv": [
+              503,
+              135,
+              525,
+              149
+            ],
+            "visible_surface_world_m": [
+              9.49134760353058,
+              -10.414372329445952,
+              0.3514656234573532
+            ],
+            "extent_world_m": [
+              0.7544389724665823,
+              1.2039987873647835,
+              0.23850059509277344
+            ],
+            "semantic_confirmed": false,
+            "motion_authorized": false,
+            "provisional_map_xy_m": [
+              2.090745501985711,
+              -0.259956217683317
+            ],
+            "thermal_candidate_index": 1,
+            "registration_validated": false,
+            "rgb_support": true,
+            "rgb_box_index": 1,
+            "rgb_box": {
+              "xyxy": [
+                503.0670166015625,
+                135.263916015625,
+                526.08740234375,
+                150.34982299804688
+              ],
+              "confidence": 0.937293529510498
+            },
+            "bbox_iou": 0.9537206873107456,
+            "priority_group": "RGB_THERMAL_DEPTH_SUPPORTED"
+          },
+          {
+            "status": "THERMAL_DEPTH_HYPOTHESIS",
+            "warm_pixels": 42,
+            "valid_depth_pixels": 42,
+            "components": 4,
+            "bbox_uv": [
+              487,
+              532,
+              511,
+              545
+            ],
+            "visible_surface_world_m": [
+              -11.64926270027677,
+              -9.777379784413933,
+              0.27475475129626625
+            ],
+            "extent_world_m": [
+              0.6769270317703278,
+              1.2691047723299693,
+              0.17435836791991832
+            ],
+            "semantic_confirmed": false,
+            "motion_authorized": false,
+            "provisional_map_xy_m": [
+              22.949415592889206,
+              3.239621693825423
+            ],
+            "thermal_candidate_index": 2,
+            "registration_validated": false,
+            "rgb_support": true,
+            "rgb_box_index": 2,
+            "rgb_box": {
+              "xyxy": [
+                488.21258544921875,
+                531.9822387695312,
+                511.95281982421875,
+                545.1692504882812
+              ],
+              "confidence": 0.927014946937561
+            },
+            "bbox_iou": 0.8921854228564288,
+            "priority_group": "RGB_THERMAL_DEPTH_SUPPORTED"
+          }
+        ],
+        "rgb_only_boxes": [],
+        "supported_count": 3,
+        "thermal_count": 3,
+        "rgb_count": 3,
+        "motion_authorized": false
+      },
+      "safety_status": "VETO_OBSTACLE_EVIDENCE",
+      "expert_action_label": null,
+      "motion_authorized": false
+    }
+  ],
+  "registration_validated": false,
+  "localization_validated": false,
+  "motion_authorized": false,
+  "limitations": [
+    "offline stationary development replay; not an accuracy benchmark",
+    "visual duplicates excluded, not independent scenes",
+    "greedy one-to-one bbox IoU >= 0.30 is experimental; no registration proof",
+    "thermal hypotheses retained and RGB-only boxes separate; no semantic confirmation",
+    "no new tracking, navigation, safety authorization or training labels"
+  ]
+}

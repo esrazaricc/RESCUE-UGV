@@ -1,0 +1,446 @@
+{
+  "status": "DEPTH_PROBE_COMPLETE",
+  "requested": 20,
+  "completed": 20,
+  "last_reason": "OK",
+  "error": null,
+  "lidar_metadata": {
+    "samples": 1440,
+    "range_min_m": 0.11999999731779099,
+    "range_max_m": 45.0,
+    "frame": "rescue_ugv/chassis/lidar"
+  },
+  "frames_with_low_evidence": 20,
+  "frames_with_higher_evidence": 20,
+  "motion_authorized": false,
+  "clearance_validated": false,
+  "samples": [
+    {
+      "stamp_ns": 1994100000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994200000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994300000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994400000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994500000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994600000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994700000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994800000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1994900000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995000000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995100000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995200000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995300000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995400000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995500000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995600000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995700000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995800000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1995900000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    },
+    {
+      "stamp_ns": 1996000000000,
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false
+    }
+  ],
+  "limitations": [
+    "nominal ground plane in chassis frame; only stationary level simulation",
+    "front observed corridor only; blind spots and occlusions; no clearance assertion",
+    "no LiDAR scan comparison, only metadata",
+    "obstacles not semantically classified; noise can trigger evidence",
+    "no motor, costmap or navigation publisher"
+  ]
+}

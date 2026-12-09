@@ -1,0 +1,830 @@
+{
+  "status": "LIVE_TF_PREFLIGHT_PASS",
+  "requested": 10,
+  "completed": 10,
+  "target_frame": "map",
+  "sensor_counts": {
+    "rgb": 101,
+    "depth": 101,
+    "thermal": 102
+  },
+  "lidar": {
+    "samples": 1440,
+    "range_min_m": 0.11999999731779099,
+    "range_max_m": 45.0,
+    "frame": "rescue_ugv/chassis/lidar"
+  },
+  "last_reason": "OK",
+  "error": null,
+  "samples": [
+    {
+      "stamps_ns": {
+        "rgb": 43400000000,
+        "depth": 43400000000,
+        "thermal": 43400000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 43400000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.363415876753209e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 43400000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.363415876753209e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 43400000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.363415876753209e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 43500000000,
+        "depth": 43500000000,
+        "thermal": 43500000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 43500000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.390609612799728e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 43500000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.390609612799728e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 43500000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.390609612799728e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 43600000000,
+        "depth": 43600000000,
+        "thermal": 43600000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 43600000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.417748573914482e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 43600000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.417748573914482e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 43600000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.417748573914482e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 43700000000,
+        "depth": 43700000000,
+        "thermal": 43700000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 43700000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.446133898801014e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 43700000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.446133898801014e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 43700000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.446133898801014e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 43800000000,
+        "depth": 43800000000,
+        "thermal": 43800000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 43800000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.478523383901976e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 43800000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.478523383901976e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 43800000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.478523383901976e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 43900000000,
+        "depth": 43900000000,
+        "thermal": 43900000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 43900000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.501867984902657e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 43900000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.501867984902657e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 43900000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.501867984902657e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 44000000000,
+        "depth": 44000000000,
+        "thermal": 44000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 44000000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.531328263860264e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 44000000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.531328263860264e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 44000000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.531328263860264e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 44100000000,
+        "depth": 44100000000,
+        "thermal": 44100000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 44100000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.545639608938859e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 44100000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.545639608938859e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 44100000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.545639608938859e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 44200000000,
+        "depth": 44200000000,
+        "thermal": 44200000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 44200000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.557115817026421e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 44200000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.557115817026421e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 44200000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.557115817026421e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    },
+    {
+      "stamps_ns": {
+        "rgb": 44300000000,
+        "depth": 44300000000,
+        "thermal": 44300000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "map",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 44300000000,
+          "image_frame": "rescue_ugv/chassis/front_camera",
+          "optical_frame": "rescue_ugv/chassis/front_camera_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.577499977950597e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "depth": {
+          "stamp_ns": 44300000000,
+          "image_frame": "rescue_ugv/chassis/victim_depth_camera",
+          "optical_frame": "rescue_ugv/chassis/victim_depth_camera_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.577499977950597e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 44300000000,
+          "image_frame": "rescue_ugv/chassis/thermal_camera",
+          "optical_frame": "rescue_ugv/chassis/thermal_camera_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            190.68057512399065,
+            190.68057512399065,
+            159.5,
+            119.5
+          ],
+          "target_from_optical_translation_m": [
+            0.36,
+            9.577499977950597e-18,
+            0.12
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            -0.5,
+            0.4999999999999999,
+            -0.5,
+            0.5000000000000001
+          ]
+        }
+      }
+    }
+  ],
+  "motion_authorized": false,
+  "registration_validated": false,
+  "localization_validated": false,
+  "limitations": [
+    "TF availability at image timestamps, not TF accuracy",
+    "no YOLO inference, no depth geometry validation, no motion",
+    "map frame is not assumed equal to Gazebo world",
+    "scan metadata only, not obstacle safety validation"
+  ]
+}

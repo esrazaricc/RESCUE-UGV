@@ -1,0 +1,116 @@
+{
+  "status": "AERIAL_PREFLIGHT_INCOMPLETE",
+  "requested": 10,
+  "completed": 1,
+  "target_frame": "world",
+  "sensor_counts": {
+    "rgb": 71,
+    "depth": 71,
+    "thermal": 71
+  },
+  "map_world_tf_available_samples": 0,
+  "lidar": {
+    "samples": 1440,
+    "range_min_m": 0.11999999731779099,
+    "range_max_m": 45.0,
+    "frame": "rescue_ugv/chassis/lidar"
+  },
+  "last_reason": "WAITING_FOR_CAMERA_INFO_depth",
+  "error": null,
+  "samples": [
+    {
+      "stamps_ns": {
+        "rgb": 347000000000,
+        "depth": 347000000000,
+        "thermal": 347000000000
+      },
+      "skew_ms": 0.0,
+      "target_frame": "world",
+      "cameras": {
+        "rgb": {
+          "stamp_ns": 347000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_rgb",
+          "optical_frame": "aerial_recon/sensor_link/aerial_rgb_optical",
+          "encoding": "rgb8",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "depth": {
+          "stamp_ns": 347000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_depth",
+          "optical_frame": "aerial_recon/sensor_link/aerial_depth_optical",
+          "encoding": "32FC1",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        },
+        "thermal": {
+          "stamp_ns": 347000000000,
+          "image_frame": "aerial_recon/sensor_link/aerial_thermal",
+          "optical_frame": "aerial_recon/sensor_link/aerial_thermal_optical",
+          "encoding": "mono16",
+          "intrinsics": [
+            554.2562584220408,
+            554.2562584220408,
+            319.5,
+            319.5
+          ],
+          "target_from_optical_translation_m": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "target_from_optical_quaternion_xyzw": [
+            0.7071067811865476,
+            -0.7071067811865475,
+            5.5511151231257815e-17,
+            -1.6653345369377348e-16
+          ]
+        }
+      },
+      "map_from_world": {
+        "available": false,
+        "reason": "Could not find a connection between 'map' and 'world' because they are not part of the same tree.Tf has two or more unconnected trees.",
+        "accuracy_validated": false
+      }
+    }
+  ],
+  "motion_authorized": false,
+  "registration_validated": false,
+  "localization_validated": false,
+  "limitations": [
+    "TF availability at image timestamps, not TF accuracy",
+    "no YOLO inference, no depth geometry validation, no motion",
+    "map frame is not assumed equal to Gazebo world",
+    "scan metadata only, not obstacle safety validation"
+  ]
+}

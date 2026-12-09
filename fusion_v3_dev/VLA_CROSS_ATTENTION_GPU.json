@@ -1,0 +1,65 @@
+{
+  "status": "VLA_CROSS_ATTENTION_SMOKE_PASS",
+  "device": "cuda",
+  "rows": 6,
+  "replay_rows": 1,
+  "visual_tokens": 252,
+  "task_shape": [
+    1,
+    64
+  ],
+  "target_shape": [
+    1,
+    16,
+    64
+  ],
+  "parameters": 171088,
+  "cross_parameters": 72896,
+  "median_cross_ms": 1.2926445001539832,
+  "median_full_encoder_ms": 4.984255999943343,
+  "timing_repeats": 10,
+  "recorded_instruction_present": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "expert_labeled_rows": 0,
+  "synthetic_response_mean_abs_delta": {
+    "language": 0.17242126166820526,
+    "ground": 0.002740398747846484,
+    "aerial": 0.0043153902515769005,
+    "memory": 0.0006569410325028002
+  },
+  "gradient_groups": {
+    "vision": true,
+    "language": true,
+    "spatial": true,
+    "cross": true
+  },
+  "tests": [
+    "shapes",
+    "finite",
+    "padding_zero",
+    "all_inputs_sensitive",
+    "missing_instruction_zero",
+    "empty_context_finite",
+    "all_missing_zero",
+    "candidate_permutation",
+    "masked_values_do_not_leak",
+    "recorded_instructions_preserved",
+    "end_to_end_gradients"
+  ],
+  "trained": false,
+  "weights_updated": false,
+  "motion_authorized": false,
+  "limitations": [
+    "random weights; sensitivity is not comprehension or detection accuracy",
+    "synthetic commands only for wiring test; no action labels added",
+    "stationary provisional spatial anchors; no temporal policy or robot pose",
+    "no action or target scoring head, safety gate, navigation, ONNX or Gemstone benchmark",
+    "timing excludes I/O, tokenization and spatial preprocessing"
+  ]
+}

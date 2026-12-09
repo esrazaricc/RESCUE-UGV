@@ -1,0 +1,590 @@
+{
+  "status": "DEPTH_OVERLAP_COMPLETE",
+  "mode": "live",
+  "completed": 10,
+  "error": null,
+  "last_reason": "OK",
+  "motion_authorized": false,
+  "clearance_validated": false,
+  "registration_validated": false,
+  "samples": [
+    {
+      "stamp_ns": 2158900000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 100.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159000000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 0.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159100000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 100.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159200000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 0.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159300000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 100.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159400000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 0.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159500000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 100.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159600000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 0.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159700000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 100.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    },
+    {
+      "stamp_ns": 2159800000000,
+      "boxes": [
+        {
+          "xyxy": [
+            31.678382873535156,
+            106.83110046386719,
+            254.74343872070312,
+            153.82691955566406
+          ],
+          "confidence": 0.914793848991394
+        }
+      ],
+      "scan": {
+        "rays": 1440,
+        "valid_returns": 1440,
+        "corridor_returns": 70,
+        "nearest_x_m": 1.808857989068844,
+        "skew_ms": 0.0
+      },
+      "status": "FRONT_OBSTACLE_EVIDENCE",
+      "valid_pixels": 66421,
+      "invalid_pixels": 10379,
+      "low": {
+        "pixels": 2693,
+        "nearest_x_from_chassis_m": 1.5907647466659545
+      },
+      "higher": {
+        "pixels": 301,
+        "nearest_x_from_chassis_m": 1.8220935916900634
+      },
+      "floor": {
+        "pixels": 15094,
+        "nearest_x_from_chassis_m": 0.9344327902793884
+      },
+      "ground_z_chassis_m": -0.24,
+      "motion_authorized": false,
+      "clearance_validated": false,
+      "overlap": {
+        "low": {
+          "pixels": 2693,
+          "warm_and_rgb_box": 2693,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        },
+        "higher": {
+          "pixels": 301,
+          "warm_and_rgb_box": 301,
+          "warm_only": 0,
+          "rgb_box_only": 0,
+          "neither": 0,
+          "joint_fraction": 1.0
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "joint thermal and RGB box overlap is not semantic ground truth",
+    "no point-level LiDAR/depth correspondence or verified free space",
+    "nominal ground plane and observed front corridor only",
+    "live scan matching within 100ms is not exact cross-sensor synchronization",
+    "replay uses nominal camera transform, cached boxes, no scan",
+    "no control publishers"
+  ]
+}

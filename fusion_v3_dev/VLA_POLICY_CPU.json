@@ -1,0 +1,78 @@
+{
+  "status": "VLA_POLICY_SMOKE_PASS",
+  "device": "cpu",
+  "rows": 6,
+  "replay_rows": 1,
+  "actions": [
+    "EXPLORE",
+    "VERIFY",
+    "APPROACH",
+    "REPORT",
+    "STOP"
+  ],
+  "target_slots": 17,
+  "no_target_index": 16,
+  "ignore_index": -100,
+  "action_shape": [
+    1,
+    5
+  ],
+  "target_shape": [
+    1,
+    17
+  ],
+  "parameters": 183959,
+  "head_parameters": 12871,
+  "fp32_parameter_bytes": 735836,
+  "median_head_ms": 0.09013449994199618,
+  "median_full_policy_ms": 8.294851500068035,
+  "timing_repeats": 10,
+  "recorded_score_available": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "expert_labeled_rows": 0,
+  "target_supervision_available": false,
+  "gradient_groups": {
+    "vision": true,
+    "language": true,
+    "spatial": true,
+    "cross": true,
+    "action": true,
+    "target": true,
+    "no_target": true
+  },
+  "tests": [
+    "shapes",
+    "finite",
+    "valid_slots",
+    "masked_slots",
+    "missing_instruction_no_scores",
+    "empty_targets_only_no_target",
+    "missing_context_no_scores",
+    "candidate_permutation",
+    "padding_does_not_leak",
+    "actual_missing_commands_preserved",
+    "ignore_rejected",
+    "masked_label_rejected",
+    "explicit_no_target_loss_finite",
+    "end_to_end_gradients",
+    "no_weight_update"
+  ],
+  "trained": false,
+  "weights_updated": false,
+  "motion_authorized": false,
+  "limitations": [
+    "random weights: no action or target accuracy claim",
+    "synthetic loss for wiring only, no optimizer or training",
+    "score masks indicate input availability, not safety or reachability",
+    "NO_TARGET is not STOP and is not an unknown label",
+    "stationary provisional target slots, no persistent IDs, temporal state, robot pose or route",
+    "no safety integration, ROS, execution, ONNX or Gemstone test",
+    "timing excludes data I/O, tokenization, spatial preprocessing and YOLO"
+  ]
+}

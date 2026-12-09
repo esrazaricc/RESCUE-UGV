@@ -1,0 +1,123 @@
+{
+  "status": "BLANK_EXPERT_ANNOTATION_TEMPLATE",
+  "capture_sha256": "49646f7637acde8d0706f5736d3d275033e07c9711f26a53acfa5202e8dc1f89",
+  "memory_sha256": "8cb0be5377ed3fdd419f3754b91fada2e1041f679ef1aacff48cb606769ba719",
+  "training_ready": false,
+  "motion_authorized": false,
+  "samples": [
+    {
+      "stamp_ns": 243000000000,
+      "epoch": 1,
+      "ground_file": "frame_002.npz",
+      "aerial_file": "frame_002.npz",
+      "available_target_ids": [
+        "49646f7637acde8d-E01-T0001",
+        "49646f7637acde8d-E01-T0002",
+        "49646f7637acde8d-E01-T0003"
+      ],
+      "language_instruction": null,
+      "expert_action": null,
+      "expert_target_id": null,
+      "expert_no_target": null,
+      "annotator": null,
+      "annotation_evidence": null,
+      "executed_action": null,
+      "execution_outcome": null
+    },
+    {
+      "stamp_ns": 244000000000,
+      "epoch": 1,
+      "ground_file": "frame_012.npz",
+      "aerial_file": "frame_003.npz",
+      "available_target_ids": [
+        "49646f7637acde8d-E01-T0001",
+        "49646f7637acde8d-E01-T0002",
+        "49646f7637acde8d-E01-T0003"
+      ],
+      "language_instruction": null,
+      "expert_action": null,
+      "expert_target_id": null,
+      "expert_no_target": null,
+      "annotator": null,
+      "annotation_evidence": null,
+      "executed_action": null,
+      "execution_outcome": null
+    },
+    {
+      "stamp_ns": 245000000000,
+      "epoch": 1,
+      "ground_file": "frame_022.npz",
+      "aerial_file": "frame_004.npz",
+      "available_target_ids": [
+        "49646f7637acde8d-E01-T0001",
+        "49646f7637acde8d-E01-T0002",
+        "49646f7637acde8d-E01-T0003"
+      ],
+      "language_instruction": null,
+      "expert_action": null,
+      "expert_target_id": null,
+      "expert_no_target": null,
+      "annotator": null,
+      "annotation_evidence": null,
+      "executed_action": null,
+      "execution_outcome": null
+    },
+    {
+      "stamp_ns": 246000000000,
+      "epoch": 1,
+      "ground_file": "frame_032.npz",
+      "aerial_file": "frame_005.npz",
+      "available_target_ids": [
+        "49646f7637acde8d-E01-T0001",
+        "49646f7637acde8d-E01-T0002",
+        "49646f7637acde8d-E01-T0003"
+      ],
+      "language_instruction": null,
+      "expert_action": null,
+      "expert_target_id": null,
+      "expert_no_target": null,
+      "annotator": null,
+      "annotation_evidence": null,
+      "executed_action": null,
+      "execution_outcome": null
+    },
+    {
+      "stamp_ns": 247000000000,
+      "epoch": 1,
+      "ground_file": "frame_042.npz",
+      "aerial_file": "frame_006.npz",
+      "available_target_ids": [
+        "49646f7637acde8d-E01-T0001",
+        "49646f7637acde8d-E01-T0002",
+        "49646f7637acde8d-E01-T0003"
+      ],
+      "language_instruction": null,
+      "expert_action": null,
+      "expert_target_id": null,
+      "expert_no_target": null,
+      "annotator": null,
+      "annotation_evidence": null,
+      "executed_action": null,
+      "execution_outcome": null
+    },
+    {
+      "stamp_ns": 248000000000,
+      "epoch": 1,
+      "ground_file": "frame_052.npz",
+      "aerial_file": "frame_007.npz",
+      "available_target_ids": [
+        "49646f7637acde8d-E01-T0001",
+        "49646f7637acde8d-E01-T0002",
+        "49646f7637acde8d-E01-T0003"
+      ],
+      "language_instruction": null,
+      "expert_action": null,
+      "expert_target_id": null,
+      "expert_no_target": null,
+      "annotator": null,
+      "annotation_evidence": null,
+      "executed_action": null,
+      "execution_outcome": null
+    }
+  ]
+}
