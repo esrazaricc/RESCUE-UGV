@@ -1,0 +1,3090 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <world name="rescue_disaster_30x30_v4">
+    <plugin name="gz::sim::systems::Sensors" filename="gz-sim-sensors-system">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>0.800000012 0.800000012 0.800000012 1</ambient>
+      <background>0.800000012 0.800000012 0.800000012 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <plugin name="gz::sim::systems::Physics" filename="gz-sim-physics-system" />
+    <plugin name="gz::sim::systems::UserCommands" filename="gz-sim-user-commands-system" />
+    <plugin name="gz::sim::systems::SceneBroadcaster" filename="gz-sim-scene-broadcaster-system" />
+    <gravity>0 0 -9.8000000000000007</gravity>
+    <magnetic_field>5.5644999999999998e-06 2.2875799999999999e-05 -4.2388400000000002e-05</magnetic_field>
+    <atmosphere type="adiabatic">
+      <temperature>293.15</temperature>
+      <temperature_gradient>0.0</temperature_gradient>
+    </atmosphere>
+    <physics type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <model name="ground">
+      <static>true</static>
+      <link name="ground_link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>30 30</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>30 30</size>
+            </plane>
+          </geometry>
+          <material>
+            <diffuse>0.550000012 0.550000012 0.550000012 1</diffuse>
+          </material>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <pose>0 -0.2308879941701889 0 0 0 0</pose>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_01">
+      <static>true</static>
+      <pose>16.404800000000002 17.647200000000002 3.0499999999999998 0 0 0</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_01.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_01">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_01_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_02">
+      <static>true</static>
+      <pose>2.2454900000000002 23.349599999999999 3.2028099999999999 0 0 0.52359900000000004</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_02.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_02">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_02_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_03">
+      <static>true</static>
+      <pose>16.334599999999998 19.2455 2.5484100000000001 0 0 -0.43633200000000005</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_04">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_03_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_04">
+      <static>true</static>
+      <pose>-9.9497499999999999 5.6834300000000004 3.0499999999999998 0 0 0.78539799999999982</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_04.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_03">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_04_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_05">
+      <static>true</static>
+      <pose>-7 13.1629 3.0499999999999998 0 0 0</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_05.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_05">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_05_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_06">
+      <static>true</static>
+      <pose>-18.568200000000001 -1.4400299999999999 2.76545 0 0 0.3490660000000001</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_06.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_06">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_06_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_07">
+      <static>true</static>
+      <pose>-12.847300000000001 9.2771799999999995 3.1200999999999999 0 0 -0.52359900000000004</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_07.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_07">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_07_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_08">
+      <static>true</static>
+      <pose>23.1891 -7 3.0499999999999998 0 0 0</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_08.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_08">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_08_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_09">
+      <static>true</static>
+      <pose>19.848299999999998 -7.4182800000000002 3.2483 0 0 0.78539799999999982</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_09.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_09">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_09_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_10">
+      <static>true</static>
+      <pose>-19.264700000000001 -15.5099 3.2978200000000002 0 0 0</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_10.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_10">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_10_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_11">
+      <static>true</static>
+      <pose>16.404800000000002 19.674399999999999 3.0499999999999998 0 0 0</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_01.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_01">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_01_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_12">
+      <static>true</static>
+      <pose>-4 19.4376 2.5484100000000001 0 0 0.52359900000000004</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_04">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_03_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_13">
+      <static>true</static>
+      <pose>3.76796 26.599699999999999 3.0499999999999998 0 0 -0.3490660000000001</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_05.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_05">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_05_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_14">
+      <static>true</static>
+      <pose>21.795200000000001 -2.3717899999999998 3.0499999999999998 0 0 0</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_08.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_08">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_08_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_15">
+      <static>true</static>
+      <pose>-7.0695962905883789 10.431173324584961 3.0499999523162842 0 0 0.78539801780936824</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_04.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_03">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_04_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="B1_concrete_ruins">
+      <static>true</static>
+      <pose>-1.10388 -3.2863099999999998 0 0 0 0</pose>
+      <link name="ruins_link">
+        <visual name="ruins_visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/B1_concrete_ruins/B1_ruins_30x30_grounded.obj</uri>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="b1_mesh_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/B1_concrete_ruins/B1_ruins_30x30_grounded.obj</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_01">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_01.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-12.239160050000002 8.5055282 0.26708305000000004 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.5353413000000007 0.4586582000000021 0.5341661000000001</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_02">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_02.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-10.91541425 9.115728700000002 0.3529994 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.0206313000000016 0.8709246000000004 0.7059988</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_03">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_03.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-9.9762403 9.6936034 0.32953115 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.4631146000000008 0.6706128000000007 0.6590623</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_04">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_04.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-11.8708824 9.6901545 0.42701425000000004 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.2288536000000025 1.0691927999999997 0.8540285000000001</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_05">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_05.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-11.73384875 9.1184795 0.19151210000000002 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.3909918999999995 0.24406459999999974 0.38302420000000004</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_06">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_06.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-10.643854000000001 8.36172415 0.35596275 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.7226491999999993 0.6082192999999982 0.7119255</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_07">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_07.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-11.5348532 8.35256045 0.2678208 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.36462659999999936 0.5523790999999996 0.5356416</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_08">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_08.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-10.2236446 9.019032750000001 0.4581772 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8134541999999989 0.9513621000000008 0.9163544</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_09">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_09.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-12.407425550000001 10.05579965 0.4252651 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.9517105000000008 0.767544700000002 0.8505302</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_10">
+      <static>true</static>
+      <pose>-9.1431900000000006 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_10.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>11.78327865 9.630636599999999 0.49560875000000004 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.1359881000000005 0.8852999999999991 0.9912175000000001</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_11">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_11.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>10.4131703 9.00145415 0.31635695 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.4040347999999998 0.6839287000000009 0.6327139</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_12">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_12.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>11.077610700000001 9.10567125 0.30711525 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.7473413999999998 0.8838530999999996 0.6142305</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_13">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_13.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>9.84156355 8.4545916 0.2715297 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.5530602999999985 0.34746399999999866 0.5430594</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_14">
+      <static>true</static>
+      <pose>-12.986430168151855 0 -0.05000000074505806 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_14.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>12.8398972 9.4853447 0.28423135 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.5260241999999984 0.4431206000000003 0.5684627</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_15">
+      <static>true</static>
+      <pose>-10.226100000000001 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_15.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>11.046676549999999 9.839484200000001 0.35628515000000005 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.6220044999999992 0.7355608 0.7125703000000001</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_16">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_16.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>12.22698165 8.30825385 0.21569925 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.34194809999999976 0.3959891000000013 0.4313985</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_17">
+      <static>true</static>
+      <pose>-10.662800000000001 -1.7417400000000001 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_17.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>12.00784 10.124650899999999 0.262197 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.32326319999999953 0.5458674000000006 0.524394</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_18">
+      <static>true</static>
+      <pose>-8.4216203689575195 -4.3685503005981445 -0.05000000074505806 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_18.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>11.626478500000001 8.864975600000001 0.2970955 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8409258000000026 0.7074547999999989 0.594191</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_19">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_19.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-1.3444171 -10.381573150000001 0.26984425 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.684151 0.6561503000000002 0.5396885</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_20">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_20.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0.9031373 -9.657592099999999 0.33983365 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.5417698 0.6878377999999987 0.6796673</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_21">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_21.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-0.3811697500000001 -9.130448600000001 0.4684589 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.1076897 1.3043393999999982 0.9369178</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_22">
+      <static>true</static>
+      <pose>0 2.0682101249694824 -0.05000000074505806 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_22.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0.37665809999999994 -10.333425700000001 0.36738195 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.6476339999999999 0.7147088000000004 0.7347639</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_23">
+      <static>true</static>
+      <pose>0 1.2720937728881836 -0.05000000074505806 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_23.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-0.5934253 -11.6429352 0.18400785 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.33803900000000003 0.2913143999999992 0.3680157</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_24">
+      <static>true</static>
+      <pose>-0.54676103591918945 1.2305200099945068 -0.05000000074505806 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_24.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-0.6396728 -10.9415865 0.28275455 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.5186713999999999 0.44896020000000014 0.5655091</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_rubble_25">
+      <static>true</static>
+      <pose>0 0 -0.050000000000000003 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_25.obj</uri>
+              <scale>1.3 1.3 1.3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-0.28891785000000003 -9.880754 0.28279355 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.7038915000000001 0.7953972 0.5655871</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_01">
+      <static>true</static>
+      <pose>3.2086700000000001 5.0753000000000004 3.25671 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_01.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_11_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_02">
+      <static>true</static>
+      <pose>3.2086700000000001 5.0753000000000004 1.5293099999999999 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_02.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_12_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_03">
+      <static>true</static>
+      <pose>5.1534800000000001 5.0753000000000004 1.4942899999999999 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_03.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_13_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_04">
+      <static>true</static>
+      <pose>3.2086700000000001 5.0753000000000004 1.2532000000000001 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_04.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_14_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_05">
+      <static>true</static>
+      <pose>-14.9682 5.0753000000000004 1.65998 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_05.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_15_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_06">
+      <static>true</static>
+      <pose>-8.9311699999999998 5.0753000000000004 3.25671 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_06.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_16_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_07">
+      <static>true</static>
+      <pose>-15.286445617675781 5.0753002166748047 1.6139400005340576 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_07.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_17_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_08">
+      <static>true</static>
+      <pose>3.2086700000000001 -16.040800000000001 3.25671 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_08.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_18_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_09">
+      <static>true</static>
+      <pose>4.6382899999999996 -10.350300000000001 1.67177 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_09.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_19_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_main_part_10">
+      <static>true</static>
+      <pose>-13.903499999999999 -10.455399999999999 1.6191599999999999 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/separate_parts_v15/A1_part_10.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_20_collision.obj</uri>
+              <scale>1.5 1.5 1.5</scale>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_03_1">
+      <static>true</static>
+      <pose>-12.6099 -1.53515 2.5484100000000001 0 0 -0.43633200000000005</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_04">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_03_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a1_extra_part_03_2">
+      <static>true</static>
+      <pose>11.85163 14.9916 2.5484100000000001 0 0 -0.43633200000000005</pose>
+      <link name="debris">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A1_broken_concrete/30x30/extra_parts/A1_part_03.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <collision name="concrete_04">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../assets/rescue_collision_normals/a1_03_collision.obj</uri>
+              <scale>3 3 3</scale>
+            </mesh>
+          </geometry>
+        <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_center_large_02">
+      <static>true</static>
+      <pose>30.356910705566406 -20.22599983215332 0 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_02.obj</uri>
+              <scale>2.6000000000000001 2.6000000000000001 2.6000000000000001</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-21.8308285 18.231457400000004 0.7059988 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>2.041262600000003 1.7418492000000008 1.4119976</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_center_large_04">
+      <static>true</static>
+      <pose>32.61853 -9.1181699999999992 0 0 0 0.49999999999999994</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_04.obj</uri>
+              <scale>2.6000000000000001 2.6000000000000001 2.6000000000000001</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-23.7417648 19.380309 0.8540285000000001 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>2.457707200000005 2.1383855999999994 1.7080570000000002</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_center_large_08">
+      <static>true</static>
+      <pose>20.906888961791992 12.577698707580566 0 0 0 1.0000000304907348</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_08.obj</uri>
+              <scale>2.6000000000000001 2.6000000000000001 2.6000000000000001</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>-20.4472892 18.038065500000002 0.9163544 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.6269083999999978 1.9027242000000015 1.8327088</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="a2_center_large_10">
+      <static>true</static>
+      <pose>-28.822345733642578 -0.78264766931533813 0 0 0 -0.50000000950332757</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../assets/processed_models/A2_rubble_chunks/separate_parts/A2_Rubble_10.obj</uri>
+              <scale>2.6000000000000001 2.6000000000000001 2.6000000000000001</scale>
+            </mesh>
+          </geometry>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+        <collision name="auto_collision">
+          <pose>23.5665573 19.261273199999998 0.9912175000000001 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>2.271976200000001 1.7705999999999982 1.9824350000000002</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="victim_01">
+      <static>true</static>
+      <pose>9.5267000198364258 -11.57390308380127 0.09995703399181366 1.5708000357176291 0 0</pose>
+      <link name="body">
+        <visual name="human_visual">
+          <geometry>
+            <mesh>
+              <uri>../models/victim/marcus_victim.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          <plugin filename="gz-sim-thermal-system" name="gz::sim::systems::Thermal">
+            <temperature>308.0</temperature>
+          </plugin>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="victim_02">
+      <static>true</static>
+      <pose>-11.782912254333496 -10.227700233459473 0.099962100386619568 1.5708000357176291 0 0</pose>
+      <link name="body">
+        <visual name="human_visual">
+          <geometry>
+            <mesh>
+              <uri>../models/victim/marcus_victim.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          <plugin filename="gz-sim-thermal-system" name="gz::sim::systems::Thermal">
+            <temperature>308.0</temperature>
+          </plugin>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="victim_03">
+      <static>true</static>
+      <pose>-8.5739297866821289 9.7877988815307617 0.10002146661281586 1.5708000357176291 0 0</pose>
+      <link name="body">
+        <visual name="human_visual">
+          <geometry>
+            <mesh>
+              <uri>../models/victim/marcus_victim.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          <plugin filename="gz-sim-thermal-system" name="gz::sim::systems::Thermal">
+            <temperature>308.0</temperature>
+          </plugin>
+        </visual>
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <light name="sun" type="directional">
+      <pose>0 0 10 0 0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1</intensity>
+      <direction>-0.5 -0.5 -1</direction>
+      <diffuse>0.899999976 0.899999976 0.899999976 1</diffuse>
+      <specular>0.200000003 0.200000003 0.200000003 1</specular>
+      <attenuation>
+        <range>10</range>
+        <linear>1</linear>
+        <constant>1</constant>
+        <quadratic>0</quadratic>
+      </attenuation>
+      <spot>
+        <inner_angle>0</inner_angle>
+        <outer_angle>0</outer_angle>
+        <falloff>0</falloff>
+      </spot>
+    </light>
+    <model name="rescue_ugv">
+      <pose>-12.77 -1.19 0.21 0 0 0</pose>
+      <link name="chassis">
+        <inertial>
+          <mass>12</mass>
+          <inertia>
+            <ixx>0.2249</ixx>
+            <iyy>0.40</iyy>
+            <izz>0.5449</izz>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyz>0</iyz>
+          </inertia>
+          <pose>0 0 0 0 0 0</pose>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.60 0.43 0.20</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.60 0.43 0.20</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.899999976 0.349999994 0.100000001 1</ambient>
+            <diffuse>0.899999976 0.349999994 0.100000001 1</diffuse>
+          </material>
+        </visual>
+        <sensor name="front_camera" type="camera">
+          <pose>0.35999999999999999 0 0.12 0 0 0</pose>
+          <topic>/rescue_ugv/camera</topic>
+          <update_rate>10</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <camera name="__default__">
+            <pose>0 0 0 0 0 0</pose>
+            <horizontal_fov>1.3962634</horizontal_fov>
+            <image>
+              <width>320</width>
+              <height>240</height>
+              <format>RGB_INT8</format>
+              <anti_aliasing>4</anti_aliasing>
+            </image>
+            <camera_info_topic>__default__</camera_info_topic>
+            <trigger_topic />
+            <triggered>false</triggered>
+            <clip>
+              <near>0.10000000000000001</near>
+              <far>30</far>
+            </clip>
+            <save enabled="false">
+              <path>__default__</path>
+            </save>
+            <visibility_mask>4294967295</visibility_mask>
+            <noise>
+              <type>none</type>
+              <mean>0</mean>
+              <stddev>0</stddev>
+            </noise>
+            <distortion>
+              <k1>0</k1>
+              <k2>0</k2>
+              <k3>0</k3>
+              <p1>0</p1>
+              <p2>0</p2>
+              <center>0.5 0.5</center>
+            </distortion>
+            <lens>
+              <type>stereographic</type>
+              <scale_to_hfov>true</scale_to_hfov>
+              <cutoff_angle>1.5707963267948966</cutoff_angle>
+              <env_texture_size>256</env_texture_size>
+            </lens>
+            <optical_frame_id />
+          </camera>
+        </sensor>
+        <sensor name="lidar" type="gpu_lidar">
+          <pose>0 0 0.12 0 0 0</pose>
+          <topic>/rescue_ugv/scan</topic>
+          <update_rate>5</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <lidar>
+            <scan>
+              <horizontal>
+                <samples>1440</samples>
+                <resolution>1</resolution>
+                <min_angle>-3.1415926500000002</min_angle>
+                <max_angle>3.1415926500000002</max_angle>
+              </horizontal>
+              <vertical>
+                <samples>1</samples>
+                <min_angle>0</min_angle>
+                <max_angle>0</max_angle>
+                <resolution>1</resolution>
+              </vertical>
+            </scan>
+            <range>
+              <min>0.12</min>
+              <max>45</max>
+              <resolution>0.01</resolution>
+            </range>
+            <noise>
+              <type>none</type>
+              <mean>0</mean>
+              <stddev>0</stddev>
+            </noise>
+            <visibility_mask>4294967295</visibility_mask>
+          </lidar>
+        </sensor>
+        <pose>0 0 0 0 0 0</pose>
+        <enable_wind>false</enable_wind>
+        <sensor name="victim_depth_camera" type="depth_camera">
+          <pose>0.35999999999999999 0 0.12 0 0 0</pose>
+          <topic>/rescue_ugv/depth</topic>
+          <update_rate>10</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <camera name="__default__">
+            <pose>0 0 0 0 0 0</pose>
+            <horizontal_fov>1.3962634</horizontal_fov>
+            <image>
+              <width>320</width>
+              <height>240</height>
+              <format>R_FLOAT32</format>
+              <anti_aliasing>4</anti_aliasing>
+            </image>
+            <trigger_topic />
+            <triggered>false</triggered>
+            <clip>
+              <near>0.10000000000000001</near>
+              <far>30</far>
+            </clip>
+            <save enabled="false">
+              <path>__default__</path>
+            </save>
+            <visibility_mask>4294967295</visibility_mask>
+            <noise>
+              <type>none</type>
+              <mean>0</mean>
+              <stddev>0</stddev>
+            </noise>
+            <distortion>
+              <k1>0</k1>
+              <k2>0</k2>
+              <k3>0</k3>
+              <p1>0</p1>
+              <p2>0</p2>
+              <center>0.5 0.5</center>
+            </distortion>
+            <lens>
+              <type>stereographic</type>
+              <scale_to_hfov>true</scale_to_hfov>
+              <cutoff_angle>1.5707963267948966</cutoff_angle>
+              <env_texture_size>256</env_texture_size>
+            </lens>
+            <optical_frame_id />
+          </camera>
+        </sensor>
+        <sensor name="thermal_camera" type="thermal">
+          <pose>0.35999999999999999 0 0.12 0 0 0</pose>
+          <topic>/rescue_ugv/thermal</topic>
+          <update_rate>10</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <camera name="__default__">
+            <pose>0 0 0 0 0 0</pose>
+            <horizontal_fov>1.3962634</horizontal_fov>
+            <image>
+              <width>320</width>
+              <height>240</height>
+              <format>L16</format>
+              <anti_aliasing>4</anti_aliasing>
+            </image>
+            <trigger_topic />
+            <triggered>false</triggered>
+            <clip>
+              <near>0.10000000000000001</near>
+              <far>30</far>
+            </clip>
+            <save enabled="false">
+              <path>__default__</path>
+            </save>
+            <visibility_mask>4294967295</visibility_mask>
+            <distortion>
+              <k1>0</k1>
+              <k2>0</k2>
+              <k3>0</k3>
+              <p1>0</p1>
+              <p2>0</p2>
+              <center>0.5 0.5</center>
+            </distortion>
+            <lens>
+              <type>stereographic</type>
+              <scale_to_hfov>true</scale_to_hfov>
+              <cutoff_angle>1.5707963267948966</cutoff_angle>
+              <env_texture_size>256</env_texture_size>
+            </lens>
+            <optical_frame_id />
+          </camera>
+          <plugin filename="gz-sim-thermal-sensor-system" name="gz::sim::systems::ThermalSensor">
+            <min_temp>253.15</min_temp>
+            <max_temp>373.15</max_temp>
+            <resolution>0.01</resolution>
+          </plugin>
+        </sensor>
+      </link>
+      <plugin name="gz::sim::systems::DiffDrive" filename="gz-sim-diff-drive-system">
+        <wheel_separation>0.725</wheel_separation>
+        <wheel_radius>0.13</wheel_radius>
+        <topic>/model/rescue_ugv/cmd_vel</topic>
+        <left_joint>front_left_wheel_joint</left_joint>
+        <left_joint>rear_left_wheel_joint</left_joint>
+        <right_joint>front_right_wheel_joint</right_joint>
+        <right_joint>rear_right_wheel_joint</right_joint>
+      </plugin>
+      <link name="front_left_wheel">
+        <pose>0.19 0.25 -0.11 -1.57079632679 0 0</pose>
+        <inertial>
+          <mass>1</mass>
+          <inertia>
+            <ixx>0.01</ixx>
+            <iyy>0.01</iyy>
+            <izz>0.01</izz>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyz>0</iyz>
+          </inertia>
+          <pose>0 0 0 0 0 0</pose>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>0.100000001 0.100000001 0.100000001 1</diffuse>
+          </material>
+        </visual>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name="front_left_wheel_joint" type="revolute">
+        <parent>chassis</parent>
+        <child>front_left_wheel</child>
+        <axis>
+          <xyz>0 4.8966386501092529e-12 1</xyz>
+          <limit>
+            <lower>-1.7976900000000001e+308</lower>
+            <upper>1.7976900000000001e+308</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+        <pose>0 -1.3877787807814457e-16 1.6653345369377348e-16 0 0 0</pose>
+      </joint>
+      <link name="rear_left_wheel">
+        <pose>-0.19 0.25 -0.11 -1.57079632679 0 0</pose>
+        <inertial>
+          <mass>1</mass>
+          <inertia>
+            <ixx>0.01</ixx>
+            <iyy>0.01</iyy>
+            <izz>0.01</izz>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyz>0</iyz>
+          </inertia>
+          <pose>0 0 0 0 0 0</pose>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>0.100000001 0.100000001 0.100000001 1</diffuse>
+          </material>
+        </visual>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name="rear_left_wheel_joint" type="revolute">
+        <parent>chassis</parent>
+        <child>rear_left_wheel</child>
+        <axis>
+          <xyz>3.7615819226497387e-37 4.8966386501092529e-12 1</xyz>
+          <limit>
+            <lower>-1.7976900000000001e+308</lower>
+            <upper>1.7976900000000001e+308</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+        <pose>0 -1.3877787807814457e-16 1.6653345369377348e-16 -7.074749280333369e-74 3.76158192263132e-37 -3.76158192263132e-37</pose>
+      </joint>
+      <link name="front_right_wheel">
+        <pose>0.19 -0.25 -0.11 -1.57079632679 0 0</pose>
+        <inertial>
+          <mass>1</mass>
+          <inertia>
+            <ixx>0.01</ixx>
+            <iyy>0.01</iyy>
+            <izz>0.01</izz>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyz>0</iyz>
+          </inertia>
+          <pose>0 0 0 0 0 0</pose>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>0.100000001 0.100000001 0.100000001 1</diffuse>
+          </material>
+        </visual>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name="front_right_wheel_joint" type="revolute">
+        <parent>chassis</parent>
+        <child>front_right_wheel</child>
+        <axis>
+          <xyz>-3.7615819226129009e-37 4.8966386501092529e-12 1</xyz>
+          <limit>
+            <lower>-1.7976900000000001e+308</lower>
+            <upper>1.7976900000000001e+308</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+        <pose>0 5.5511151231257827e-17 -1.1102230246251565e-16 7.074749280333369e-74 -3.76158192263132e-37 -3.76158192263132e-37</pose>
+      </joint>
+      <link name="rear_right_wheel">
+        <pose>-0.19 -0.25 -0.11 -1.57079632679 0 0</pose>
+        <inertial>
+          <mass>1</mass>
+          <inertia>
+            <ixx>0.01</ixx>
+            <iyy>0.01</iyy>
+            <izz>0.01</izz>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyz>0</iyz>
+          </inertia>
+          <pose>0 0 0 0 0 0</pose>
+        </inertial>
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode />
+            </friction>
+            <bounce />
+            <contact />
+          </surface>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.13</radius>
+              <length>0.10000000000000001</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>0.100000001 0.100000001 0.100000001 1</diffuse>
+          </material>
+        </visual>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name="rear_right_wheel_joint" type="revolute">
+        <parent>chassis</parent>
+        <child>rear_right_wheel</child>
+        <axis>
+          <xyz>3.76158192263132e-37 4.8966386501092529e-12 1</xyz>
+          <limit>
+            <lower>-1.7976900000000001e+308</lower>
+            <upper>1.7976900000000001e+308</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+        <pose>0 5.5511151231257827e-17 -1.1102230246251565e-16 0 3.76158192263132e-37 0</pose>
+      </joint>
+      <static>false</static>
+      <self_collide>false</self_collide>
+    </model>
+    <model name="mission_boundary_west">
+      <static>true</static>
+      <pose>-15.0 -0.2308879941701889 0.4 0 0 0</pose>
+      <link name="wall">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.2 30.2 0.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.2 30.2 0.8</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.25 0.35 0.35 1</ambient>
+            <diffuse>0.25 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="mission_boundary_east">
+      <static>true</static>
+      <pose>15.0 -0.2308879941701889 0.4 0 0 0</pose>
+      <link name="wall">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.2 30.2 0.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.2 30.2 0.8</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.25 0.35 0.35 1</ambient>
+            <diffuse>0.25 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="mission_boundary_south">
+      <static>true</static>
+      <pose>0.0 -15.230887994170189 0.4 0 0 0</pose>
+      <link name="wall">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>30.2 0.2 0.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>30.2 0.2 0.8</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.25 0.35 0.35 1</ambient>
+            <diffuse>0.25 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="mission_boundary_north">
+      <static>true</static>
+      <pose>0.0 14.769112005829811 0.4 0 0 0</pose>
+      <link name="wall">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>30.2 0.2 0.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>30.2 0.2 0.8</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.25 0.35 0.35 1</ambient>
+            <diffuse>0.25 0.35 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  <model name="aerial_recon">
+  <static>true</static>
+  <pose>0 0 30 0 1.5707963267948966 0</pose>
+  <link name="sensor_link">
+    <sensor name="aerial_rgb" type="camera">
+      <pose>0 0 0 0 0 0</pose>
+      <always_on>true</always_on>
+      <update_rate>1</update_rate>
+      <topic>/aerial/rgb</topic>
+      <camera>
+        <horizontal_fov>1.0471975511965976</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>640</height>
+          <format>RGB_INT8</format>
+          <anti_aliasing>0</anti_aliasing>
+        </image>
+        <clip>
+          <near>0.5</near>
+          <far>45</far>
+        </clip>
+      </camera>
+    </sensor>
+    <sensor name="aerial_thermal" type="thermal">
+      <pose>0 0 0 0 0 0</pose>
+      <always_on>true</always_on>
+      <update_rate>1</update_rate>
+      <topic>/aerial/thermal</topic>
+      <camera>
+        <horizontal_fov>1.0471975511965976</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>640</height>
+          <format>L16</format>
+          <anti_aliasing>0</anti_aliasing>
+        </image>
+        <clip>
+          <near>0.5</near>
+          <far>45</far>
+        </clip>
+      </camera>
+      <plugin filename="gz-sim-thermal-sensor-system" name="gz::sim::systems::ThermalSensor">
+        <min_temp>253.15</min_temp>
+        <max_temp>373.15</max_temp>
+        <resolution>0.01</resolution>
+      </plugin>
+    </sensor>
+    <sensor name="aerial_depth" type="depth_camera">
+      <pose>0 0 0 0 0 0</pose>
+      <always_on>true</always_on>
+      <update_rate>1</update_rate>
+      <topic>/aerial/depth</topic>
+      <camera>
+        <horizontal_fov>1.0471975511965976</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>640</height>
+          <format>R_FLOAT32</format>
+          <anti_aliasing>0</anti_aliasing>
+        </image>
+        <clip>
+          <near>0.5</near>
+          <far>45</far>
+        </clip>
+      </camera>
+    </sensor>
+  </link>
+</model>
+  </world>
+</sdf>

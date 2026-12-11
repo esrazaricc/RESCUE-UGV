@@ -1,0 +1,3491 @@
+{
+  "status": "RUNTIME_SHADOW_REPLAY_COMPLETE",
+  "versions": {
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pillow": "12.3.0",
+    "onnxruntime": "1.20.1"
+  },
+  "package_hashes": {
+    "perception_runtime.py": "17c77d7e0e95165e218627f64daa234628309d4a69995bb4a50cf3ea36317c88",
+    "edge_pipeline.py": "3b7f25067e738904039519a1b62dfbcc98323e14dee5369d1717b180b33bc6ac",
+    "config.json": "26d76415aff1bd1b3e640015b599646194e369298c0466a27cf1184454de2f61",
+    "tools/reference/fusion_v3_esra.py": "56d3d987102cd2c70e62b5baf002b77301b9de99435dbdabda565a59086f36b3",
+    "models/v4_kara_320.onnx": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+    "models/hava_yolo11n_640.onnx": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70"
+  },
+  "motion_authorized": false,
+  "registration_validated": false,
+  "localization_validated": false,
+  "limitations": [
+    "offline replay; no ROS or movement",
+    "ground compatibility output uses old thermal filter outside original runtime; V1 native thermal status remains unchanged",
+    "no independent accuracy labels or threshold tuning",
+    "aerial associations compared geometrically; not identical thermal grouping or identity proof",
+    "pilot exact source stamps preserved; not a training test",
+    "runtime localization_ready is local evidence only; not validated coordinates"
+  ],
+  "ground_model": {
+    "ground": {
+      "name": "v4_kara_320",
+      "path": "/home/esra/fusion_v3_dev/runtime_shadow/ARZU_PERCEPTION_RUNTIME_V1/models/v4_kara_320.onnx",
+      "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_ms": 71.41,
+      "warmup_ms": 47.87
+    }
+  },
+  "ground": [
+    {
+      "stamp_ns": 1498700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1498700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1498700000000,
+          "thermal": 1498700000000,
+          "depth": 1498700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 3.2,
+          "infer": 11.732,
+          "nms": 0.162,
+          "fusion": 0.005,
+          "total": 16.146
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1498700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1498700000000,
+          "thermal": 1498700000000,
+          "depth": 1498700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.651,
+          "infer": 11.639,
+          "nms": 0.151,
+          "fusion": 0.006,
+          "total": 12.806
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1499200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1499200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1499200000000,
+          "thermal": 1499200000000,
+          "depth": 1499200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.567,
+          "infer": 11.374,
+          "nms": 0.182,
+          "fusion": 0.007,
+          "total": 12.492
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1499200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1499200000000,
+          "thermal": 1499200000000,
+          "depth": 1499200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.541,
+          "infer": 11.636,
+          "nms": 0.151,
+          "fusion": 0.007,
+          "total": 12.697
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1499700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1499700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1499700000000,
+          "thermal": 1499700000000,
+          "depth": 1499700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.542,
+          "infer": 11.875,
+          "nms": 0.148,
+          "fusion": 0.006,
+          "total": 12.899
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1499700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1499700000000,
+          "thermal": 1499700000000,
+          "depth": 1499700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.576,
+          "infer": 11.852,
+          "nms": 0.422,
+          "fusion": 0.007,
+          "total": 13.217
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1500200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1500200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1500200000000,
+          "thermal": 1500200000000,
+          "depth": 1500200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.573,
+          "infer": 11.599,
+          "nms": 0.126,
+          "fusion": 0.006,
+          "total": 12.662
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1500200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1500200000000,
+          "thermal": 1500200000000,
+          "depth": 1500200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.558,
+          "infer": 12.281,
+          "nms": 0.14,
+          "fusion": 0.006,
+          "total": 13.335
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1500700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1500700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1500700000000,
+          "thermal": 1500700000000,
+          "depth": 1500700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.601,
+          "infer": 12.19,
+          "nms": 0.141,
+          "fusion": 0.006,
+          "total": 13.287
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1500700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1500700000000,
+          "thermal": 1500700000000,
+          "depth": 1500700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.545,
+          "infer": 12.761,
+          "nms": 0.14,
+          "fusion": 0.007,
+          "total": 13.825
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1501200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1501200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1501200000000,
+          "thermal": 1501200000000,
+          "depth": 1501200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.57,
+          "infer": 12.809,
+          "nms": 0.132,
+          "fusion": 0.007,
+          "total": 13.871
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1501200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1501200000000,
+          "thermal": 1501200000000,
+          "depth": 1501200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.538,
+          "infer": 12.869,
+          "nms": 0.148,
+          "fusion": 0.006,
+          "total": 13.919
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1501700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1501700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1501700000000,
+          "thermal": 1501700000000,
+          "depth": 1501700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.673,
+          "infer": 11.48,
+          "nms": 0.164,
+          "fusion": 0.008,
+          "total": 12.671
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1501700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1501700000000,
+          "thermal": 1501700000000,
+          "depth": 1501700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.615,
+          "infer": 11.852,
+          "nms": 0.135,
+          "fusion": 0.007,
+          "total": 13.069
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1502200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1502200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1502200000000,
+          "thermal": 1502200000000,
+          "depth": 1502200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.565,
+          "infer": 11.993,
+          "nms": 0.149,
+          "fusion": 0.006,
+          "total": 13.072
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1502200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1502200000000,
+          "thermal": 1502200000000,
+          "depth": 1502200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.54,
+          "infer": 11.695,
+          "nms": 0.139,
+          "fusion": 0.006,
+          "total": 12.728
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1502700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1502700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1502700000000,
+          "thermal": 1502700000000,
+          "depth": 1502700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.861,
+          "infer": 10.963,
+          "nms": 0.165,
+          "fusion": 0.007,
+          "total": 12.806
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1502700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1502700000000,
+          "thermal": 1502700000000,
+          "depth": 1502700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.52,
+          "infer": 11.415,
+          "nms": 0.203,
+          "fusion": 0.005,
+          "total": 12.534
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1503200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1503200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1503200000000,
+          "thermal": 1503200000000,
+          "depth": 1503200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.629,
+          "infer": 11.877,
+          "nms": 0.143,
+          "fusion": 0.006,
+          "total": 12.987
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1503200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1503200000000,
+          "thermal": 1503200000000,
+          "depth": 1503200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.587,
+          "infer": 12.267,
+          "nms": 0.131,
+          "fusion": 0.006,
+          "total": 13.353
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1503700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1503700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1503700000000,
+          "thermal": 1503700000000,
+          "depth": 1503700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.597,
+          "infer": 12.21,
+          "nms": 0.153,
+          "fusion": 0.007,
+          "total": 13.3
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1503700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1503700000000,
+          "thermal": 1503700000000,
+          "depth": 1503700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.524,
+          "infer": 11.228,
+          "nms": 0.129,
+          "fusion": 0.006,
+          "total": 12.239
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1504200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1504200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1504200000000,
+          "thermal": 1504200000000,
+          "depth": 1504200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.926,
+          "infer": 11.384,
+          "nms": 0.141,
+          "fusion": 0.007,
+          "total": 12.951
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1504200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1504200000000,
+          "thermal": 1504200000000,
+          "depth": 1504200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.627,
+          "infer": 11.651,
+          "nms": 0.14,
+          "fusion": 0.007,
+          "total": 12.776
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1504700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1504700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1504700000000,
+          "thermal": 1504700000000,
+          "depth": 1504700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.625,
+          "infer": 12.876,
+          "nms": 0.165,
+          "fusion": 0.007,
+          "total": 14.023
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1504700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1504700000000,
+          "thermal": 1504700000000,
+          "depth": 1504700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.577,
+          "infer": 12.463,
+          "nms": 0.147,
+          "fusion": 0.007,
+          "total": 13.558
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1505200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1505200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1505200000000,
+          "thermal": 1505200000000,
+          "depth": 1505200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.641,
+          "infer": 12.614,
+          "nms": 0.28,
+          "fusion": 0.009,
+          "total": 14.301
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1505200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1505200000000,
+          "thermal": 1505200000000,
+          "depth": 1505200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.587,
+          "infer": 11.823,
+          "nms": 0.158,
+          "fusion": 0.008,
+          "total": 12.958
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1505700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1505700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1505700000000,
+          "thermal": 1505700000000,
+          "depth": 1505700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.642,
+          "infer": 13.843,
+          "nms": 0.154,
+          "fusion": 0.007,
+          "total": 14.991
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1505700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1505700000000,
+          "thermal": 1505700000000,
+          "depth": 1505700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.596,
+          "infer": 11.841,
+          "nms": 0.155,
+          "fusion": 0.007,
+          "total": 12.99
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1506200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1506200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1506200000000,
+          "thermal": 1506200000000,
+          "depth": 1506200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.55,
+          "infer": 11.341,
+          "nms": 0.14,
+          "fusion": 0.006,
+          "total": 12.366
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1506200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1506200000000,
+          "thermal": 1506200000000,
+          "depth": 1506200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.741,
+          "infer": 11.602,
+          "nms": 0.192,
+          "fusion": 0.008,
+          "total": 12.946
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1506700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1506700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1506700000000,
+          "thermal": 1506700000000,
+          "depth": 1506700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.604,
+          "infer": 12.647,
+          "nms": 0.143,
+          "fusion": 0.006,
+          "total": 13.753
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1506700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1506700000000,
+          "thermal": 1506700000000,
+          "depth": 1506700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.547,
+          "infer": 12.305,
+          "nms": 0.161,
+          "fusion": 0.007,
+          "total": 13.378
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1507200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1507200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1507200000000,
+          "thermal": 1507200000000,
+          "depth": 1507200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.573,
+          "infer": 11.993,
+          "nms": 0.146,
+          "fusion": 0.006,
+          "total": 13.081
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1507200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1507200000000,
+          "thermal": 1507200000000,
+          "depth": 1507200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.6,
+          "infer": 11.637,
+          "nms": 0.167,
+          "fusion": 0.012,
+          "total": 12.894
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1507700000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1507700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1507700000000,
+          "thermal": 1507700000000,
+          "depth": 1507700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.619,
+          "infer": 12.042,
+          "nms": 0.134,
+          "fusion": 0.006,
+          "total": 13.163
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1507700000000,
+        "sensor_stamps_ns": {
+          "rgb": 1507700000000,
+          "thermal": 1507700000000,
+          "depth": 1507700000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.55,
+          "infer": 12.768,
+          "nms": 0.143,
+          "fusion": 0.007,
+          "total": 13.832
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    },
+    {
+      "stamp_ns": 1508200000000,
+      "triplet_sha256": "b35ec5f9386bdadd28c0b12ed55488ef9487b572a4c66e92f62471331a7f2d01",
+      "default": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1508200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1508200000000,
+          "thermal": 1508200000000,
+          "depth": 1508200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.561,
+          "infer": 12.191,
+          "nms": 0.132,
+          "fusion": 0.007,
+          "total": 13.242
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "compatibility_rgb_run": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 1508200000000,
+        "sensor_stamps_ns": {
+          "rgb": 1508200000000,
+          "thermal": 1508200000000,
+          "depth": 1508200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.45
+        },
+        "latency_ms": {
+          "pre": 0.584,
+          "infer": 12.188,
+          "nms": 0.169,
+          "fusion": 0.006,
+          "total": 13.296
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "legacy_thermal_boxes": [],
+      "rgb_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "thermal_comparison": {
+        "new": 0,
+        "reference": 0,
+        "matched": 0,
+        "max_box_error_px": null,
+        "max_conf_error": null,
+        "within_tolerance": true
+      },
+      "warm_pixels_300_318K": 48
+    }
+  ],
+  "pilot": [
+    {
+      "episode": "episode_019",
+      "sample_id": "c85c263a02a14296ad822456ab13192d",
+      "expert_action": "EXPLORE",
+      "offset_ns": {
+        "rgb": 0,
+        "thermal": -100000000,
+        "depth": 0
+      },
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 49600000000,
+        "sensor_stamps_ns": {
+          "rgb": 49600000000,
+          "thermal": 49500000000,
+          "depth": 49600000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "stamp_mismatch",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {
+          "thermal": "|stamp-thermal - stamp_ns| = 100000000 ns > 0 ns"
+        },
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.571,
+          "infer": 11.679,
+          "nms": 0.133,
+          "fusion": 0.006,
+          "total": 12.659
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      }
+    },
+    {
+      "episode": "episode_019",
+      "sample_id": "ec2f669e532e4fb292516a68d6438c4c",
+      "expert_action": "EXPLORE",
+      "offset_ns": {
+        "rgb": 0,
+        "thermal": -100000000,
+        "depth": 0
+      },
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 77000000000,
+        "sensor_stamps_ns": {
+          "rgb": 77000000000,
+          "thermal": 76900000000,
+          "depth": 77000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "stamp_mismatch",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {
+          "thermal": "|stamp-thermal - stamp_ns| = 100000000 ns > 0 ns"
+        },
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.588,
+          "infer": 12.667,
+          "nms": 0.149,
+          "fusion": 0.006,
+          "total": 13.694
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      }
+    },
+    {
+      "episode": "episode_020",
+      "sample_id": "67a0a629be644975a256b4a7f74c6968",
+      "expert_action": "VERIFY",
+      "offset_ns": {
+        "rgb": 0,
+        "thermal": 0,
+        "depth": 0
+      },
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 105200000000,
+        "sensor_stamps_ns": {
+          "rgb": 105200000000,
+          "thermal": 105200000000,
+          "depth": 105200000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.691,
+          "infer": 12.221,
+          "nms": 3.116,
+          "fusion": 0.331,
+          "total": 16.718
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "candidate_id": "ground_105200000000_00",
+            "status": "RGB_THERMAL_CANDIDATE",
+            "priority": 1,
+            "bbox_xyxy": [
+              74.41,
+              109.45,
+              233.28,
+              142.34
+            ],
+            "confidence": 0.8947,
+            "rgb_support": true,
+            "thermal_candidate": null,
+            "thermal_support": true,
+            "thermal_band_fraction": 0.5294,
+            "valid_depth_fraction": 0.9631,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_v4",
+              "depth_median_m": 2.0681,
+              "depth_front_m": 2.0328
+            },
+            "reasons": []
+          }
+        ],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      }
+    },
+    {
+      "episode": "episode_023",
+      "sample_id": "8aa07c1ff8094b5e9f3fec8081c34667",
+      "expert_action": "EXPLORE",
+      "offset_ns": {
+        "rgb": 0,
+        "thermal": 0,
+        "depth": 0
+      },
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 14800000000,
+        "sensor_stamps_ns": {
+          "rgb": 14800000000,
+          "thermal": 14800000000,
+          "depth": 14800000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.548,
+          "infer": 12.087,
+          "nms": 0.157,
+          "fusion": 0.006,
+          "total": 13.13
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      }
+    },
+    {
+      "episode": "episode_024",
+      "sample_id": "da9a1711d77b484e87ac0cd0b31664ab",
+      "expert_action": "EXPLORE",
+      "offset_ns": {
+        "rgb": 0,
+        "thermal": 0,
+        "depth": 0
+      },
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "ground",
+        "stamp_ns": 266000000000,
+        "sensor_stamps_ns": {
+          "rgb": 266000000000,
+          "thermal": 266000000000,
+          "depth": 266000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          240,
+          320
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "v4_kara_320",
+          "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.5,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 0.736,
+          "infer": 11.465,
+          "nms": 0.13,
+          "fusion": 0.007,
+          "total": 12.648
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      }
+    }
+  ],
+  "aerial_model": {
+    "aerial": {
+      "name": "hava_yolo11n_640",
+      "path": "/home/esra/fusion_v3_dev/runtime_shadow/ARZU_PERCEPTION_RUNTIME_V1/models/hava_yolo11n_640.onnx",
+      "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_ms": 22.67,
+      "warmup_ms": 166.34
+    }
+  },
+  "aerial": [
+    {
+      "stamp_ns": 3293000000000,
+      "triplet_sha256": "32989092dd75558158f9a4e37165b11686054e547802207e4a6650db4c46397d",
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "aerial",
+        "stamp_ns": 3293000000000,
+        "sensor_stamps_ns": {
+          "rgb": 3293000000000,
+          "thermal": 3293000000000,
+          "depth": 3293000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          640,
+          640
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "hava_yolo11n_640",
+          "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.1,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 7.294,
+          "infer": 47.316,
+          "nms": 0.325,
+          "fusion": 19.282,
+          "total": 76.624
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "candidate_id": "aerial_3293000000000_00",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              103.17,
+              472.03,
+              138.69,
+              487.06
+            ],
+            "confidence": 0.9445,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                103.0,
+                472.0,
+                138.0,
+                487.0
+              ],
+              "thermal_centroid_uv": [
+                119.1,
+                479.6
+              ],
+              "thermal_pixels": 250,
+              "center_distance_px": 1.87
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3293000000000_01",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              503.08,
+              135.26,
+              526.09,
+              150.29
+            ],
+            "confidence": 0.9386,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                503.0,
+                135.0,
+                526.0,
+                150.0
+              ],
+              "thermal_centroid_uv": [
+                514.2,
+                142.1
+              ],
+              "thermal_pixels": 182,
+              "center_distance_px": 0.81
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3293000000000_02",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              488.22,
+              531.98,
+              511.95,
+              545.17
+            ],
+            "confidence": 0.9269,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                488.0,
+                532.0,
+                512.0,
+                545.0
+              ],
+              "thermal_centroid_uv": [
+                502.5,
+                536.3
+              ],
+              "thermal_pixels": 40,
+              "center_distance_px": 3.34
+            },
+            "reasons": []
+          }
+        ],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "rgb_comparison": {
+        "new": 3,
+        "reference": 3,
+        "matched": 3,
+        "max_box_error_px": 0.0,
+        "max_conf_error": 0.0,
+        "within_tolerance": true
+      },
+      "reference_pairs": 3,
+      "runtime_pairs": 3,
+      "pair_association_agrees": true,
+      "pair_details": [
+        {
+          "reference_id": "A01",
+          "runtime_id": "aerial_3293000000000_00",
+          "rgb_iou": 0.9996754744651687,
+          "thermal_bbox_iou": 0.9066666666666666,
+          "runtime_thermal_pixels": 250,
+          "reference_warm_pixels": 250,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A02",
+          "runtime_id": "aerial_3293000000000_01",
+          "rgb_iou": 0.999644214897893,
+          "thermal_bbox_iou": 0.8927536231884058,
+          "runtime_thermal_pixels": 182,
+          "reference_warm_pixels": 182,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A03",
+          "runtime_id": "aerial_3293000000000_02",
+          "rgb_iou": 0.999201806045044,
+          "thermal_bbox_iou": 0.92,
+          "runtime_thermal_pixels": 40,
+          "reference_warm_pixels": 42,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        }
+      ]
+    },
+    {
+      "stamp_ns": 3294000000000,
+      "triplet_sha256": "32989092dd75558158f9a4e37165b11686054e547802207e4a6650db4c46397d",
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "aerial",
+        "stamp_ns": 3294000000000,
+        "sensor_stamps_ns": {
+          "rgb": 3294000000000,
+          "thermal": 3294000000000,
+          "depth": 3294000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          640,
+          640
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "hava_yolo11n_640",
+          "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.1,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 3.142,
+          "infer": 47.469,
+          "nms": 0.254,
+          "fusion": 17.173,
+          "total": 69.564
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "candidate_id": "aerial_3294000000000_00",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              103.17,
+              472.03,
+              138.69,
+              487.06
+            ],
+            "confidence": 0.9445,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                103.0,
+                472.0,
+                138.0,
+                487.0
+              ],
+              "thermal_centroid_uv": [
+                119.1,
+                479.6
+              ],
+              "thermal_pixels": 250,
+              "center_distance_px": 1.87
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3294000000000_01",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              503.08,
+              135.26,
+              526.09,
+              150.29
+            ],
+            "confidence": 0.9386,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                503.0,
+                135.0,
+                526.0,
+                150.0
+              ],
+              "thermal_centroid_uv": [
+                514.2,
+                142.1
+              ],
+              "thermal_pixels": 182,
+              "center_distance_px": 0.81
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3294000000000_02",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              488.22,
+              531.98,
+              511.95,
+              545.17
+            ],
+            "confidence": 0.9269,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                488.0,
+                532.0,
+                512.0,
+                545.0
+              ],
+              "thermal_centroid_uv": [
+                502.5,
+                536.3
+              ],
+              "thermal_pixels": 40,
+              "center_distance_px": 3.34
+            },
+            "reasons": []
+          }
+        ],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "rgb_comparison": {
+        "new": 3,
+        "reference": 3,
+        "matched": 3,
+        "max_box_error_px": 0.0,
+        "max_conf_error": 0.0,
+        "within_tolerance": true
+      },
+      "reference_pairs": 3,
+      "runtime_pairs": 3,
+      "pair_association_agrees": true,
+      "pair_details": [
+        {
+          "reference_id": "A01",
+          "runtime_id": "aerial_3294000000000_00",
+          "rgb_iou": 0.9996754744651687,
+          "thermal_bbox_iou": 0.9066666666666666,
+          "runtime_thermal_pixels": 250,
+          "reference_warm_pixels": 250,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A02",
+          "runtime_id": "aerial_3294000000000_01",
+          "rgb_iou": 0.999644214897893,
+          "thermal_bbox_iou": 0.8927536231884058,
+          "runtime_thermal_pixels": 182,
+          "reference_warm_pixels": 182,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A03",
+          "runtime_id": "aerial_3294000000000_02",
+          "rgb_iou": 0.999201806045044,
+          "thermal_bbox_iou": 0.92,
+          "runtime_thermal_pixels": 40,
+          "reference_warm_pixels": 42,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        }
+      ]
+    },
+    {
+      "stamp_ns": 3295000000000,
+      "triplet_sha256": "32989092dd75558158f9a4e37165b11686054e547802207e4a6650db4c46397d",
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "aerial",
+        "stamp_ns": 3295000000000,
+        "sensor_stamps_ns": {
+          "rgb": 3295000000000,
+          "thermal": 3295000000000,
+          "depth": 3295000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          640,
+          640
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "hava_yolo11n_640",
+          "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.1,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 2.474,
+          "infer": 47.916,
+          "nms": 0.288,
+          "fusion": 17.622,
+          "total": 69.91
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "candidate_id": "aerial_3295000000000_00",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              103.17,
+              472.03,
+              138.69,
+              487.06
+            ],
+            "confidence": 0.9445,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                103.0,
+                472.0,
+                138.0,
+                487.0
+              ],
+              "thermal_centroid_uv": [
+                119.1,
+                479.6
+              ],
+              "thermal_pixels": 250,
+              "center_distance_px": 1.87
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3295000000000_01",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              503.08,
+              135.26,
+              526.09,
+              150.29
+            ],
+            "confidence": 0.9386,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                503.0,
+                135.0,
+                526.0,
+                150.0
+              ],
+              "thermal_centroid_uv": [
+                514.2,
+                142.1
+              ],
+              "thermal_pixels": 182,
+              "center_distance_px": 0.81
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3295000000000_02",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              488.22,
+              531.98,
+              511.95,
+              545.17
+            ],
+            "confidence": 0.9269,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                488.0,
+                532.0,
+                512.0,
+                545.0
+              ],
+              "thermal_centroid_uv": [
+                502.5,
+                536.3
+              ],
+              "thermal_pixels": 40,
+              "center_distance_px": 3.34
+            },
+            "reasons": []
+          }
+        ],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "rgb_comparison": {
+        "new": 3,
+        "reference": 3,
+        "matched": 3,
+        "max_box_error_px": 0.0,
+        "max_conf_error": 0.0,
+        "within_tolerance": true
+      },
+      "reference_pairs": 3,
+      "runtime_pairs": 3,
+      "pair_association_agrees": true,
+      "pair_details": [
+        {
+          "reference_id": "A01",
+          "runtime_id": "aerial_3295000000000_00",
+          "rgb_iou": 0.9996754744651687,
+          "thermal_bbox_iou": 0.9066666666666666,
+          "runtime_thermal_pixels": 250,
+          "reference_warm_pixels": 250,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A02",
+          "runtime_id": "aerial_3295000000000_01",
+          "rgb_iou": 0.999644214897893,
+          "thermal_bbox_iou": 0.8927536231884058,
+          "runtime_thermal_pixels": 182,
+          "reference_warm_pixels": 182,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A03",
+          "runtime_id": "aerial_3295000000000_02",
+          "rgb_iou": 0.999201806045044,
+          "thermal_bbox_iou": 0.92,
+          "runtime_thermal_pixels": 40,
+          "reference_warm_pixels": 42,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        }
+      ]
+    },
+    {
+      "stamp_ns": 3296000000000,
+      "triplet_sha256": "32989092dd75558158f9a4e37165b11686054e547802207e4a6650db4c46397d",
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "aerial",
+        "stamp_ns": 3296000000000,
+        "sensor_stamps_ns": {
+          "rgb": 3296000000000,
+          "thermal": 3296000000000,
+          "depth": 3296000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          640,
+          640
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "hava_yolo11n_640",
+          "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.1,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 3.096,
+          "infer": 46.169,
+          "nms": 0.258,
+          "fusion": 17.581,
+          "total": 68.826
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "candidate_id": "aerial_3296000000000_00",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              103.17,
+              472.03,
+              138.69,
+              487.06
+            ],
+            "confidence": 0.9445,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                103.0,
+                472.0,
+                138.0,
+                487.0
+              ],
+              "thermal_centroid_uv": [
+                119.1,
+                479.6
+              ],
+              "thermal_pixels": 250,
+              "center_distance_px": 1.87
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3296000000000_01",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              503.08,
+              135.26,
+              526.09,
+              150.29
+            ],
+            "confidence": 0.9386,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                503.0,
+                135.0,
+                526.0,
+                150.0
+              ],
+              "thermal_centroid_uv": [
+                514.2,
+                142.1
+              ],
+              "thermal_pixels": 182,
+              "center_distance_px": 0.81
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3296000000000_02",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              488.22,
+              531.98,
+              511.95,
+              545.17
+            ],
+            "confidence": 0.9269,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                488.0,
+                532.0,
+                512.0,
+                545.0
+              ],
+              "thermal_centroid_uv": [
+                502.5,
+                536.3
+              ],
+              "thermal_pixels": 40,
+              "center_distance_px": 3.34
+            },
+            "reasons": []
+          }
+        ],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "rgb_comparison": {
+        "new": 3,
+        "reference": 3,
+        "matched": 3,
+        "max_box_error_px": 0.0,
+        "max_conf_error": 0.0,
+        "within_tolerance": true
+      },
+      "reference_pairs": 3,
+      "runtime_pairs": 3,
+      "pair_association_agrees": true,
+      "pair_details": [
+        {
+          "reference_id": "A01",
+          "runtime_id": "aerial_3296000000000_00",
+          "rgb_iou": 0.9996754744651687,
+          "thermal_bbox_iou": 0.9066666666666666,
+          "runtime_thermal_pixels": 250,
+          "reference_warm_pixels": 250,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A02",
+          "runtime_id": "aerial_3296000000000_01",
+          "rgb_iou": 0.999644214897893,
+          "thermal_bbox_iou": 0.8927536231884058,
+          "runtime_thermal_pixels": 182,
+          "reference_warm_pixels": 182,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A03",
+          "runtime_id": "aerial_3296000000000_02",
+          "rgb_iou": 0.999201806045044,
+          "thermal_bbox_iou": 0.92,
+          "runtime_thermal_pixels": 40,
+          "reference_warm_pixels": 42,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        }
+      ]
+    },
+    {
+      "stamp_ns": 3297000000000,
+      "triplet_sha256": "32989092dd75558158f9a4e37165b11686054e547802207e4a6650db4c46397d",
+      "runtime": {
+        "schema_version": "rescue_perception_runtime_v1",
+        "source": "aerial",
+        "stamp_ns": 3297000000000,
+        "sensor_stamps_ns": {
+          "rgb": 3297000000000,
+          "thermal": 3297000000000,
+          "depth": 3297000000000
+        },
+        "max_sensor_skew_ns": 0,
+        "image_hw": [
+          640,
+          640
+        ],
+        "sensor_status": {
+          "rgb": "ok",
+          "thermal": "ok",
+          "depth": "ok"
+        },
+        "sensor_status_reason": {},
+        "model": {
+          "name": "hava_yolo11n_640",
+          "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+          "provider": "CPUExecutionProvider"
+        },
+        "thresholds": {
+          "conf": 0.1,
+          "nms_iou": 0.3
+        },
+        "latency_ms": {
+          "pre": 2.314,
+          "infer": 45.624,
+          "nms": 0.235,
+          "fusion": 17.06,
+          "total": 66.817
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "candidate_id": "aerial_3297000000000_00",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              103.17,
+              472.03,
+              138.69,
+              487.06
+            ],
+            "confidence": 0.9445,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                103.0,
+                472.0,
+                138.0,
+                487.0
+              ],
+              "thermal_centroid_uv": [
+                119.1,
+                479.6
+              ],
+              "thermal_pixels": 250,
+              "center_distance_px": 1.87
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3297000000000_01",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              503.08,
+              135.26,
+              526.09,
+              150.29
+            ],
+            "confidence": 0.9386,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                503.0,
+                135.0,
+                526.0,
+                150.0
+              ],
+              "thermal_centroid_uv": [
+                514.2,
+                142.1
+              ],
+              "thermal_pixels": 182,
+              "center_distance_px": 0.81
+            },
+            "reasons": []
+          },
+          {
+            "candidate_id": "aerial_3297000000000_02",
+            "status": "RGB_THERMAL_MATCHED",
+            "priority": 1,
+            "bbox_xyxy": [
+              488.22,
+              531.98,
+              511.95,
+              545.17
+            ],
+            "confidence": 0.9269,
+            "rgb_support": true,
+            "thermal_candidate": true,
+            "thermal_support": true,
+            "thermal_band_fraction": 1.0,
+            "valid_depth_fraction": 1.0,
+            "depth_valid": true,
+            "localization_ready": true,
+            "position_world_m": null,
+            "position_map_m": null,
+            "evidence": {
+              "bbox_from": "rgb_hava_640",
+              "thermal_bbox_xyxy": [
+                488.0,
+                532.0,
+                512.0,
+                545.0
+              ],
+              "thermal_centroid_uv": [
+                502.5,
+                536.3
+              ],
+              "thermal_pixels": 40,
+              "center_distance_px": 3.34
+            },
+            "reasons": []
+          }
+        ],
+        "calibration_received": false,
+        "registration_validated": false,
+        "motion_authorized": false
+      },
+      "rgb_comparison": {
+        "new": 3,
+        "reference": 3,
+        "matched": 3,
+        "max_box_error_px": 0.0,
+        "max_conf_error": 0.0,
+        "within_tolerance": true
+      },
+      "reference_pairs": 3,
+      "runtime_pairs": 3,
+      "pair_association_agrees": true,
+      "pair_details": [
+        {
+          "reference_id": "A01",
+          "runtime_id": "aerial_3297000000000_00",
+          "rgb_iou": 0.9996754744651687,
+          "thermal_bbox_iou": 0.9066666666666666,
+          "runtime_thermal_pixels": 250,
+          "reference_warm_pixels": 250,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A02",
+          "runtime_id": "aerial_3297000000000_01",
+          "rgb_iou": 0.999644214897893,
+          "thermal_bbox_iou": 0.8927536231884058,
+          "runtime_thermal_pixels": 182,
+          "reference_warm_pixels": 182,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        },
+        {
+          "reference_id": "A03",
+          "runtime_id": "aerial_3297000000000_02",
+          "rgb_iou": 0.999201806045044,
+          "thermal_bbox_iou": 0.92,
+          "runtime_thermal_pixels": 40,
+          "reference_warm_pixels": 42,
+          "runtime_thermal_support": true,
+          "runtime_depth_valid": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "ground_frames": 20,
+    "ground_unique_triplets": 1,
+    "ground_rgb_agreement": 20,
+    "ground_legacy_thermal_agreement": 20,
+    "aerial_frames": 5,
+    "aerial_unique_triplets": 1,
+    "aerial_rgb_agreement": 5,
+    "aerial_pair_agreement": 5,
+    "aerial_pairs": 15,
+    "pilot_frames": 5,
+    "pilot_thermal_stamp_mismatch": 2,
+    "ground_default_median_total_ms": 13.122,
+    "aerial_median_total_ms": 69.564
+  }
+}

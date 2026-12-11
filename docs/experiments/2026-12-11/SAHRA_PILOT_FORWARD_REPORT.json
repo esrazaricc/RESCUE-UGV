@@ -1,0 +1,66 @@
+{
+  "status": "SAHRA_PILOT_FORWARD_PASS",
+  "samples": 5,
+  "class_counts": {
+    "EXPLORE": 4,
+    "VERIFY": 1
+  },
+  "rows": [
+    {
+      "episode": "episode_019",
+      "label": "EXPLORE",
+      "forward_ok": true,
+      "aerial_mask_ok": true,
+      "lidar_present": false,
+      "target_label": -100,
+      "map_pose_masked": true
+    },
+    {
+      "episode": "episode_019",
+      "label": "EXPLORE",
+      "forward_ok": true,
+      "aerial_mask_ok": true,
+      "lidar_present": false,
+      "target_label": -100,
+      "map_pose_masked": true
+    },
+    {
+      "episode": "episode_020",
+      "label": "VERIFY",
+      "forward_ok": true,
+      "aerial_mask_ok": true,
+      "lidar_present": true,
+      "target_label": -100,
+      "map_pose_masked": true
+    },
+    {
+      "episode": "episode_023",
+      "label": "EXPLORE",
+      "forward_ok": true,
+      "aerial_mask_ok": true,
+      "lidar_present": true,
+      "target_label": -100,
+      "map_pose_masked": true
+    },
+    {
+      "episode": "episode_024",
+      "label": "EXPLORE",
+      "forward_ok": true,
+      "aerial_mask_ok": true,
+      "lidar_present": true,
+      "target_label": -100,
+      "map_pose_masked": true
+    }
+  ],
+  "trained": false,
+  "weights_updated": false,
+  "motion_authorized": false,
+  "training_ready": false,
+  "limitations": [
+    "random weights; forward wiring only",
+    "isolated decision snapshots; hidden state reset every row",
+    "no target supervision, map pose or aerial evidence; masked",
+    "LiDAR preserved as metadata only; model has no LiDAR input branch",
+    "no independent validation/test scenes"
+  ]
+}
