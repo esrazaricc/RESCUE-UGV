@@ -1,0 +1,64 @@
+{
+  "motion_authorized": false,
+  "source": "snapshot_07",
+  "profile_results": [
+    {
+      "half_extents": [
+        0.58,
+        0.57
+      ],
+      "near_center": 3.263376115192196,
+      "near_stop": 4.195026305901019
+    },
+    {
+      "half_extents": [
+        0.52,
+        0.5
+      ],
+      "near_center": 3.1993337981624523,
+      "near_stop": 4.195026305901019
+    },
+    {
+      "half_extents": [
+        0.47,
+        0.45
+      ],
+      "near_center": 1.8003152857992373,
+      "near_stop": 1.8294276470453128
+    },
+    {
+      "half_extents": [
+        0.42,
+        0.4
+      ],
+      "near_center": 1.8003152857992373,
+      "near_stop": 1.8294276470453128
+    },
+    {
+      "half_extents": [
+        0.37,
+        0.35
+      ],
+      "near_center": 1.8003152857992373,
+      "near_stop": 1.8294276470453128
+    },
+    {
+      "half_extents": [
+        0.32,
+        0.3
+      ],
+      "near_center": 1.8003152857992373,
+      "near_stop": 1.8294276470453128
+    }
+  ],
+  "old_guide_points": 106,
+  "old_unknown_points": 47,
+  "new_occupied_points": 2,
+  "unknown_to_occupied_points": 2,
+  "limitations": [
+    "diagnostic only",
+    "no live footprint changes",
+    "guide samples not swept footprint, may repeat positions",
+    "registration provisional"
+  ]
+}
