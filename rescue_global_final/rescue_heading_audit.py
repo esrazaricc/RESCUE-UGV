@@ -18,7 +18,7 @@ def kernel(hx,hy,i,step,length=0):
     u=x*c+y*s;v=-x*s+y*c;pad=step/2*(abs(c)+abs(s))
     return (u>=-hx-pad)&(u<=hx+length+pad)&(abs(v)<=hy+pad)
 
-def lattice(free,hx,hy,step,start,yaw,allowed=None,weight=None,return_graph=False):
+def lattice(free,hx,hy,step,start,yaw,allowed=None,weight=None,return_graph=False, *, reverse_penalty=None, require_start_turn=True):
     h,w=free.shape;N=h*w;ids=np.arange(N,dtype=np.int32).reshape(h,w)
     if allowed is None:allowed=np.ones_like(free)
     if weight is None:weight=np.ones(free.shape)
@@ -26,7 +26,7 @@ def lattice(free,hx,hy,step,start,yaw,allowed=None,weight=None,return_graph=Fals
     # Turning requires the whole circumscribed disk to fit; conservative for any angle.
     turn=clearance(free,step)>=math.hypot(hx,hy)
     hd=round(yaw/(math.pi/4))%8
-    if not (0<=start[0]<h and 0<=start[1]<w and turn[start] and valid[hd][start]):return None
+    if not (0<=start[0]<h and 0<=start[1]<w and (turn[start] or not require_start_turn) and valid[hd][start]):return None
     A=[];B=[];C=[]
     for i,(dy,dx) in enumerate(MOVES):
         length=step*math.hypot(dx,dy)
@@ -34,6 +34,11 @@ def lattice(free,hx,hy,step,start,yaw,allowed=None,weight=None,return_graph=Fals
         iy,ix=np.where(valid[i]&swept);jy=iy+dy;jx=ix+dx
         ok=(jy>=0)&(jy<h)&(jx>=0)&(jx<w);iy,ix,jy,jx=[v[ok] for v in (iy,ix,jy,jx)];ok=valid[i,jy,jx];iy,ix,jy,jx=[v[ok] for v in (iy,ix,jy,jx)]
         A.append(ids[iy,ix]+i*N);B.append(ids[jy,jx]+i*N);C.append(length*(weight[iy,ix]+weight[jy,jx])/2)
+        if reverse_penalty is not None:
+            reverse_cost = C[-1] * reverse_penalty
+            A.append(ids[jy, jx] + i * N)
+            B.append(ids[iy, ix] + i * N)
+            C.append(reverse_cost)
         for j in ((i+1)%8,(i-1)%8):
             iy,ix=np.where(valid[i]&valid[j]&turn);a=ids[iy,ix];A.append(a+i*N);B.append(a+j*N);C.append(.20*weight[iy,ix])
     G=coo_matrix((np.concatenate(C),(np.concatenate(A),np.concatenate(B))),shape=(8*N,8*N)).tocsr()
