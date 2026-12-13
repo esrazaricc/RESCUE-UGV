@@ -1,0 +1,550 @@
+{
+  "mission": {
+    "status": "NO_PHYSICAL_PROGRESS",
+    "arrived_count": 0,
+    "segments": [
+      {
+        "status": "TF_SHIFT_ROTATION_REPLAN",
+        "arrived_count": 0,
+        "semantic_confirmed": false,
+        "snapshot": "/home/esra/fusion_v3_dev/persistent_mission_runs/20261213_062407/snapshot_06",
+        "error": null,
+        "final_idle_verified": true,
+        "start_pose": [
+          7.817318280256046,
+          -4.731718168765971,
+          -1.8352634812679975
+        ],
+        "start_odom_pose": [
+          7.192335409219826,
+          -5.1422162068701835,
+          -1.878888481267997
+        ],
+        "start_world_xy": [
+          -5.031056559556643,
+          -5.952755110735157
+        ],
+        "target_id": "A03",
+        "ordinary_candidate_counts": {
+          "A03": 5,
+          "A01": 5,
+          "A02": 5
+        },
+        "deferred_world_xy": [
+          [
+            -8.567272672184213,
+            10.728456263686159
+          ]
+        ],
+        "target_world_xy": [
+          -11.64926270027677,
+          -9.777379784413933
+        ],
+        "goal": {
+          "x": 3.7586322974306046,
+          "y": -3.0100084244265197,
+          "yaw": 2.7432283185120894,
+          "guide_progress_m": 4.574701294725885,
+          "guide_deviation_m": 0.6029955345777223,
+          "known_path_length_m": 4.809015762286763,
+          "score": 2.647357861227426,
+          "strict_known_route": true,
+          "max_route_length_m": 6.0,
+          "clearance_threshold_m": 1.0,
+          "backtrack": false,
+          "original_staging_yaw": 1.6551458032124138
+        },
+        "hypothesis_length_m": 47.888577156994884,
+        "route_safety": {
+          "reason": "ROTA_ACIKLIK_UYGUN",
+          "minimum_clearance_m": 1.129,
+          "known_footprint_verified": true,
+          "unknown_footprint_samples": 0,
+          "first_unknown_footprint": null,
+          "known_radius_m": 0.833,
+          "checked_points": 281,
+          "escape_used": false,
+          "escape_samples": 0,
+          "start_clearance_m": 1.4401820141042099,
+          "escape_completed": false,
+          "route_length_m": 4.474,
+          "terminal_regions": [
+            {
+              "point_xy": [
+                3.7586322974306046,
+                -3.0100084244265197
+              ],
+              "radius_m": 0.25,
+              "cell_xy": [
+                74,
+                137
+              ],
+              "reasons": [],
+              "cell_value": 0,
+              "known_clearance_lower_m": 1.5633079610677465,
+              "obstacle_clearance_lower_m": 1.5633079610677465,
+              "known_region_lower_m": 1.3133079610677465,
+              "obstacle_region_lower_m": 1.3133079610677465,
+              "required_known_m": 0.8332035411094441,
+              "required_route_obstacle_m": 1.0,
+              "required_stop_obstacle_m": 1.3,
+              "nearest_target_m": 6.123715301159878,
+              "required_target_m": 1.8,
+              "verified": true
+            },
+            {
+              "point_xy": [
+                3.7586322974306046,
+                -3.0100084244265197
+              ],
+              "radius_m": 0.25,
+              "cell_xy": [
+                74,
+                137
+              ],
+              "reasons": [],
+              "cell_value": 0,
+              "known_clearance_lower_m": 1.5633079610677465,
+              "obstacle_clearance_lower_m": 1.5633079610677465,
+              "known_region_lower_m": 1.3133079610677465,
+              "obstacle_region_lower_m": 1.3133079610677465,
+              "required_known_m": 0.8332035411094441,
+              "required_route_obstacle_m": 1.0,
+              "required_stop_obstacle_m": 1.3,
+              "nearest_target_m": 6.123715301159878,
+              "required_target_m": 1.8,
+              "verified": true
+            }
+          ]
+        },
+        "epoch_visited_before": [
+          [
+            -12.787154231106992,
+            2.9489852219148833
+          ],
+          [
+            -12.851129709005797,
+            2.3958363851556888
+          ],
+          [
+            -11.037750471853329,
+            -1.325042855869433
+          ],
+          [
+            -9.680546049776485,
+            -3.8328807569273726
+          ],
+          [
+            -7.316390640502267,
+            -4.971044744805797
+          ],
+          [
+            -4.983022602359282,
+            -5.955199484724776
+          ]
+        ],
+        "target_switches": 1,
+        "guard": {
+          "deviation_m": 0.03999999999343373,
+          "local_shift_m": 0.1624083727233651,
+          "causes": [
+            "TF_SHIFT"
+          ],
+          "remaining_map_verified": true,
+          "remaining_standoff_verified": true
+        },
+        "action_status": 5,
+        "action_error_code": 0,
+        "action_error_msg": "",
+        "final_pose": [
+          7.797318280260619,
+          -4.731718168783326,
+          -2.678963480728951
+        ],
+        "final_odom_pose": [
+          7.192335409224338,
+          -5.142216206888629,
+          -2.7714484807289503
+        ],
+        "final_world_xy": [
+          -5.051056439312404,
+          -5.952685759656089
+        ],
+        "odometry_travel_m": 5.0350208119739224e-11,
+        "net_motion_m": 0.01999999999542723,
+        "estimated_target_range_m": 7.6265726407900765,
+        "final_stop_diagnostic": {
+          "point_xy": [
+            7.797318280260619,
+            -4.731718168783326
+          ],
+          "radius_m": 0.0,
+          "cell_xy": [
+            124,
+            115
+          ],
+          "reasons": [],
+          "cell_value": 0,
+          "known_clearance_lower_m": 1.377086269179439,
+          "obstacle_clearance_lower_m": 1.377086269179439,
+          "known_region_lower_m": 1.377086269179439,
+          "obstacle_region_lower_m": 1.377086269179439,
+          "required_known_m": 0.8332035411094441,
+          "required_route_obstacle_m": 1.0,
+          "required_stop_obstacle_m": 1.3,
+          "nearest_target_m": 7.6265726407900765,
+          "required_target_m": 1.8,
+          "verified": true,
+          "map_guard_verified": true,
+          "path_deviation_m": 0.0016282024536234238
+        },
+        "final_stop_zone_verified": true,
+        "final_path_deviation_m": 0.0016282024536234238,
+        "endpoint_error_m": 4.390360909050737,
+        "endpoint_yaw_error_rad": 0.8609935079385463,
+        "net_odom_motion_m": 1.8989500210796774e-11,
+        "cancel_reason": "LOCAL_ROUTE_REPLAN",
+        "rotation_replans": 3
+      },
+      {
+        "status": "NO_PHYSICAL_PROGRESS",
+        "arrived_count": 0,
+        "semantic_confirmed": false,
+        "snapshot": "/home/esra/fusion_v3_dev/persistent_mission_runs/20261213_062407/snapshot_07",
+        "error": null,
+        "final_idle_verified": true,
+        "start_pose": [
+          7.797318280260619,
+          -4.731718168783326,
+          -2.678963480728951
+        ],
+        "start_odom_pose": [
+          7.192335409224338,
+          -5.142216206888629,
+          -2.7714484807289503
+        ],
+        "start_world_xy": [
+          -5.051611461684527,
+          -5.955996016300471
+        ],
+        "target_id": "A03",
+        "ordinary_candidate_counts": {
+          "A03": 0,
+          "A01": 5,
+          "A02": 0
+        },
+        "deferred_world_xy": [
+          [
+            -8.567272672184213,
+            10.728456263686159
+          ]
+        ],
+        "target_world_xy": [
+          -11.64926270027677,
+          -9.777379784413933
+        ],
+        "goal": {
+          "x": 3.2786323081594406,
+          "y": -4.610008388663733,
+          "yaw": -2.5233350673786354,
+          "score": -2.222759027623979,
+          "global_cost_gain": -1.3609754647055183,
+          "remaining_hypothesis_cost": 72.40797108092849,
+          "unknown_fraction_proxy": 0.08112264513648508,
+          "known_path_length_m": 4.745096573857603,
+          "obstacle_clearance_m": 1.5534003665837202,
+          "selection_mode": "FRONTIER_DETOUR",
+          "strict_known_route": true,
+          "max_route_length_m": 6.0,
+          "clearance_threshold_m": 1.0,
+          "backtrack": false,
+          "original_staging_yaw": 2.356194490192345
+        },
+        "hypothesis_length_m": 43.257021612776626,
+        "route_safety": {
+          "reason": "ROTA_ACIKLIK_UYGUN",
+          "minimum_clearance_m": 1.111,
+          "known_footprint_verified": true,
+          "unknown_footprint_samples": 0,
+          "first_unknown_footprint": null,
+          "known_radius_m": 0.833,
+          "checked_points": 295,
+          "escape_used": false,
+          "escape_samples": 0,
+          "start_clearance_m": 1.3749490219319687,
+          "escape_completed": false,
+          "route_length_m": 4.768,
+          "terminal_regions": [
+            {
+              "point_xy": [
+                3.2786323081594406,
+                -4.610008388663733
+              ],
+              "radius_m": 0.25,
+              "cell_xy": [
+                68,
+                117
+              ],
+              "reasons": [],
+              "cell_value": 0,
+              "known_clearance_lower_m": 1.5534003665837202,
+              "obstacle_clearance_lower_m": 1.5534003665837202,
+              "known_region_lower_m": 1.3034003665837202,
+              "obstacle_region_lower_m": 1.3034003665837202,
+              "required_known_m": 0.8332035411094441,
+              "required_route_obstacle_m": 1.0,
+              "required_stop_obstacle_m": 1.3,
+              "nearest_target_m": 4.471925092641595,
+              "required_target_m": 1.8,
+              "verified": true
+            },
+            {
+              "point_xy": [
+                3.2786323081594406,
+                -4.610008388663733
+              ],
+              "radius_m": 0.25,
+              "cell_xy": [
+                68,
+                117
+              ],
+              "reasons": [],
+              "cell_value": 0,
+              "known_clearance_lower_m": 1.5534003665837202,
+              "obstacle_clearance_lower_m": 1.5534003665837202,
+              "known_region_lower_m": 1.3034003665837202,
+              "obstacle_region_lower_m": 1.3034003665837202,
+              "required_known_m": 0.8332035411094441,
+              "required_route_obstacle_m": 1.0,
+              "required_stop_obstacle_m": 1.3,
+              "nearest_target_m": 4.471925092641595,
+              "required_target_m": 1.8,
+              "verified": true
+            }
+          ]
+        },
+        "epoch_visited_before": [
+          [
+            -12.787154231106992,
+            2.9489852219148833
+          ],
+          [
+            -12.851129709005797,
+            2.3958363851556888
+          ],
+          [
+            -11.037750471853329,
+            -1.325042855869433
+          ],
+          [
+            -9.680546049776485,
+            -3.8328807569273726
+          ],
+          [
+            -7.316390640502267,
+            -4.971044744805797
+          ],
+          [
+            -4.983022602359282,
+            -5.955199484724776
+          ]
+        ],
+        "target_switches": 1,
+        "guard": {
+          "deviation_m": 0.007062191531749951,
+          "local_shift_m": 0.32553237694947695,
+          "causes": [
+            "TF_SHIFT"
+          ],
+          "remaining_map_verified": true,
+          "remaining_standoff_verified": true
+        },
+        "action_status": 5,
+        "action_error_code": 0,
+        "action_error_msg": "",
+        "final_pose": [
+          7.691322003783188,
+          -4.704126221932843,
+          2.874218060476803
+        ],
+        "final_odom_pose": [
+          7.057091957265443,
+          -5.118485017432939,
+          2.8515330604768048
+        ],
+        "final_world_xy": [
+          -5.157509611734766,
+          -5.928029822887409
+        ],
+        "odometry_travel_m": 0.10407986335620267,
+        "net_motion_m": 0.10952865450684465,
+        "estimated_target_range_m": 7.547208310951732,
+        "final_stop_diagnostic": {
+          "point_xy": [
+            7.691322003783188,
+            -4.704126221932843
+          ],
+          "radius_m": 0.0,
+          "cell_xy": [
+            123,
+            116
+          ],
+          "reasons": [],
+          "cell_value": 0,
+          "known_clearance_lower_m": 1.3995758063442056,
+          "obstacle_clearance_lower_m": 1.3995758063442056,
+          "known_region_lower_m": 1.3995758063442056,
+          "obstacle_region_lower_m": 1.3995758063442056,
+          "required_known_m": 0.8332035411094441,
+          "required_route_obstacle_m": 1.0,
+          "required_stop_obstacle_m": 1.3,
+          "nearest_target_m": 7.547208310951732,
+          "required_target_m": 1.8,
+          "verified": true,
+          "map_guard_verified": true,
+          "path_deviation_m": 0.0162613985460587
+        },
+        "final_stop_zone_verified": true,
+        "final_path_deviation_m": 0.0162613985460587,
+        "endpoint_error_m": 4.413693296594506,
+        "endpoint_yaw_error_rad": 0.8856321793241481,
+        "net_odom_motion_m": 0.1373097252591376,
+        "cancel_reason": "LOCAL_ROUTE_REPLAN"
+      }
+    ],
+    "architecture": "persistent_runtime_A6",
+    "resumed_from": "/home/esra/fusion_v3_dev/persistent_mission_runs/20261213_061814/MISSION_REPORT.json"
+  },
+  "state": {
+    "anchor_world_xy": [
+      -11.64926270027677,
+      -9.777379784413933
+    ],
+    "visited_world_xy": [
+      [
+        -12.811668992216097,
+        -1.217247791592058
+      ],
+      [
+        -12.784963304093296,
+        2.0927733978041965
+      ],
+      [
+        -12.809491529489492,
+        2.4441541838648453
+      ],
+      [
+        -12.782340958108374,
+        2.8931421356943154
+      ],
+      [
+        -12.851129709005797,
+        2.3958363851556888
+      ],
+      [
+        -11.037750471853329,
+        -1.325042855869433
+      ],
+      [
+        -9.680546049776485,
+        -3.8328807569273726
+      ],
+      [
+        -7.316390640502267,
+        -4.971044744805797
+      ],
+      [
+        -4.983022602359282,
+        -5.955199484724776
+      ]
+    ],
+    "deferred_world_xy": [
+      [
+        -8.567272672184213,
+        10.728456263686159
+      ]
+    ],
+    "rotation_replans": 3,
+    "resume_guard": {
+      "pose": [
+        7.797318280260619,
+        -4.731718168783326,
+        -2.678963480728951
+      ],
+      "odom": [
+        7.192335409224338,
+        -5.142216206888629,
+        -2.7714484807289503
+      ],
+      "clock_ns": 1768939000000
+    },
+    "epoch_target_world_xy": [
+      -11.64926270027677,
+      -9.777379784413933
+    ],
+    "epoch_visited_world_xy": [
+      [
+        -12.787154231106992,
+        2.9489852219148833
+      ],
+      [
+        -12.851129709005797,
+        2.3958363851556888
+      ],
+      [
+        -11.037750471853329,
+        -1.325042855869433
+      ],
+      [
+        -9.680546049776485,
+        -3.8328807569273726
+      ],
+      [
+        -7.316390640502267,
+        -4.971044744805797
+      ],
+      [
+        -4.983022602359282,
+        -5.955199484724776
+      ]
+    ],
+    "target_switches": 1,
+    "migration": "CROSS_TARGET_TRANSIT_REPLAN"
+  },
+  "meta": {
+    "frame_id": "map",
+    "stamp_ns": 1778200000000,
+    "receipt_clock_ns": 1780639000000,
+    "tf_stamp_ns": 1780600000000,
+    "map_chassis_xyz": [
+      7.797318280260619,
+      -4.731718168783326,
+      0.0
+    ],
+    "map_chassis_quat": [
+      0.0,
+      0.0,
+      0.9733658576182385,
+      -0.22925729480893567
+    ],
+    "width": 236,
+    "height": 374,
+    "resolution_m": 0.07999999821186066,
+    "origin_xyz": [
+      -2.2013675693530144,
+      -14.01000817855736,
+      0.0
+    ],
+    "origin_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "free_cells": 38617,
+    "occupied_cells": 2025,
+    "unknown_cells": 47622,
+    "registration_validated": false,
+    "motion_authorized": false
+  }
+}

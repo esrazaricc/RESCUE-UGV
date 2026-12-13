@@ -1,0 +1,155 @@
+{
+  "status": "PREFIX_NOT_REACHED",
+  "segments": [
+    {
+      "status": "PREFIX_REACHED",
+      "arrived_count": 0,
+      "semantic_confirmed": false,
+      "snapshot": "/home/esra/fusion_v3_dev/global_new_session_20261213_053227",
+      "error": null,
+      "final_idle_verified": true,
+      "start_pose": [
+        4.1339015829701284e-17,
+        2.3478246782842967e-33,
+        8.320263637855941e-17
+      ],
+      "start_world_xy": [
+        -12.811668992216097,
+        -1.217247791592058
+      ],
+      "ordinary_candidate_counts": {
+        "A01": 5,
+        "A03": 5,
+        "A02": 5
+      },
+      "target_id": "A01",
+      "target_world_xy": [
+        -8.567272672184213,
+        10.728456263686159
+      ],
+      "goal": {
+        "x": -0.029194457135644836,
+        "y": 3.42868124911317,
+        "yaw": 1.7405045922648201,
+        "guide_progress_m": 3.4400000000000013,
+        "guide_deviation_m": 0.03131182602601042,
+        "known_path_length_m": 3.4399999231100082,
+        "score": 2.861376359481479,
+        "strict_known_route": true,
+        "max_route_length_m": 6.0,
+        "clearance_threshold_m": 1.0,
+        "backtrack": false,
+        "original_staging_yaw": 1.526002700694419
+      },
+      "hypothesis_length_m": 14.897056274847714,
+      "route_safety": {
+        "reason": "ROTA_ACIKLIK_UYGUN",
+        "minimum_clearance_m": 1.327,
+        "known_footprint_verified": true,
+        "unknown_footprint_samples": 0,
+        "first_unknown_footprint": null,
+        "known_radius_m": 0.833,
+        "checked_points": 174,
+        "escape_used": false,
+        "escape_samples": 0,
+        "start_clearance_m": 1.966862841245018,
+        "escape_completed": false,
+        "route_length_m": 3.447
+      },
+      "action_status": 4,
+      "action_error_code": 0,
+      "action_error_msg": "",
+      "final_pose": [
+        0.0025831489882802983,
+        3.3088178189504367,
+        1.7075072641943458
+      ],
+      "final_odom_pose": [
+        0.053407110060282544,
+        3.2625343390293406,
+        1.669117264194345
+      ],
+      "final_world_xy": [
+        -12.795241208112742,
+        2.0915302546921097
+      ],
+      "odometry_travel_m": 3.2676243127016735,
+      "net_motion_m": 3.3088188272648926,
+      "estimated_target_range_m": 9.61624712794131
+    },
+    {
+      "status": "PREFIX_NOT_REACHED",
+      "arrived_count": 0,
+      "semantic_confirmed": false,
+      "snapshot": "/home/esra/fusion_v3_dev/global_follow_runs/20261213_053246/snapshot_01",
+      "error": null,
+      "final_idle_verified": true,
+      "start_pose": [
+        0.0025831489882802844,
+        3.3088178189504367,
+        1.7075072641943458
+      ],
+      "start_world_xy": [
+        -12.821558875073137,
+        2.1121113724777545
+      ],
+      "target_id": "A01",
+      "ordinary_candidate_counts": {
+        "A01": 5
+      },
+      "target_world_xy": [
+        -8.567272672184213,
+        10.728456263686159
+      ],
+      "goal": {
+        "x": -0.39189781239773325,
+        "y": 4.647374313485624,
+        "yaw": 2.397384473720819,
+        "guide_progress_m": 1.5531370849898463,
+        "guide_deviation_m": 0.3472388883211046,
+        "known_path_length_m": 1.5256853908475112,
+        "score": 0.6298064997205104,
+        "strict_known_route": true,
+        "max_route_length_m": 6.0,
+        "clearance_threshold_m": 1.0,
+        "backtrack": false,
+        "original_staging_yaw": 1.195906358377074
+      },
+      "hypothesis_length_m": 11.59195959492893,
+      "route_safety": {
+        "reason": "ROTA_ACIKLIK_UYGUN",
+        "minimum_clearance_m": 1.189,
+        "known_footprint_verified": true,
+        "unknown_footprint_samples": 0,
+        "first_unknown_footprint": null,
+        "known_radius_m": 0.833,
+        "checked_points": 91,
+        "escape_used": false,
+        "escape_samples": 0,
+        "start_clearance_m": 1.458613558408104,
+        "escape_completed": false,
+        "route_length_m": 1.52
+      },
+      "action_status": 4,
+      "action_error_code": 0,
+      "action_error_msg": "",
+      "final_pose": [
+        -0.27822962077199315,
+        4.504634822029777,
+        2.167097022997941
+      ],
+      "final_odom_pose": [
+        -0.19844575343701007,
+        4.512601555414363,
+        2.1182370229979406
+      ],
+      "final_world_xy": [
+        -13.098253342217138,
+        3.308887996733923
+      ],
+      "odometry_travel_m": 1.2787352404517818,
+      "net_motion_m": 1.2283460898761762,
+      "estimated_target_range_m": 8.69366315773602
+    }
+  ]
+}
