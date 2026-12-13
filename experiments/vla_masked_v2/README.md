@@ -135,3 +135,20 @@ motion_authorized: false
 No model output directly authorizes motion.
 Do not disable Watchdog or Collision Monitor.
 
+## V8 rehearsal learning diagnostic
+
+- Total training records: 143.
+- V8 expert train records: 83.
+- Best candidate accuracy: 10/17.
+- Epoch 5 legacy STOP retention: 37/38.
+- Epoch 5 legacy action agreement: 47/50.
+- Epoch 5 REPORT recall: 2/6.
+- Blank instruction abstention: 10/10.
+- No epoch satisfied the complete retention gate.
+- Initial checkpoint retained.
+- Training selected: false.
+- Held-out test records used: 0.
+- Deployment ready: false.
+- Motion authorized: false.
+
+Script: rescue_vla_v8_rehearsal_v2.py
