@@ -1,0 +1,511 @@
+#!/usr/bin/env python3
+"""Gazebo only: aerial detection, fixed world target, directed safe route stages.
+No direct motor publishing; not a validated VLA mission or certified arrival.
+"""
+import argparse, hashlib, inspect, json, math, os, shutil, subprocess, sys, time, uuid
+from collections import OrderedDict
+from pathlib import Path
+from zipfile import ZipFile
+import io
+
+HOME=Path.home(); ROOT=HOME/'fusion_v3_dev'
+WORK=HOME/'rescue_supervisor_integration_202439'
+RUNTIME=HOME/'arzu_runtime_v5_review/ARZU_PERCEPTION_RUNTIME_V5'
+PY=HOME/'rescue_ugv/.venv_flir/bin/python'
+STATE=HOME/'.rescue_nav_tasks'
+MODS=('rgb','depth','thermal')
+
+def require(ok, reason):
+    if not ok: raise RuntimeError(reason)
+def dump(path,data): path.write_text(json.dumps(data,indent=2,allow_nan=False))
+def stamp(s): return int(s.sec)*10**9+int(s.nanosec)
+def xyz(v): return [v.x,v.y,v.z]
+def quat(v): return [v.x,v.y,v.z,v.w]
+
+def get_map(snapshot):
+    import numpy as np
+    from scipy.spatial.transform import Rotation
+    with ZipFile(snapshot) as z:
+        meta=json.loads(z.read('MAP_REPORT.json'))
+        with np.load(io.BytesIO(z.read('SLAM_MAP.npz')),allow_pickle=False) as a: v={k:a[k].copy() for k in a.files}
+    pose=[*meta['map_chassis_xyz'][:2],float(Rotation.from_quat(meta['map_chassis_quat']).as_euler('xyz')[2])]
+    return v['grid'],float(v['resolution']),v['origin_xyz'][:2],Rotation.from_quat(v['origin_quaternion']).as_matrix()[:2,:2],pose
+
+def patch_live_plan(src):
+    # Keep both original route checks, including final dispatch guard.
+    old = """            first_heading, _ = attempt(reference['yaw'])
+            require(angle(first_heading - reference['yaw']) <= .25, 'REQUESTED_YAW_INCOMPATIBLE_WITH_ROUTE')
+            actual_heading, terminal_yaw = attempt(reference['yaw'])"""
+    new = """            first_heading, _ = attempt(reference['yaw'])
+            if angle(first_heading - reference['yaw']) > .25 and not recovery_plan:
+                report['requested_goal'] = list(report['goal'])
+                reference['yaw'] = float(first_heading)
+                report['goal'] = [*reference['goal'], reference['yaw']]
+                report['exploration_heading_adjusted'] = True
+                print('ROUTE_HEADING_ADJUSTED', report['goal'], flush=True)
+            require(angle(first_heading - reference['yaw']) <= .25, 'REQUESTED_YAW_INCOMPATIBLE_WITH_ROUTE')
+            actual_heading, terminal_yaw = attempt(reference['yaw'])"""
+    require(src.count(old)==1,'HEADING_SOURCE_CHANGED')
+    src=src.replace(old,new)
+    old = "            raise RuntimeError('SENSORS_OR_NAVIGATION_STACK_NOT_IDLE')"
+    new = """            data, received = node.snapshot()
+            report['idle_gate_diagnostic'] = dict(
+                ready=bool(node.ready()), graph_ok=bool(node.graph_ok()), idle=bool(idle()),
+                active_actions=[name for name, ident in active_goals()],
+                sensor_age_s={key: time.monotonic()-value for key,value in received.items()},
+                publishers={topic:[p.node_name for p in node.get_publishers_info_by_topic(topic)]
+                            for topic in ('/clock','/cmd_vel','/rescue_ugv/cmd_vel_request',
+                                          '/rescue_ugv/scan','/model/rescue_ugv/odometry',
+                                          '/model/rescue_ugv/cmd_vel')},
+                request_subscribers=node.count_subscribers('/rescue_ugv/cmd_vel_request'),
+                compute_path_ready=bool(node.plan.server_is_ready()))
+            raise RuntimeError('SENSORS_OR_NAVIGATION_STACK_NOT_IDLE')"""
+    require(src.count(old)==1,'IDLE_SOURCE_CHANGED')
+    src=src.replace(old,new)
+    compile(src,'live_plan_demo_copy.py','exec')
+    return src
+
+
+def verified_exploration_near_miss(report):
+    """A safe stop is not an arrival success; allow fresh exploration only."""
+    stop=report.get('terminal_stop')
+    pose=report.get('final_pose')
+    distance=report.get('endpoint_error_m')
+    yaw=report.get('endpoint_yaw_error_rad')
+    return (
+        report.get('status') in ('STOPPED_ALTERNATIVE_PLANNED','STOPPED_NO_VERIFIED_ALTERNATIVE')
+        and 'victim' in report and report['victim'] is None
+        and report.get('motion_authorized') is True
+        and report.get('action_status') == 4
+        and report.get('action_error_code') == 0
+        and 'interruption' in report and report['interruption'] is None
+        and 'cancel_sent_mono_ns' in report and report['cancel_sent_mono_ns'] is None
+        and report.get('final_idle_verified') is True
+        and isinstance(stop,dict) and stop.get('verified') is True
+        and isinstance(pose,list) and len(pose)==3
+        and all(type(x) in (int,float) and math.isfinite(x) for x in pose)
+        and type(distance) in (int,float) and math.isfinite(distance) and .15 < distance <= .25
+        and type(yaw) in (int,float) and math.isfinite(yaw) and 0 <= yaw <= .25
+        and type(report.get('arrival_clock_ns')) is int and report['arrival_clock_ns'] > 0
+        and isinstance(report.get('stopped_snapshot'),str) and bool(report['stopped_snapshot'])
+    )
+
+
+def make_capture():
+    from rescue_gazebo_demo_v1 import capture
+    # Existing validated capture gates remain unchanged; only allow no frontier so perception can decide.
+    src=inspect.getsource(capture); old="require(options,'NO_VERIFIED_FRONTIER')"
+    require(src.count(old)==1,'CAPTURE_SOURCE_CHANGED'); src=src.replace(old,'pass')
+    # Direct subscription to request stream, rather than relying on discovery alone.
+    changes = [
+        ("msgs, rx, motor, clock_samples, odom_samples = {}, {}, [], [], []",
+         "msgs, rx, motor, clock_samples, odom_samples, request_samples = {}, {}, [], [], [], []"),
+        ("        if measured and key == 'odom':",
+         "        if measured and key == 'request':\n            request_samples.append((now, stationary(msg, 1e-6, 1e-6)))\n        if measured and key == 'odom':"),
+        ("('odom', Odometry, '/model/rescue_ugv/odometry')]:",
+         "('odom', Odometry, '/model/rescue_ugv/odometry'), ('request', Twist, '/rescue_ugv/cmd_vel_request')]:"),
+        ("        while time.monotonic() - t0 < 5:\n            rclpy.spin_once(node, timeout_sec=.05)",
+         """        request_topic = '/rescue_ugv/cmd_vel_request'
+        def graph():
+            return {t: [p.node_name for p in node.get_publishers_info_by_topic(t)]
+                    for t in (topic, request_topic, '/clock')}
+        ready = False
+        last_graph = None
+        while time.monotonic() - t0 < 30:
+            rclpy.spin_once(node, timeout_sec=.05)
+            g = graph()
+            if g != last_graph:
+                print('DISCOVERY_GRAPH', json.dumps(g), flush=True)
+                last_graph = g
+            if (time.monotonic()-t0 >= 5 and
+                g[topic] == ['rescue_safety_watchdog_v2'] and
+                g[request_topic] == ['rescue_nav2_watchdog_bridge'] and
+                len(g['/clock']) == 1 and 'request' in rx and
+                time.monotonic()-rx['request'] <= .75):
+                ready = True
+                break
+        require(ready, 'REQUEST_OR_MOTOR_DISCOVERY_NOT_READY: '+json.dumps(graph()))"""),
+        ("        require([p.node_name for p in node.get_publishers_info_by_topic('/rescue_ugv/cmd_vel_request')] == ['rescue_nav2_watchdog_bridge'], 'REQUEST_GRAPH')",
+         """        request_pub = [p.node_name for p in node.get_publishers_info_by_topic(request_topic)]
+        print('REQUEST_GRAPH_ACTUAL', request_pub, 'REQUEST_SAMPLES', len(request_samples), flush=True)
+        require(request_pub == ['rescue_nav2_watchdog_bridge'], 'REQUEST_GRAPH: '+repr(request_pub))
+        require(len(request_samples)>=2 and all(v for _,v in request_samples), 'REQUEST_NOT_VERIFIED_ZERO')
+        request_gaps = [b[0]-a[0] for a,b in zip(request_samples,request_samples[1:])]
+        require(max(request_gaps+[request_samples[0][0]-t0,end-request_samples[-1][0]]) <= .75, 'REQUEST_OBSERVER_GAP')"""),
+    ]
+    for before, after in changes:
+        require(src.count(before)==1, 'CAPTURE_PATCH_MISMATCH: '+before[:70])
+        src=src.replace(before,after)
+    # Delay only the observer-gap rejection until all other original health checks pass.
+    # A retry is never permitted for nonzero motor/request or invalid source timing.
+    old = "        require(max(gaps+[motor[0][0]-t0,end-motor[-1][0]]) <= .75, 'MOTOR_OBSERVER_GAP')"
+    require(src.count(old)==1,'OBSERVER_GATE_SOURCE_CHANGED')
+    src=src.replace(old,"        observer_gap = max(gaps+[motor[0][0]-t0,end-motor[-1][0]])")
+    old = "        archive = io.BytesIO()"
+    new = """        diagnostic = dict(motor_samples=len(motor), motor_observer_gap_s=observer_gap,
+                          motor_source_gap_s=max(source_gaps), motor_observer_limit_s=.75,
+                          request_observer_gap_s=max(request_gaps+[request_samples[0][0]-t0,end-request_samples[-1][0]]),
+                          other_capture_checks_passed=True, motion_authorized=False)
+        (out/'OBSERVER_TIMING.json').write_text(json.dumps(diagnostic,indent=2,allow_nan=False))
+        print('OBSERVER_TIMING',json.dumps(diagnostic),flush=True)
+        require(observer_gap <= .75, 'MOTOR_OBSERVER_GAP')
+        archive = io.BytesIO()"""
+    require(src.count(old)==1,'CAPTURE_ARCHIVE_SOURCE_CHANGED')
+    src=src.replace(old,new)
+    ns=dict(capture.__globals__); exec(compile(src,'demo_capture_v4_retry','exec'),ns); cap=ns['capture']
+    return cap
+
+def check_stationary_world(before, after):
+    require(math.dist(before[:2],after[:2])<=.03 and abs(math.remainder(before[5]-after[5],math.tau))<=.03,'WORLD_ROBOT_NOT_STATIONARY')
+    require(abs(after[3])<.15 and abs(after[4])<.15,'ROBOT_NOT_PLANAR')
+
+
+def capture_with_retry(cap, stage, work, deadline, pose_fn=None):
+    """Bounded complete remeasurement; never publishes or retries a motion task."""
+    if pose_fn is None:pose_fn=model_pose
+    initial=pose_fn('rescue_ugv')
+    for attempt in range(1,4):
+        require(time.monotonic()<deadline,'MISSION_TIME_LIMIT_BEFORE_CAPTURE')
+        mem=int(next(x.split()[1] for x in Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')))
+        require(mem>=2*1024*1024,'LOW_MEMORY_STOPPED')
+        sub=stage/f'capture_attempt_{attempt:02}';sub.mkdir()
+        try:
+            cap(sub,work)
+        except RuntimeError as exc:
+            check_stationary_world(initial,pose_fn('rescue_ugv'))
+            # Only a proven isolated observer timing error can be remeasured.
+            if str(exc)!='MOTOR_OBSERVER_GAP' or attempt==3:raise
+            diag_path=sub/'OBSERVER_TIMING.json'
+            require(diag_path.is_file(),'OBSERVER_RETRY_DIAGNOSTIC_MISSING')
+            d=json.loads(diag_path.read_text())
+            require(d.get('other_capture_checks_passed') is True and d.get('motion_authorized') is False and .75<d['motor_observer_gap_s'] and 0<=d['motor_source_gap_s']<=.75,'OBSERVER_RETRY_UNVERIFIED')
+            print('STATIONARY_CAPTURE_RETRY',attempt,'OF 2',json.dumps(d),flush=True)
+            continue
+        after=pose_fn('rescue_ugv');check_stationary_world(initial,after)
+        require(time.monotonic()<deadline,'MISSION_TIME_LIMIT_AFTER_CAPTURE')
+        for name in ('SNAPSHOT.zip','CAPTURE_HEALTH.json','OBSERVER_TIMING.json'):
+            shutil.copy2(sub/name,stage/name)
+        print('STATIONARY_CAPTURE_ACCEPTED',attempt,flush=True)
+        return after
+    raise RuntimeError('CAPTURE_RETRY_EXHAUSTED')
+
+
+# Simulation-only world registration. Gazebo pose is used for the robot and rig only.
+WORLD=HOME/'rescue_ugv/sevde_delivery/worlds/rescue_thermal_world_optimized_v1.sdf'
+WORLD_SHA='2d30bca34dec2614de1e5133c37f4b70569c0385131ac78bfda6dfd119ecdef5'
+
+def model_pose(name):
+    import re
+    raw=subprocess.run(['gz','model','-m',name,'-p'],capture_output=True,text=True,check=True,timeout=20).stdout
+    m=re.search(r'Pose\s*\[ XYZ \(m\) \]\s*\[ RPY \(rad\) \]:\s*\[([^\]]+)\]\s*\[([^\]]+)\]',raw)
+    require(m is not None,'GAZEBO_POSE_PARSE: '+name)
+    p=[float(v) for group in m.groups() for v in group.split()]
+    require(len(p)==6 and all(math.isfinite(x) for x in p),'GAZEBO_POSE_INVALID')
+    return p
+
+def transform_xy(p, world_robot, map_robot, inverse=False):
+    import numpy as np
+    a=map_robot[2]-world_robot[5]
+    R=np.array([[math.cos(a),-math.sin(a)],[math.sin(a),math.cos(a)]])
+    w=np.asarray(world_robot[:2]); m=np.asarray(map_robot[:2]); p=np.asarray(p)
+    return (p-m)@R+w if inverse else (p-w)@R.T+m
+
+def capture_air(out):
+    import numpy as np
+    import rclpy
+    from rclpy.node import Node
+    from rclpy.time import Time
+    from rclpy.qos import QoSProfile,ReliabilityPolicy
+    from rosgraph_msgs.msg import Clock
+    from sensor_msgs.msg import Image,CameraInfo
+    from tf2_ros import Buffer,TransformListener
+    from scipy.spatial.transform import Rotation
+    from rescue_live_v4_snapshot_v1 import decode
+    rig=model_pose('aerial_recon')
+    expected=np.array([[0,-1,0,0],[-1,0,0,0],[0,0,-1,30],[0,0,0,1]],float)
+    require(np.allclose(rig[:3],[0,0,30],atol=.02,rtol=0) and np.allclose(Rotation.from_euler('xyz',rig[3:]).as_matrix(),[[0,0,1],[0,1,0],[-1,0,0]],atol=.02,rtol=0),'AERIAL_RIG_POSE_CHANGED')
+    rclpy.init(); node=Node('aerial_target_capture_'+uuid.uuid4().hex[:8]); buf=Buffer(); listener=TransformListener(buf,node)
+    q=QoSProfile(depth=20,reliability=ReliabilityPolicy.RELIABLE)
+    frames={k:OrderedDict() for k in MODS}; infos={k:OrderedDict() for k in MODS}
+    counts={k:0 for k in MODS}; icounts=dict(counts); now=[0,0.]; clock_count=[0]; errors=[]; saved=[]; common_seen=set(); last_diag={}
+    def cb(k,msg,is_info=False):
+        ns=stamp(msg.header.stamp)
+        bank=infos if is_info else frames; counter=icounts if is_info else counts
+        counter[k]+=1
+        bank[k][ns]=(msg,time.monotonic())
+        while len(bank[k])>20:bank[k].popitem(last=False)
+    def clock_cb(msg):
+        now[:]=[stamp(msg.clock),time.monotonic()]; clock_count[0]+=1
+    subs=[]
+    for k in MODS:
+        subs.append(node.create_subscription(Image,'/aerial/'+k,lambda m,k=k:cb(k,m),q))
+        subs.append(node.create_subscription(CameraInfo,'/aerial/'+k+'/camera_info',lambda m,k=k:cb(k,m,True),q))
+    subs.append(node.create_subscription(Clock,'/clock',clock_cb,QoSProfile(depth=1,reliability=ReliabilityPolicy.BEST_EFFORT)))
+    begin=time.monotonic(); last_print=begin-5
+    print('AERIAL_RELIABLE_CAPTURE_STARTED',flush=True)
+    try:
+        while time.monotonic()-begin<90 and len(saved)<2:
+            rclpy.spin_once(node,timeout_sec=.05)
+            t=time.monotonic()
+            common=set.intersection(*(set(f) for f in frames.values()))
+            exact=common.intersection(*(set(f) for f in infos.values()))
+            common_seen.update(common)
+            if t-last_print>=5:
+                last_diag=dict(image_counts=dict(counts),info_counts=dict(icounts),clock_count=clock_count[0],common_image_stamps=len(common_seen),common_image_and_info_stamps=len(exact),last_image_stamp={k:next(reversed(frames[k]),None) for k in MODS},last_info_stamp={k:next(reversed(infos[k]),None) for k in MODS},clock_ns=now[0],clock_age_s=round(t-now[1],3) if now[1] else None,saved=len(saved),last_error=errors[-1] if errors else None,publishers={topic:[v.node_name for v in node.get_publishers_info_by_topic(topic)] for topic in ['/aerial/'+k+s for k in MODS for s in ('','/camera_info')]})
+                print('AERIAL_CAPTURE_STATUS',json.dumps(last_diag),flush=True); last_print=t
+            if now[0]<=0 or t-now[1]>1:continue
+            for ns in sorted(exact,reverse=True):
+                if ns<=0 or (saved and ns<=saved[-1]) or not 0<=now[0]-ns<=4_000_000_000:continue
+                if any(t-bank[k][ns][1]>4 for bank in (frames,infos) for k in MODS):continue
+                try:
+                    arrays={}; Ks={}; Ts={}
+                    for k in MODS:
+                        im=frames[k][ns][0]; ci=infos[k][ns][0]
+                        require((ci.width,ci.height)==(640,640),'AERIAL_CAMERA_SIZE')
+                        require(ci.header.frame_id=='aerial_recon/sensor_link/aerial_'+k+'_optical','AERIAL_OPTICAL_FRAME_MISMATCH: '+ci.header.frame_id)
+                        require(ci.header.frame_id in (im.header.frame_id,im.header.frame_id+'_optical'),'AERIAL_FRAME_MISMATCH: '+im.header.frame_id)
+                        K=np.asarray(ci.k,float).reshape(3,3); require(np.allclose(K,[[554.256258422,0,319.5],[0,554.256258422,319.5],[0,0,1]],atol=.05,rtol=0),'AERIAL_INTRINSICS_CHANGED')
+                        tf=buf.lookup_transform('world',ci.header.frame_id,Time(nanoseconds=ns)); T=np.eye(4); T[:3,:3]=Rotation.from_quat(quat(tf.transform.rotation)).as_matrix(); T[:3,3]=xyz(tf.transform.translation)
+                        require(np.allclose(T,expected,atol=.02,rtol=0),'AERIAL_TF_CHANGED')
+                        arrays[k]=decode('aerial_'+k,im); Ks[k]=K; Ts[k]=T
+                    np.savez_compressed(out/f'air_{len(saved):02}.npz',**arrays,K=Ks['depth'],T=Ts['depth'],stamp_ns=ns)
+                    saved.append(ns); print('LIVE_AERIAL_FRAME',ns,flush=True);break
+                except Exception as e:
+                    reason=str(e)
+                    if not errors or errors[-1]!=reason:
+                        errors.append(reason); errors=errors[-20:];print('AERIAL_FRAME_REJECTED',reason,flush=True)
+    finally:
+        node.destroy_node();rclpy.shutdown(); dump(out/'AIR_CAPTURE.json',dict(stamps=saved,errors=errors,rig=rig,counts=counts,info_counts=icounts,clock_count=clock_count[0],common_image_stamps=len(common_seen),last_diagnostic=last_diag))
+    require(len(saved)==2,'AERIAL_SYNC_OR_TF_FAILED: '+json.dumps(dict(counts=counts,info_counts=icounts,clock_count=clock_count[0],common_image_stamps=len(common_seen),errors=errors)))
+
+def infer_air(out):
+    import numpy as np
+    from PIL import Image,ImageDraw
+    sys.path.insert(0,str(RUNTIME)); from aerial_cascade import AerialCascade
+    rt=AerialCascade(RUNTIME/'aerial_cascade_config.json'); rows=[]
+    for path in sorted(out.glob('air_*.npz')):
+        with np.load(path,allow_pickle=False) as z:a={k:z[k] for k in z.files}
+        ns=int(a['stamp_ns']); r=rt.step(ns,**{k:a[k] for k in MODS},sensor_stamps_ns={k:ns for k in MODS}); cs=[]
+        require(all(r['sensor_status'].get(k)=='ok' for k in MODS),'AERIAL_SENSOR_INVALID')
+        im=Image.fromarray(a['rgb']); draw=ImageDraw.Draw(im)
+        for c in r['candidates']:
+            if c['status']!='RGB_THERMAL_MATCHED' or c['priority']!=1 or c['cascade']['stage'] not in ('VERIFIED_640','NEW_FROM_640'):continue
+            if not all(c.get(k) is True for k in ('rgb_support','thermal_support','depth_valid')):continue
+            b=c['bbox_xyxy']; x0,y0=max(0,math.floor(b[0])),max(0,math.floor(b[1])); x1,y1=min(640,math.ceil(b[2])),min(640,math.ceil(b[3])); d=a['depth'][y0:y1,x0:x1]; t=a['thermal'][y0:y1,x0:x1]
+            mask=(t>=30000)&(t<=31800)&np.isfinite(d)&(d>25)&(d<31)
+            if mask.sum()<12:continue
+            mask &= abs(d-np.median(d[mask]))<=.30
+            if mask.sum()<12:continue
+            yy,xx=np.nonzero(mask); zz=d[mask];K=a['K'];T=a['T']; pts=np.c_[((xx+x0)-K[0,2])*zz/K[0,0],((yy+y0)-K[1,2])*zz/K[1,1],zz]@T[:3,:3].T+T[:3,3]; p=np.median(pts,axis=0)
+            if not np.isfinite(p).all() or not -.1<=p[2]<=1.5:continue
+            row=dict(id=c['candidate_id'],world_xyz=p.tolist(),confidence=float(c['confidence']),warm_depth_pixels=int(mask.sum()),bbox=b);cs.append(row)
+            draw.rectangle(b,outline='lime',width=3); draw.text((x0,max(0,y0-14)),f'{p[0]:.2f}, {p[1]:.2f}',fill='lime')
+        im.save(out/(path.stem+'_targets.png'));rows.append(dict(stamp_ns=ns,candidates=cs))
+    matched=[]
+    for b in rows[-1]['candidates']:
+        a=sorted(rows[0]['candidates'],key=lambda a:math.dist(a['world_xyz'],b['world_xyz']))
+        if a and math.dist(a[0]['world_xyz'],b['world_xyz'])<=.30:
+            matched.append(dict(b,world_xyz=[(x+y)/2 for x,y in zip(a[0]['world_xyz'],b['world_xyz'])]))
+    dump(out/'AIR_TARGETS.json',dict(frames=rows,matched=matched,registration_validated=False))
+    require(matched,'NO_MATCHED_AERIAL_TARGET')
+
+# Overhead depth provides only a routing hint. SLAM, Nav2 and Watchdog retain final authority.
+def grid_dist(mask, seeds, res):
+    import numpy as np
+    import heapq
+    dist=np.full(mask.shape,np.inf); q=[]; h,w=mask.shape
+    for y,x in seeds:
+        if 0<=y<h and 0<=x<w and mask[y,x]:dist[y,x]=0;heapq.heappush(q,(0.,int(y),int(x)))
+    while q:
+        d,y,x=heapq.heappop(q)
+        if d>dist[y,x]+1e-9:continue
+        for dy,dx in ((1,0),(-1,0),(0,1),(0,-1),(1,1),(1,-1),(-1,1),(-1,-1)):
+            Y,X=y+dy,x+dx
+            if not(0<=Y<h and 0<=X<w and mask[Y,X]):continue
+            if dy and dx and not(mask[y,X] and mask[Y,x]):continue
+            nd=d+res*math.hypot(dy,dx)
+            if nd+1e-9<dist[Y,X]:dist[Y,X]=nd;heapq.heappush(q,(nd,Y,X))
+    return dist
+
+def aerial_guide(path,target,robot):
+    import numpy as np
+    from scipy.ndimage import distance_transform_edt,binary_closing
+    with np.load(path,allow_pickle=False) as a:d=a['depth'];K=a['K'];T=a['T']
+    y,x=np.indices(d.shape); ok=np.isfinite(d)&(d>0)&(d<45);z=d[ok]; pts=np.c_[(x[ok]-K[0,2])*z/K[0,0],(y[ok]-K[1,2])*z/K[1,1],z]@T[:3,:3].T+T[:3,3]
+    res=.20; origin=-17.; n=170; ij=np.floor((pts[:,:2]-origin)/res).astype(int); valid=np.all((ij>=0)&(ij<n),axis=1);ij=ij[valid];p=pts[valid]; floor=np.zeros((n,n),bool);occ=floor.copy(); f=abs(p[:,2])<=.20; o=p[:,2]>.20
+    floor[ij[f,1],ij[f,0]]=True;occ[ij[o,1],ij[o,0]]=True
+    yy,xx=np.indices(floor.shape); xy=np.stack((origin+(xx+.5)*res,origin+(yy+.5)*res),axis=-1); own=np.linalg.norm(xy-robot[:2],axis=-1)<.65
+    # The robot footprint is excluded only in the overhead hint; never in SLAM/Watchdog.
+    occ[own]=False;floor[own]=True; free=binary_closing(floor,iterations=1)&~occ
+    safe=distance_transform_edt(np.pad(free,1,constant_values=False))[1:-1,1:-1]*res>=.80
+    radius=np.linalg.norm(xy-target,axis=-1);safe &= radius>=1.8
+    seeds=np.argwhere(safe&(radius>=2.05)&(radius<=2.50)); cost=grid_dist(safe,seeds,res)
+    return cost,origin,res
+
+def guide_value(guide,world):
+    import numpy as np
+    cost,origin,res=guide; x,y=np.floor((np.asarray(world)-origin)/res).astype(int)
+    if 0<=y<cost.shape[0] and 0<=x<cost.shape[1]:
+        # Nearest finite cell within 0.4m for raster noise, only a planning hint.
+        a=cost[max(0,y-2):y+3,max(0,x-2):x+3];return float(a.min())
+    return math.inf
+
+def directed_goals(snapshot,target,world_robot,guide,visited):
+    import numpy as np
+    from rescue_local_policy import MapGuard
+    from stop_region_policy import STOP_MARGIN_M,point_report
+    grid,res,org,rot,pose=get_map(snapshot); target=np.asarray(target);start=np.asarray(pose[:2]);g=MapGuard(grid,res,org,math.atan2(rot[1,0],rot[0,0])); r0=float(np.linalg.norm(target-start));before=guide_value(guide,world_robot[:2]);use_hint=math.isfinite(before)
+    yy,xx=np.indices(grid.shape); coords=(np.stack((xx+.5,yy+.5),axis=-1)*res)@rot.T+org; ranges=np.linalg.norm(coords-target,axis=-1); disp=np.linalg.norm(coords-start,axis=-1)
+    mask=(grid==0)&(g.known>=math.hypot(.58,.57)+res/4+math.sqrt(.5)*res)&(g.obs>=1+math.sqrt(.5)*res)&(ranges>=1.9)
+    ix,iy=np.floor((start-org)@rot/res).astype(int); costs=grid_dist(mask,[(iy,ix)],res)
+    terminal=(grid==0)&(g.known>=math.hypot(.58,.57)+res/4+.25+math.sqrt(.5)*res)&(g.obs>=1.55+math.sqrt(.5)*res)&(ranges>=2.05)&(costs<=2.50)&(disp>=.35)&(disp<=2.4)
+    cand=[]; stride=max(1,round(.24/res))
+    for y,x in np.argwhere(terminal):
+        p=coords[y,x];r=float(ranges[y,x]);final=2.05<=r<=2.30
+        if not final and (int(y)%stride or int(x)%stride):continue
+        world=transform_xy(p,world_robot,pose,inverse=True)
+        if any(math.dist(world,v)<.4 for v in visited):continue
+        c=guide_value(guide,world) if use_hint else math.inf
+        gain=(before-c) if use_hint and math.isfinite(c) else (-math.inf if use_hint else r0-r)
+        # No arbitrary exploration or return to previously tried viewpoints.
+        if not final and gain<.35:continue
+        if not point_report(g,p,[target],STOP_MARGIN_M)['verified']:continue
+        yaw=math.atan2(p[1]-start[1],p[0]-start[0]);score=(0 if final else 1, abs(r-2.20) if final else -gain, float(costs[y,x]))
+        cand.append((score,[float(p[0]),float(p[1]),yaw],world.tolist(),final))
+    choices=[]
+    for item in sorted(cand,key=lambda x:x[0]):
+        if any(math.dist(item[1][:2],c[1][:2])<.40 for c in choices):continue
+        choices.append(item)
+        if len(choices)>=8:break
+    return choices,pose
+
+
+def patch_follow(src):
+    old = """            require(travelled <= 6.5 and deviation <= .25 and shift <= .15 and terrain.check(remaining)
+                    and standoff(remaining, np.asarray(targets)),
+                    'STAGE_TRAVEL_DEVIATION_TF_OR_MAP_GUARD')"""
+    new = """            checks = dict(travel=bool(travelled <= 6.5), deviation=bool(deviation <= .25),
+                          tf_shift=bool(shift <= .15), map_guard=bool(terrain.check(remaining)),
+                          target_standoff=bool(standoff(remaining, np.asarray(targets))))
+            if not all(checks.values()):
+                report['failed_stage_guards'] = [k for k,v in checks.items() if not v]
+                report['guard_failure_sample'] = dict(report['trace'][-1])
+                require(False, 'STAGE_TRAVEL_DEVIATION_TF_OR_MAP_GUARD')"""
+    require(src.count(old)==1,'FOLLOW_GUARD_SOURCE_CHANGED')
+    src=src.replace(old,new)
+    compile(src,'follow_aerial_demo.py','exec')
+    return src
+
+
+def recoverable_guard_stop(r):
+    # A terminal cancellation with independently checked idle/stop region, not an arrival.
+    failed=r.get('failed_stage_guards')
+    return (r.get('status')=='STOPPED_FRESH_TARGET_REPLAN_REQUIRED'
+            and r.get('motion_authorized') is True
+            and r.get('action_status')==5 and r.get('action_error_code')==0
+            and r.get('cancel_accepted') is True
+            and r.get('final_idle_verified') is True
+            and isinstance(r.get('terminal_stop'),dict) and r['terminal_stop'].get('verified') is True
+            and r.get('operator_cancel_requested') is False
+            and r.get('interruption')=='STAGE_TRAVEL_DEVIATION_TF_OR_MAP_GUARD'
+            and isinstance(failed,list) and bool(failed) and set(failed)<= {'tf_shift','map_guard'}
+            and type(r.get('cancel_sent_mono_ns')) is int and r['cancel_sent_mono_ns']>0
+            and isinstance(r.get('stopped_snapshot'),str) and Path(r['stopped_snapshot']).is_file())
+
+
+def verified_stop(r):
+    return (r.get('operator_cancel_requested') is False and r.get('motion_authorized') is True and r.get('final_idle_verified') is True and r.get('terminal_stop',{}).get('verified') is True and r.get('action_status')==4 and r.get('action_error_code')==0 and r.get('interruption') is None and r.get('cancel_sent_mono_ns') is None and isinstance(r.get('endpoint_error_m'),(int,float)) and 0<=r['endpoint_error_m']<=.25 and isinstance(r.get('endpoint_yaw_error_rad'),(int,float)) and 0<=r['endpoint_yaw_error_rad']<=.25 and isinstance(r.get('stopped_snapshot'),str) and Path(r['stopped_snapshot']).is_file())
+
+def main(args):
+    require(args.execute_sim,'SIMULATION_ONLY');require(hashlib.sha256(WORLD.read_bytes()).hexdigest()==WORLD_SHA,'WORLD_FILE_HASH_MISMATCH'); cap=make_capture()
+    out=ROOT/'aerial_target_v4_runs'/time.strftime('%Y%m%d_%H%M%S');out.mkdir(parents=True,exist_ok=False);print('REPORT_DIR',out,flush=True)
+    sys.path.insert(0,str(WORK/'rescue_global_final'))
+    original=WORK/'rescue_global_final/supervisor_nav'; demo=original.parent/('aerial_supervisor_'+uuid.uuid4().hex[:10]);shutil.copytree(original,demo)
+    for fn,pat in [('live_plan.py','node.plan.wait_for_server(timeout_sec=5)'),('follow.py','client.wait_for_server(timeout_sec=5)')]:
+        p=demo/fn;s=p.read_text();require(s.count(pat)==1,'SUPERVISOR_SOURCE_CHANGED');s=s.replace(pat,pat.replace('timeout_sec=5','timeout_sec=25'))
+        if fn=='live_plan.py':s=patch_live_plan(s)
+        if fn=='follow.py':s=patch_follow(s)
+        compile(s,str(p),'exec');p.write_text(s)
+    # Intermediate stages protect the selected victim without pretending to be final arrivals.
+    p=demo/'supervisor_nav.py';s=p.read_text();old='    goal, targets = parse_request(request)\n    reference, archive = reference_from_snapshot(args.snapshot, goal, targets)';new='    goal, targets = parse_request(request)\n    if request.get("protected_target") is not None:\n        if targets: raise ValueError("DUPLICATE_TARGET")\n        targets = [vector(request["protected_target"], 2)]\n    reference, archive = reference_from_snapshot(args.snapshot, goal, targets)';require(s.count(old)==1,'REQUEST_SOURCE_CHANGED');s=s.replace(old,new)
+    old="                if report['status'] == 'STOPPED_REPLAN_REQUIRED':\n                    replan(args.stack, task, report, terrain, final_pose, clock, targets)"
+    new="                report['operator_cancel_requested'] = bool(task.cancel_at())\n                if report['status'] == 'STOPPED_REPLAN_REQUIRED':\n                    report['status'] = 'STOPPED_FRESH_TARGET_REPLAN_REQUIRED'"
+    require(s.count(old)==1,'REPLAN_SOURCE_CHANGED');s=s.replace(old,new);compile(s,str(p),'exec');p.write_text(s)
+    status='NOT_COMPLETED';history=[];target=None;visited=[];begin=time.monotonic();total=0.;last_stop=False;guard_retries=0;no_progress=0;last_dist=None
+    try:
+        capture_air(out);subprocess.run([str(PY),str(Path(__file__).resolve()),'--infer-air',str(out)],check=True)
+        a=json.loads((out/'AIR_TARGETS.json').read_text());robot=model_pose('rescue_ugv')
+        if args.resume_target:
+            previous=json.loads(args.resume_target.read_text())
+            matches=[v for v in a['matched'] if math.dist(v['world_xyz'],previous['world_xyz'])<=.30]
+            require(len(matches)==1,'PREVIOUS_AERIAL_TARGET_NOT_UNIQUELY_REOBSERVED')
+            target=previous;dump(out/'TARGET_REOBSERVED.json',matches[0])
+        else:target=min(a['matched'],key=lambda v:math.dist(robot[:2],v['world_xyz'][:2]))
+        world=target['world_xyz'][:2];print('AERIAL_TARGET_LOCKED',json.dumps(target),flush=True);dump(out/'TARGET.json',target)
+        guide=aerial_guide(out/'air_01.npz',world,robot);print('AERIAL_GUIDE_COST',guide_value(guide,robot[:2]),flush=True)
+        for i in range(args.max_goals+1):
+            if time.monotonic()-begin>args.max_minutes*60:status='MISSION_TIME_LIMIT';break
+            mem=int(next(x.split()[1] for x in Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')));require(mem>=2*1024*1024,'LOW_MEMORY_STOPPED')
+            stage=out/f'stage_{i:03}';stage.mkdir();after=capture_with_retry(cap,stage,WORK,begin+args.max_minutes*60)
+            _,_,_,_,pose=get_map(stage/'SNAPSHOT.zip');xy=transform_xy(world,after,pose).tolist();dist=math.dist(world,after[:2]);print('AERIAL_TARGET_MAP',xy,'DISTANCE_M',round(dist,3),flush=True);dump(stage/'REGISTRATION.json',dict(world_robot=after,map_robot=pose,target_world=world,target_map=xy,simulation_ground_truth_robot_pose=True))
+            if last_dist is not None:
+                gain=last_dist-dist
+                print('TARGET_DISTANCE_GAIN_M',round(gain,3),flush=True)
+                if gain<.10:no_progress+=1
+                else:no_progress=0
+                if no_progress>=4:status='NO_TARGET_PROGRESS_STOPPED';break
+            last_dist=dist
+            if 2.05<=dist<=2.30:
+                from rescue_local_policy import MapGuard
+                from stop_region_policy import point_report,STOP_MARGIN_M
+                grid,res,org,rot,_=get_map(stage/'SNAPSHOT.zip');guard=MapGuard(grid,res,org,math.atan2(rot[1,0],rot[0,0]));require(point_report(guard,pose,[xy],STOP_MARGIN_M)['verified'],'ARRIVAL_STOP_REGION_UNVERIFIED');status='AERIAL_TARGET_STOPPED';break
+            if dist<2.05:status='TARGET_CLOSE_STOP_MARGIN_UNVERIFIED';break
+            if i==args.max_goals:status='STAGE_LIMIT_STOPPED';break
+            goals,_=directed_goals(stage/'SNAPSHOT.zip',xy,after,guide,visited);print('TARGET_DIRECTED_GOALS',[(g,final) for _,g,_,final in goals],flush=True)
+            if not goals:status='NO_SAFE_TARGET_PROGRESS';break
+            moved=False; retry=False
+            for k,(_,goal,gw,final) in enumerate(goals):
+                task='air-'+uuid.uuid4().hex[:16];req=stage/f'REQUEST_{k}.json';body=dict(task_id=task,frame='map',goal=goal)
+                if final:body['victim']=dict(id=target['id'],xy=xy)
+                else:body['protected_target']=xy
+                dump(req,body);dst=stage/f'RESULT_{k}.json';cmd=[sys.executable,str(demo/'supervisor_nav.py'),'--state-dir',str(STATE),'start','--request',str(req),'--snapshot',str(stage/'SNAPSHOT.zip'),'--stack',str(WORK),'--execute-sim'];cancel=[sys.executable,str(original/'supervisor_nav.py'),'--state-dir',str(STATE),'cancel',task]
+                print('APPROACH_FINAL' if final else 'MOVE_TOWARD_AERIAL_TARGET',goal,flush=True);print('CANCEL:',' '.join(cancel),flush=True)
+                with dst.open('w') as f,(stage/f'TRACE_{k}.log').open('w') as log:
+                    proc=subprocess.Popen(cmd,stdout=f,stderr=log,start_new_session=True)
+                    try:
+                        while proc.poll() is None:time.sleep(.2)
+                    except KeyboardInterrupt:
+                        subprocess.run(cancel,check=False);proc.wait();raise
+                r=json.loads(dst.read_text());history.append(dict(goal=goal,result=r.get('status'),reason=r.get('reason'),task_id=task));print('NAV_RESULT',r.get('status'),r.get('reason'),flush=True)
+                if r.get('motion_authorized') is True:
+                    travel=r.get('odometry_travel_m')
+                    if isinstance(travel,(int,float)) and math.isfinite(travel) and travel>=0:total+=travel
+                if verified_stop(r):
+                    visited.append(gw);last_stop=True;moved=True;guard_retries=0;break
+                if recoverable_guard_stop(r) and guard_retries<3:
+                    guard_retries+=1
+                    print('FRESH_TARGET_REPLAN',guard_retries,'FAILED_GUARDS',r['failed_stage_guards'],'SAMPLE',json.dumps(r.get('guard_failure_sample')),flush=True)
+                    # A pure TF update invalidates the old map coordinates, not the physical target.
+                    # A map guard failure additionally excludes the failed stage endpoint.
+                    if 'map_guard' in r['failed_stage_guards']:visited.append(gw)
+                    retry=True;break
+                if r.get('motion_authorized') is True:status='MOTION_STOP_REVIEW_REQUIRED';return
+                reason=r.get('reason') or ''
+                if r.get('status')=='BLOCKED' and any(e in reason for e in ('LIVE_MAP_DIFFERS_FROM_REFERENCE','COMPUTE_PATH_SERVER_MISSING','FOLLOW_PATH_SERVER_MISSING')):retry=True;break
+                if r.get('status') not in ('BLOCKED','STOPPED_NO_VERIFIED_ALTERNATIVE','STOPPED_ALTERNATIVE_PLANNED','STOPPED_REPLAN_ERROR') or any(e in reason for e in ('NOT_IDLE','WATCHDOG','SIM_CLOCK','TF_STALE','FINAL_DISPATCH','CANCEL')):status='LIVE_GATE_BLOCKED';return
+                visited.append(gw)
+            if retry:continue
+            if not moved:status='NO_SAFE_TARGET_ROUTE';break
+    except KeyboardInterrupt:status='OPERATOR_CANCEL';raise
+    except Exception as e:status='BLOCKED: '+str(e);raise
+    finally:
+        dump(out/'REPORT.json',dict(status=status,target=target,stages=history,total_travel_m=total,world_robot_ground_truth_used=True,victim_ground_truth_used=False,registration_validated=False,arrival_verified=False,mode='simulation_aerial_coordinate_guided_navigation'));print('MISSION_RESULT',status,'TRAVEL_M',round(total,3),'REPORT_DIR',out,flush=True);shutil.copytree(demo,out/'supervisor_source',dirs_exist_ok=True);shutil.rmtree(demo)
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--resume-target',type=Path);p.add_argument('--infer-air',type=Path);p.add_argument('--capture-only',action='store_true');p.add_argument('--execute-sim',action='store_true');p.add_argument('--max-goals',type=int,default=20);p.add_argument('--max-minutes',type=float,default=15);a=p.parse_args()
+    if a.infer_air:infer_air(a.infer_air)
+    elif a.capture_only:
+        require(hashlib.sha256(WORLD.read_bytes()).hexdigest()==WORLD_SHA,'WORLD_FILE_HASH_MISMATCH')
+        out=ROOT/'aerial_target_capture_v2'/time.strftime('%Y%m%d_%H%M%S');out.mkdir(parents=True,exist_ok=False);print('REPORT_DIR',out,flush=True)
+        capture_air(out);subprocess.run([str(PY),str(Path(__file__).resolve()),'--infer-air',str(out)],check=True);print('AERIAL_TARGETS', (out/'AIR_TARGETS.json').read_text(),flush=True)
+    else:require(1<=a.max_goals<=36 and 1<=a.max_minutes<=30,'LIMITS');main(a)

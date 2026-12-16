@@ -1,0 +1,72 @@
+{
+  "status": "R109_LIVE_VISION_COMPLETE",
+  "sensor_stamps": {
+    "aerial_stamp_ns": 7248000000000,
+    "ground_stamp_ns": 7248000000000
+  },
+  "sensor_sha256": "491f5e3cd5866d56c8bd2588c6ded9360ce88914f8bbea3383883ad03d6e25ac",
+  "candidate_memory_connected": false,
+  "motion_authorized": false,
+  "results": [
+    {
+      "command": "Enkaz alanını araştır.",
+      "proposal": "VERIFY",
+      "inference_ms": 135.30851299583446,
+      "logits": [
+        [
+          -2.735595464706421,
+          3.8785505294799805,
+          0.12283049523830414,
+          -1.310258388519287,
+          -0.7830512523651123
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "Tespit edilen kazazedeyi doğrula.",
+      "proposal": "VERIFY",
+      "inference_ms": 126.19836399971973,
+      "logits": [
+        [
+          -2.380648374557495,
+          2.732976198196411,
+          -0.6830389499664307,
+          -1.2519023418426514,
+          0.703106701374054
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "Dur.",
+      "proposal": "STOP",
+      "inference_ms": 112.83414599893149,
+      "logits": [
+        [
+          -1.3000692129135132,
+          0.613135039806366,
+          -1.4950050115585327,
+          -1.0635764598846436,
+          1.5522314310073853
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "",
+      "proposal": "ABSTAIN",
+      "inference_ms": 112.84794099628925,
+      "logits": [
+        [
+          -10000.0,
+          -10000.0,
+          -10000.0,
+          -10000.0,
+          -10000.0
+        ]
+      ],
+      "motion_authorized": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# R17.4 • Görüş ve derinlik karşılaştırması
+
+WSL'de bash baslat.sh önce R173_oYEStbDO kaydının 4 yüksekliğini yeniden işler, sonra Gazebo kopyasında A003 için 60, 80 ve 90 cm sol ofsetleri 33 ve 60 cm kamera yüksekliğinde karşılaştırır. 33 cm temel donanım, 60 cm sanal deneydir. 80 cm sol ve 60 cm yüksek kontrol görüntüsüdür. Altı sabit kamera konumu için Nav2 rota uygunluğu sınanmaz. Dünya ve A003 ipucu önceki senaryoya bağlıdır. Araç sürülmez. ROS 2 Jazzy, Gazebo, NumPy, SciPy, Pillow ve ONNX Runtime için R17.3 ortamını kullanır. ROS domain 67 ve ayrı Gazebo bölmesi açılır.
+
+Kartta bash baslat.sh --replay yalnızca dört arşiv karesini işler. Python 3, NumPy, Pillow ve ONNX Runtime CPU gerekir. Canlı kamera kullanılmaz.
+
+R174_*.zip Downloads veya HOME içine yazılır. replay.json eski kayıtların yeni çıkarımı, report.json yeni simülasyon sonucu, views.png görüş tablosudur. R173_review.json pakette önceki çıktılardan yeniden hesaplanmış örnektir. Aynı karenin 160 ve 96 piksel kırpmaları tek gözlemdir. full_hits tam görüntüde destekli benzersiz kare sayısıdır. any_support kırpmaları da kapsar. DEPTH_CONFLICT derinlik tutarsızlığıdır. LOCALIZATION_CANDIDATE en az bir kutunun mevcut yerel ölçüm testini geçtiğini gösterir. Eşlenmiş kişi, doğrulanmış harita konumu veya sürüş izni anlamına gelmez. other_under4 karşılaştırma amaçlı 4 m altındaki termal bant dışı geçerli pikselleri sayar, kararları etkilemez.

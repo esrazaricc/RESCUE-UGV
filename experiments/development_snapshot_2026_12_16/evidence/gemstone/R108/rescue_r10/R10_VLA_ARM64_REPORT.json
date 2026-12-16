@@ -1,0 +1,459 @@
+{
+  "architecture": "aarch64",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "threads": 3,
+  "passed": 10,
+  "total": 10,
+  "inference_samples": 100,
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "p50_ms": 113.37956249190029,
+  "p95_ms": 113.97176719474373,
+  "mean_ms": 113.41711200948339,
+  "peak_rss_mib": 109.96484375,
+  "motion_authorized": false,
+  "results": [
+    {
+      "case": "case_00_0",
+      "passed": true,
+      "p50_ms": 113.23630550032249,
+      "p95_ms": 113.41988599961041,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 5.662441253662109e-07
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 2.9802322387695312e-08
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 5.960464477539062e-07
+        }
+      ]
+    },
+    {
+      "case": "case_06_0",
+      "passed": true,
+      "p50_ms": 113.31049299769802,
+      "p95_ms": 113.51415015524253,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 9.5367431640625e-07
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 7.152557373046875e-07
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 5.066394805908203e-07
+        }
+      ]
+    },
+    {
+      "case": "case_09_1",
+      "passed": true,
+      "p50_ms": 113.5894684921368,
+      "p95_ms": 113.86736485510482,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.9073486328125e-06
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 9.08970832824707e-07
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 5.364418029785156e-07
+        }
+      ]
+    },
+    {
+      "case": "v4_current",
+      "passed": true,
+      "p50_ms": 113.41993699898012,
+      "p95_ms": 113.64213185370318,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 7.867813110351562e-06
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.6093254089355469e-06
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.2852251529693604e-06
+        }
+      ]
+    },
+    {
+      "case": "v4_unknown",
+      "passed": true,
+      "p50_ms": 113.49343750043772,
+      "p95_ms": 114.27043289659196,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 7.867813110351562e-06
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.6093254089355469e-06
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.2852251529693604e-06
+        }
+      ]
+    },
+    {
+      "case": "v4_permuted",
+      "passed": true,
+      "p50_ms": 113.47136100084754,
+      "p95_ms": 113.66488934290828,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 7.62939453125e-06
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.7285346984863281e-06
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.2628734111785889e-06
+        }
+      ]
+    },
+    {
+      "case": "v4_history",
+      "passed": true,
+      "p50_ms": 113.23497800185578,
+      "p95_ms": 113.7402817956172,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 8.344650268554688e-06
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.1324882507324219e-06
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.3634562492370605e-06
+        }
+      ]
+    },
+    {
+      "case": "v4_reset_history",
+      "passed": true,
+      "p50_ms": 113.33149549318478,
+      "p95_ms": 113.58549974611378,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 7.867813110351562e-06
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.6093254089355469e-06
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 1.2852251529693604e-06
+        }
+      ]
+    },
+    {
+      "case": "v4_blank",
+      "passed": true,
+      "p50_ms": 113.24951350252377,
+      "p95_ms": 113.93872899716371,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 0.0
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 0.0
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "case": "v4_no_context",
+      "passed": true,
+      "p50_ms": 113.71604899613885,
+      "p95_ms": 114.32045785186347,
+      "checks": [
+        {
+          "output": "action_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 0.0
+        },
+        {
+          "output": "target_logits",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 0.0
+        },
+        {
+          "output": "action_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "target_mask",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "score_available",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": null
+        },
+        {
+          "output": "hidden_out",
+          "passed": true,
+          "shape_match": true,
+          "max_abs_error": 0.0
+        }
+      ]
+    }
+  ]
+}

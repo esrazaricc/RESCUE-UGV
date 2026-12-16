@@ -1,0 +1,9 @@
+# R17 | A003 için LOOK-AT görüş deneyi
+
+WSL Ubuntu’da klasörden bash baslat.sh çalıştır. Esra’nın yerel rescue_thermal_world_optimized_v1.sdf dosyası R9.6 ile aynı olmalı. ROS 2 Jazzy, ros_gz_bridge, Gazebo Harmonic, SciPy, NumPy ve önceki ONNX/Pillow ortamı gerekir. Komut mevcut dünya dosyasını değiştirmez. İkinci Gazebo sunucusu için boş bellek ve grafik kaynağı gerekir. Ana simülasyon açık olmak zorunda değildir. Bağımsız ROS domain 67 ve geçici GZ_PARTITION kullanılır. ROS topic’leri /r17 ile başlar. Yeni dünyada araç modelleri yoktur. STOP kilidi, Nav2 ve motor hattı kullanılmaz.
+
+R16'nın A003 ipucu ve tahmini harita dönüşümü ile R16.2'nin duruş haritası kullanılır. Tüm ölçümler bu sabit senaryo içindir. Aracın konumu Gazebo'da yeniden ölçülmez. Dört kamera düzeneği, yerden 0,21 m yükseklikteki sanal gövde üzerine SDF’deki orijinal kamera ofsetleriyle yerleştirilir. Sırasıyla hedef doğrultusu, +30°, -30° ve alternatif gözlem konumunu temsil ederler. Eşzamanlı sabit gözlem, fiziksel bir dönüş ya da sürüş değildir. İkinci konum için Nav2 rotası doğrulanmadı. İlk üç görünümde first_m ve unknown aynı hedef doğrultusundaki iki boyutlu harita ölçümüdür. Kamera yüksekliğinde görüşü kanıtlamaz.
+
+Her kamera için en az 2 simülasyon saniyesini kapsayan 11 zaman eşleşmeli üçlü hedeflenir. Aynı içerik tekrar sayılmaz. CANDIDATE_ONLY aynı adayda RGB, termal ve geçerli derinlik desteği anlamına gelir. Kişi kimliği veya varış doğrulanmaz. NO_MULTIMODAL_MATCH hedefi elemez. INCOMPLETE veri yetersizliğidir.
+
+Downloads altındaki R17_ ZIP içinde views.png, report.json, look.json ve ham görüntüler bulunur. Hata durumunda console.log, model.log, gazebo.log ve bridge.log dosyalarından üretilenler korunur. bash baslat.sh --check yalnızca arşivdeki geometrik hesabı çalıştırır. Yerel dosya SHA256 uyuşmazsa eski koordinatlar yeni dünyaya uygulanmaz.

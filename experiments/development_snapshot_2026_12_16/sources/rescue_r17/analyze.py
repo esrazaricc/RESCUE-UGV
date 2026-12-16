@@ -1,0 +1,44 @@
+from pathlib import Path
+import sys,json,hashlib,math
+import numpy as np
+from PIL import Image,ImageDraw
+from modelpath import runtime
+def run(d,net):
+    rows=json.loads((d/'stamps.json').read_text())
+    out={};sheet=Image.new('RGB',(960,278*len(rows)),(13,26,39));pen=ImageDraw.Draw(sheet)
+    for idx,(n,ts) in enumerate(rows.items()):
+        y=idx*278;seen=set();results=[];best=-1
+        for t in ts:
+            with np.load(d/f'{n}_{t}.npz') as z:arr={k:z[k] for k in ['rgb','thermal','depth']}
+            h=hashlib.sha256(b''.join(x.tobytes() for x in arr.values())).digest()
+            if h in seen:continue
+            seen.add(h)
+            info=net.infer(source='ground',stamp_ns=t,sensor_stamps_ns=dict.fromkeys(arr,t),**arr)
+            cands=info['candidates']
+            supported=[c for c in cands if all(c.get(k) for k in ['rgb_support','thermal_support','depth_valid'])]
+            thermal=arr['thermal'].astype(float)/100
+            depth=arr['depth']
+            valid=np.isfinite(depth)&(depth>.1)&(depth<30)
+            results.append(dict(stamp=t,candidates=cands,supported=len(supported),max_K=float(thermal.max()),valid_depth=float(valid.mean())))
+            score=1000*len(supported)+len(cands)+float(valid.mean())
+            if score>best:
+                best=score
+                rgb=Image.fromarray(arr['rgb']);draw=ImageDraw.Draw(rgb)
+                for c in cands:draw.rectangle(c['bbox_xyxy'],outline='lime' if c in supported else 'orange',width=2)
+                sheet.paste(rgb,(0,y+32))
+                heat=np.clip((thermal-290)/22,0,1)
+                heat=np.stack([heat**.5,heat**2,1-heat],axis=2)
+                sheet.paste(Image.fromarray((heat*255).astype('uint8')),(320,y+32))
+                sheet.paste(Image.fromarray(np.where(valid,255*(1-np.clip(depth/12,0,1)),0).astype('uint8')),(640,y+32))
+        span=(ts[-1]-ts[0])/1e9 if ts else 0
+        ok=len(ts)>=11 and span>=2
+        hits=sum(bool(r['supported']) for r in results)
+        state='INCOMPLETE' if not ok else ('CANDIDATE_ONLY' if hits else 'NO_MULTIMODAL_MATCH')
+        pen.text((10,y+8),f'{n.upper()}    RGB   |   {state}    {len(seen)} unique',fill='white')
+        pen.text((330,y+8),'THERMAL    290 - 312 K',fill='white');pen.text((650,y+8),'DEPTH    0 - 12 m',fill='white')
+        out[n]=dict(state=state,unique=len(seen),span_s=span,hits=hits,results=results)
+        print(n,state,'SYNC',len(ts),'UNIQUE',len(seen),'SUPPORTED',hits)
+    sheet.save(d/'views.png')
+    (d/'report.json').write_text(json.dumps(dict(views=out,motion_authorized=False,confirmed_people=0),indent=2,allow_nan=False))
+    if any(x['state']=='INCOMPLETE' for x in out.values()):raise RuntimeError('INCOMPLETE_WINDOW')
+if __name__=='__main__':run(Path(sys.argv[1]),runtime())

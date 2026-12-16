@@ -25,3 +25,11 @@ python3 rescue_ugv_hizli_paket/rescue_mission.py
 Bu komut yalnızca rota planlar ve rapor kaydeder. Uygun rota bulunursa, mevcut Nav2 hedefinin bitmiş ve robotun durmuş olduğundan emin olarak `python3 rescue_ugv_hizli_paket/rescue_mission.py --navigate` komutuyla kısa hareket testi yapılabilir.
 
 Raporlar `runs/rescue_demo/mission_v2_*.json` altındadır.
+
+<!-- RESCUE-DEVELOPMENT-20261216-BEGIN -->
+## Geliştirme arşivi — 16 Aralık 2026
+
+Sürümlenmiş araştırma arşivi; multimodal algılama, adaptif füzyon pilotları, kalibrasyon, Türkçe VLA eğitimi ve belleği, ARM64 Gemstone deneyleri, otonom keşif ve bağımsız güvenlik denetimini kapsar. [Güncel mimari ve deney durumu](docs/DEVELOPMENT_STATUS_2026-12-16.md), [kaynak manifesti](experiments/development_snapshot_2026_12_16/manifest.tsv) ve [R193 deneyi](experiments/r19_3/README.md) üzerinden incelenebilir.
+
+Tam kapalı çevrim otonom görev henüz doğrulanmamıştır. Tarihsel kaynak sürümleri tek bir dağıtıma hazır çalışma ortamı değildir.
+<!-- RESCUE-DEVELOPMENT-20261216-END -->
