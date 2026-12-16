@@ -596,3 +596,11 @@ flowchart TD
 ## Edge AI and Temporal VLA research (2026-12-08)
 
 [Gemstone O1, temporal model, expert trajectories and geometry audit](vla_research/2026-12-08-edge-temporal/README.md). On-board RGB and multimodal inference verified; large-world safe route and trained temporal action policy remain open.
+
+<!-- RESCUE-DEVELOPMENT-20261216-BEGIN -->
+## Development snapshot — 16 December 2026
+
+The versioned research archive includes multimodal perception, adaptive fusion pilots, calibration, Turkish VLA training and memory, ARM64 Gemstone experiments, exploration and independent safety supervision. See the [bilingual development status and architecture](docs/DEVELOPMENT_STATUS_2026-12-16.md), [source manifest](experiments/development_snapshot_2026_12_16/manifest.tsv) and [R193 experiment](experiments/r19_3/README.md).
+
+Full closed-loop autonomous mission completion has not yet been demonstrated. Historical source versions are not a single deployment-ready runtime.
+<!-- RESCUE-DEVELOPMENT-20261216-END -->

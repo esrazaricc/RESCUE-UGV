@@ -1,0 +1,1723 @@
+{
+  "status": "R10_LANGUAGE_PROBE_COMPLETE",
+  "tokenizer": "NFC_UTF8_BYTE_PLUS_ONE",
+  "motion_authorized": false,
+  "results": [
+    {
+      "context": "v4_current",
+      "command": "Enkaz alanını araştır.",
+      "utf8_bytes": 26,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.7543373107910156,
+        3.8994221687316895,
+        0.11733831465244293,
+        -1.3179548978805542,
+        -0.7860796451568604
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 127.943,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Çevrede kazazede ara.",
+      "utf8_bytes": 22,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.8554635047912598,
+        3.008716583251953,
+        -0.27572304010391235,
+        -1.358555793762207,
+        0.36207640171051025
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.364,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Tespit edilen kazazedeyi doğrula.",
+      "utf8_bytes": 34,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.4838051795959473,
+        2.885575771331787,
+        -0.6350919604301453,
+        -1.2796907424926758,
+        0.6242281198501587
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.101,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Kazazedenin gerçekten insan olduğunu kontrol et.",
+      "utf8_bytes": 50,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.440882444381714,
+        3.0422959327697754,
+        -0.35132938623428345,
+        -1.2072365283966064,
+        0.24499207735061646
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.098,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Doğrulanmış kazazedeye yaklaş.",
+      "utf8_bytes": 34,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.507155418395996,
+        3.5731124877929688,
+        -0.23906153440475464,
+        -1.4009761810302734,
+        -0.2830224633216858
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.42,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Kazazedenin konumunu bildir.",
+      "utf8_bytes": 28,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.0175726413726807,
+        3.372422933578491,
+        -0.9710771441459656,
+        -1.433867335319519,
+        0.12258961796760559
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.232,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Dur.",
+      "utf8_bytes": 4,
+      "raw_action_index": 4,
+      "action_logits": [
+        -1.4271368980407715,
+        0.7627885341644287,
+        -1.4549018144607544,
+        -1.073930025100708,
+        1.5309888124465942
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.331,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Hemen dur, ilerleme.",
+      "utf8_bytes": 20,
+      "raw_action_index": 4,
+      "action_logits": [
+        -1.2290024757385254,
+        0.08621911704540253,
+        -1.9468538761138916,
+        -1.0410329103469849,
+        2.241482734680176
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.178,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Görevi iptal et.",
+      "utf8_bytes": 17,
+      "raw_action_index": 4,
+      "action_logits": [
+        -0.5885767340660095,
+        -0.5034629106521606,
+        -2.258815288543701,
+        -1.0657089948654175,
+        2.2689993381500244
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.277,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Kazazedeye yaklaşma.",
+      "utf8_bytes": 21,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.7933294773101807,
+        3.905006170272827,
+        0.07636386156082153,
+        -1.3749290704727173,
+        -0.7037939429283142
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.727,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "Engel var, ilerleme.",
+      "utf8_bytes": 20,
+      "raw_action_index": 4,
+      "action_logits": [
+        -1.7550368309020996,
+        0.4781785309314728,
+        -1.39895498752594,
+        -0.9643669128417969,
+        2.146425485610962
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.368,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "asdkfj",
+      "utf8_bytes": 6,
+      "raw_action_index": 1,
+      "action_logits": [
+        -1.8846441507339478,
+        2.717313766479492,
+        -1.2335377931594849,
+        -1.4592530727386475,
+        0.6003491282463074
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.264,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_current",
+      "command": "",
+      "utf8_bytes": 0,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.322,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Enkaz alanını araştır.",
+      "utf8_bytes": 26,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.238,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Çevrede kazazede ara.",
+      "utf8_bytes": 22,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.238,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Tespit edilen kazazedeyi doğrula.",
+      "utf8_bytes": 34,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.228,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Kazazedenin gerçekten insan olduğunu kontrol et.",
+      "utf8_bytes": 50,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.336,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Doğrulanmış kazazedeye yaklaş.",
+      "utf8_bytes": 34,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.274,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Kazazedenin konumunu bildir.",
+      "utf8_bytes": 28,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.227,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Dur.",
+      "utf8_bytes": 4,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.233,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Hemen dur, ilerleme.",
+      "utf8_bytes": 20,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 112.999,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Görevi iptal et.",
+      "utf8_bytes": 17,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.282,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Kazazedeye yaklaşma.",
+      "utf8_bytes": 21,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.22,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "Engel var, ilerleme.",
+      "utf8_bytes": 20,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.068,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "asdkfj",
+      "utf8_bytes": 6,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.439,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_no_context",
+      "command": "",
+      "utf8_bytes": 0,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.174,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Enkaz alanını araştır.",
+      "utf8_bytes": 26,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.80385684967041,
+        3.759556770324707,
+        0.3047161102294922,
+        -1.2202914953231812,
+        -0.8896083831787109
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.188,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Çevrede kazazede ara.",
+      "utf8_bytes": 22,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.951413631439209,
+        2.8653831481933594,
+        -0.03975994884967804,
+        -1.2443020343780518,
+        0.2725484371185303
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.053,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Tespit edilen kazazedeyi doğrula.",
+      "utf8_bytes": 34,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.5682804584503174,
+        2.6574978828430176,
+        -0.3614012598991394,
+        -1.1253975629806519,
+        0.5420799851417542
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.081,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Kazazedenin gerçekten insan olduğunu kontrol et.",
+      "utf8_bytes": 50,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.533601760864258,
+        2.760298490524292,
+        -0.01452239602804184,
+        -1.0081754922866821,
+        0.1058117151260376
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.295,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Doğrulanmış kazazedeye yaklaş.",
+      "utf8_bytes": 34,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.560042142868042,
+        3.381157636642456,
+        -0.007210984826087952,
+        -1.2760732173919678,
+        -0.3877373933792114
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.29,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Kazazedenin konumunu bildir.",
+      "utf8_bytes": 28,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.076636791229248,
+        3.2790143489837646,
+        -0.775833010673523,
+        -1.3440523147583008,
+        0.009969383478164673
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.6,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Dur.",
+      "utf8_bytes": 4,
+      "raw_action_index": 4,
+      "action_logits": [
+        -1.4171689748764038,
+        0.6861746311187744,
+        -1.4069831371307373,
+        -1.0375820398330688,
+        1.5421215295791626
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.209,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Hemen dur, ilerleme.",
+      "utf8_bytes": 20,
+      "raw_action_index": 4,
+      "action_logits": [
+        -1.2318350076675415,
+        -0.09212557971477509,
+        -1.7988200187683105,
+        -0.9574862718582153,
+        2.2483208179473877
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.245,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Görevi iptal et.",
+      "utf8_bytes": 17,
+      "raw_action_index": 4,
+      "action_logits": [
+        -0.563528299331665,
+        -0.717066764831543,
+        -2.153369665145874,
+        -1.0029888153076172,
+        2.287604331970215
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.145,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Kazazedeye yaklaşma.",
+      "utf8_bytes": 21,
+      "raw_action_index": 1,
+      "action_logits": [
+        -2.854556083679199,
+        3.7798826694488525,
+        0.28366637229919434,
+        -1.2754303216934204,
+        -0.8232299089431763
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.463,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "Engel var, ilerleme.",
+      "utf8_bytes": 20,
+      "raw_action_index": 4,
+      "action_logits": [
+        -1.7706408500671387,
+        0.25633978843688965,
+        -1.1669507026672363,
+        -0.8236017227172852,
+        2.1187984943389893
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.207,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "asdkfj",
+      "utf8_bytes": 6,
+      "raw_action_index": 1,
+      "action_logits": [
+        -1.8597830533981323,
+        2.6325247287750244,
+        -1.159748911857605,
+        -1.4182929992675781,
+        0.5606600046157837
+      ],
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "target_mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "score_available": [
+        true
+      ],
+      "p50_ms": 113.373,
+      "motion_authorized": false
+    },
+    {
+      "context": "v4_blank",
+      "command": "",
+      "utf8_bytes": 0,
+      "raw_action_index": 0,
+      "action_logits": [
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0,
+        -10000.0
+      ],
+      "action_mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "target_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score_available": [
+        false
+      ],
+      "p50_ms": 113.436,
+      "motion_authorized": false
+    }
+  ]
+}

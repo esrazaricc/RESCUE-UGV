@@ -1,0 +1,20 @@
+{
+  "world_file": "rescue_thermal_world_optimized_v1.sdf",
+  "world_sha256": "2d30bca34dec2614de1e5133c37f4b70569c0385131ac78bfda6dfd119ecdef5",
+  "wheel_separation_m": 0.76,
+  "tf_frames": [
+    "map",
+    "rescue_ugv/odom",
+    "rescue_ugv/chassis"
+  ],
+  "sha256": {
+    "config/rescue_slam_params.yaml": "b391bd6e20f582db009325e97f10aa247996be002e56566a3ffb7d0bbb17b90b",
+    "config/rescue_nav2_params_rpp.yaml": "367f994006798a5cd799ad0571ce1c116096e4444c8681f9bee907071362ad51",
+    "launch/rescue_nav2_low_lidar_rpp.launch.py": "bdb1e105b22cfb953238f59b0921600ce145ee409319d5b7cfa104831b86c296",
+    "launch/rescue_slam_startup_gate.py": "ebc98c2614066a9283652e6f3897d45171ff91a6898c43830701cc098fa32951",
+    "launch/rescue_navigation_launch.py": "8a19a5965665bb23a22dfd087e5fc81965c2b457b965f5c6478472b8beadd69d",
+    "scripts/rescue_odom_tf.py": "9e190eeceebe0ca2c501e59f837b6a6cc5c68f0e950c92e5ab2ccc4b0d81cd46",
+    "scripts/rescue_nav2_watchdog_bridge.py": "517a1cbe24c86600a19b6bb267858ea052c14943e50cba9ae002cd56cc959066",
+    "scripts/safety_watchdog_v2.py": "d399dc53f9d29c0882aefac8cac3b0b59d89910875d969db5bf58e6916ffdf18"
+  }
+}

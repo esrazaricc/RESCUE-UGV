@@ -1,0 +1,6 @@
+{
+  "supervisor_copy": "/home/esra/rescue_supervisor_integration_202439/rescue_global_final/search_supervisor_a4571ffa5a",
+  "server_wait_s": 35,
+  "max_discovery_retries": 3,
+  "original_sources_modified": false
+}

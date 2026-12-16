@@ -1,0 +1,7 @@
+# R17.3 • A003 gözlem deneyi
+
+bash baslat.sh ile WSL'de çalışır. R17.2 ile aynı ROS 2 Jazzy, Gazebo, SciPy ve ONNX ortamlarını kullanır. R172 kaydının beş 80° görünümü ve R171 kaydının tek 40° zoom görünümü pakette. Aynı görüntüdeki sıcak piksellerin medyanı çevresinden 160 ve 96 piksel genişliğinde kare RGB bölgeleri alınır. Modelin 0,50 güven eşiği korunur. Kutular orijinal koordinatlara taşınır ve termal, derinlik testleri tam görüntü üzerinde tekrarlanır. Dar açı deneyseldir. Kırpma yeni piksel bilgisi üretmez. Seçim termal veriye bağlı olduğu için bağımsız doğrulama sayılmaz.
+
+Ardından A003 için daha önce denenmiş L080 konumunda aynı yatay yön ve 80° görüş açısıyla 33, 60, 90, 120 cm sanal optik yükseklikleri karşılaştırılır. Üç yüksek konum donanım varsayımıdır. Görüş için yapılan deney Nav2 erişilebilirliğini veya kimliği doğrulamaz. Tahmini harita dönüşümü kullanılır. Robot hareket etmez. Ayrı dünya kopyası, domain 67 ve ayrı Gazebo bölmesi kullanılır. Orijinal dünya özeti uyuşmazsa yeni simülasyon başlamaz.
+
+bash baslat.sh --replay yalnızca kayıtlı veriyi işler. ROS gerektirmez. Gemstone veya WSL üzerinde Python 3, NumPy, Pillow, ONNX Runtime gerekir. SciPy isteğe bağlıdır. Çıkarım CPU'dadır. R173_*.zip Windows Downloads veya HOME altındadır. replay.json çevrimdışı karşılaştırmadır. report.json ve views.png yeni simülasyona aittir. FULL_RGB tam kareyi, CROP kırpılmış bölgeyi, RGB_T_D aynı adayda üçlü desteği sayar. Ayrı kırpmalar ve termal kümeler kişi olarak toplanmaz. STOP denetim dosyaları önceki sürümden gelir ve bu deneye dahil edilmez.

@@ -1,0 +1,41 @@
+{
+  "schema_version": "rescue_aerial_cascade_v5",
+  "runtime_config": "config.json",
+  "scan_model": {
+    "name": "hava_yolo11n_320",
+    "path": "models/hava_320.onnx",
+    "sha256": "6a53d8f2493ef89778b9167338286f93d7c77b81fafb989e5fdd46cc1e4dc47c",
+    "imgsz": 320
+  },
+  "verify_model": {
+    "name": "hava_yolo11n_640",
+    "path": "models/hava_yolo11n_640.onnx",
+    "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+    "imgsz": 640
+  },
+  "verify_policy": "supported_thermal",
+  "match_gate_px": 15.0,
+  "_source": "Iki model ayni agirliklar (Arzu_V4_Teslim/models/hava_alternatifler/hava_320.onnx = 640 modelinin 320 girisli disa aktarimi). Esikler (conf 0.10, nms 0.30, termal/derinlik) config.json aerial bolumunden aynen; 320 icin yeni esik secilmedi. match_gate_px = config.json aerial.match.center_gate_px. Esra 13.12.2026: Gemstone'da 320 FP32, 640'tan 2.85 kat hizli; 8 karede 24/24 referans aday korundu.",
+  "localization": {
+    "map_frame_id": "map",
+    "camera_optical_frame_id": "aerial_recon/sensor_link/aerial_rgb_optical",
+    "intrinsics_fx_fy_cx_cy": [554.2562584220407, 554.2562584220407, 319.5, 319.5],
+    "_source": "Sevde dunyasi aerial_recon kamerasi: 640x640, HFOV 60 derece (fx = 320 / tan(30 derece)), cx = cy = (W-1)/2 (Arzu_V4_Teslim/tools/aerial.py, bilinen 3 kazazedeyle dogrulanmis)",
+    "static_tf_map_from_optical": {
+      "xyz": [0.0, 0.0, 30.0],
+      "quat_xyzw": [0.7071067811865476, -0.7071067811865476, 0.0, 0.0],
+      "_source": "Simulasyon kamerasi sabit (0, 0, 30) asagi bakis: goruntu yukarisi = map +x, sagi = map -y. Gercek IHA'da bu TF yerine zaman damgali map -> kamera TF'i add_transform ile verilir."
+    },
+    "tf_max_interpolation_gap_s": 0.5,
+    "tf_max_extrapolation_s": 0.1,
+    "ground_z_m": 0.0,
+    "pixel_sigma_px": 2.0,
+    "depth_sigma_m": 0.1,
+    "ground_plane_sigma_m": 0.3,
+    "tf_sigma_xy_m": 0.1,
+    "tf_sigma_z_m": 0.1,
+    "tf_sigma_attitude_deg": 1.0,
+    "body_center_sigma_m": 0.45,
+    "_sigma_source": "Onbilgi degerleri (test verisine gore ayarlanmadi): piksel 2 px; derinlik 0.1 m; TF konum 0.1 m ve tutum 1 derece (IHA otopilot tahmini mertebesi); gorunen bolge merkezi ile govde merkezi farki yatan insan yarim boyu (~0.85 m) / ~2."
+  }
+}

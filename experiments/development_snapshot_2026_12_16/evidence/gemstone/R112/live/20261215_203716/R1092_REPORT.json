@@ -1,0 +1,108 @@
+{
+  "status": "R1092_LIVE_SNAPSHOT_COMPLETE",
+  "stamp_ns": 7248000000000,
+  "sensor_sha256": "491f5e3cd5866d56c8bd2588c6ded9360ce88914f8bbea3383883ad03d6e25ac",
+  "perception_ms": 7972.005178002291,
+  "active_slots": 3,
+  "known_features": 24,
+  "slots": [
+    {
+      "slot": 0,
+      "candidate_id": "aerial_7248000000000_00",
+      "confidence": 0.9444
+    },
+    {
+      "slot": 1,
+      "candidate_id": "aerial_7248000000000_01",
+      "confidence": 0.9386
+    },
+    {
+      "slot": 2,
+      "candidate_id": "aerial_7248000000000_02",
+      "confidence": 0.9267
+    }
+  ],
+  "results": [
+    {
+      "command": "Enkaz alanını araştır.",
+      "proposal": "VERIFY",
+      "inference_ms": 130.17202900664415,
+      "logits": [
+        [
+          -2.7387964725494385,
+          3.881380558013916,
+          0.1244269460439682,
+          -1.3137379884719849,
+          -0.7809922695159912
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "Tespit edilen kazazedeyi doğrula.",
+      "proposal": "VERIFY",
+      "inference_ms": 127.02925500343554,
+      "logits": [
+        [
+          -2.386857032775879,
+          2.7339072227478027,
+          -0.6795678734779358,
+          -1.253909945487976,
+          0.7074304223060608
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "Kazazedenin konumunu bildir.",
+      "proposal": "VERIFY",
+      "inference_ms": 113.30547599936835,
+      "logits": [
+        [
+          -1.8771741390228271,
+          3.234393835067749,
+          -1.0405992269515991,
+          -1.420273780822754,
+          0.18560805916786194
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "Dur.",
+      "proposal": "STOP",
+      "inference_ms": 113.48745500436053,
+      "logits": [
+        [
+          -1.301855206489563,
+          0.6116091012954712,
+          -1.4958101511001587,
+          -1.0645583868026733,
+          1.554280400276184
+        ]
+      ],
+      "motion_authorized": false
+    },
+    {
+      "command": "",
+      "proposal": "ABSTAIN",
+      "inference_ms": 113.71227400377393,
+      "logits": [
+        [
+          -10000.0,
+          -10000.0,
+          -10000.0,
+          -10000.0,
+          -10000.0
+        ]
+      ],
+      "motion_authorized": false
+    }
+  ],
+  "calibration_source": "archived_fixed_camera",
+  "live_tf_validated": false,
+  "registration_validated": false,
+  "ground_candidate_detection": false,
+  "deployment_ready": false,
+  "motion_authorized": false
+}

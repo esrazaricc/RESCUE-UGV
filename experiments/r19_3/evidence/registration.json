@@ -1,0 +1,40 @@
+{
+  "status": "GEOMETRY_CANDIDATE",
+  "source": "R193_5IUdGxSe",
+  "aerial_stamp_ns": 526000000000,
+  "aerial_obstacle_points": 93744,
+  "slam_occupied_cells": 461,
+  "world_from_map": {
+    "xy_m": [
+      -12.811668992216063,
+      -1.2172477915920514
+    ],
+    "yaw_deg": -0.23973600680737944
+  },
+  "median_nn_error_m": 0.01901705851237333,
+  "p90_nn_error_m": 0.07326707532180494,
+  "within_025_fraction": 0.9587852494577006,
+  "occupied_coverage_fraction": 0.9869848156182213,
+  "spatial_subset_median_m": 0.01786789760349632,
+  "objective": 0.10801776918016638,
+  "alternative_cost_gap": 0.2257837667014348,
+  "distinct_alternative": {
+    "xy_m": [
+      1.7491047703483282,
+      1.496820146029127
+    ],
+    "yaw_deg": 144.97323839155686
+  },
+  "ground_truth_used": false,
+  "registration_validated": false,
+  "localization_validated": false,
+  "motion_authorized": false,
+  "limitations": [
+    "offline prototype; uses simulated camera calibration and world-frame extrinsics",
+    "flat floor z=0 and obstacle height >0.35 m assumptions",
+    "nearest obstacle distance is not victim position accuracy",
+    "spatial subset is not independent of coarse search",
+    "search and ambiguity gate are heuristic; repeated geometry can cause false matches",
+    "no live TF, no navigation or movement, no independent world validation"
+  ]
+}

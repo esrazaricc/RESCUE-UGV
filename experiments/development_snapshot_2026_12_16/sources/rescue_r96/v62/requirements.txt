@@ -1,0 +1,10 @@
+# Runtime (test edilen surumler; Python 3.12.3, Linux x86_64 / WSL2)
+numpy==2.5.5
+pillow==13.0.0
+onnxruntime==1.32.0
+scipy==1.18.1
+
+# Yalnizca testler / regresyon / benchmark icin (runtime'a gerekmez)
+pytest==9.2.0
+psutil==7.2.2
+opencv-python-headless==5.1.0.95

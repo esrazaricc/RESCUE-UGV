@@ -1,0 +1,12 @@
+{
+  "instruction": "Enkazdaki kazazedeyi bul, g\u00fcvenli \u015fekilde yakla\u015f ve yan\u0131nda dur.",
+  "language_action": "APPROACH",
+  "language_policy": "rules",
+  "simulation_only": true,
+  "stop_clearance_m": 1.1,
+  "route_clearance_m": 1.0,
+  "stop_radius_m": 0.25,
+  "max_route_m": 6.0,
+  "long_stage_m": 4.8,
+  "short_stage_m": 2.4
+}

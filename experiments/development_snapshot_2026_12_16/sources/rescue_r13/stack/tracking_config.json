@@ -1,0 +1,241 @@
+{
+  "schema_version": "rescue_target_tracking_v3",
+  "config_version": "V6.1",
+  "config_changes_v6_1": "V6 -> V6.1: esik, belirsizlik siniri, hareket guvenligi ve YOLO esigi (0.50) DEGISMEDI. Kod: tekrarlanan icerikte TTL uygulanir (victim_tracker._content_repeat; Esra V5.2 duzeltmesi); suresi dolmus iz varis dogrulamasi veremez (approach.criteria.track_not_expired). Kalibrasyon (reports/V61_CALIBRATION.json): model sigma ve yanlilik duzeltmesi degistirilmedi.",
+  "runtime_config": "config.json",
+  "runtime_profile": "validation",
+  "note": "Tum degerler onceden (sensor geometrisi, Nav2 hiz sinirlari, Gemstone ~0.71 s zinciri) secildi; simulasyon test kayitlarina gore AYARLANMADI. Degistirilebilir.",
+  "frames": {
+    "odom_frame_id": "rescue_ugv/odom",
+    "base_frame_id": "rescue_ugv/chassis",
+    "camera_frame_id": "rescue_ugv/chassis/front_camera",
+    "optical_frame_id": "rescue_ugv/chassis/front_camera_optical",
+    "source": "Esra V3 cevabi: /model/rescue_ugv/odometry ve map -> rescue_ugv/chassis; rescue_odom_tf.py (rescue_ugv/odom -> rescue_ugv/chassis); STATIONARY_CAPTURE.json kamera frame adlari"
+  },
+  "camera": {
+    "image_hw": [
+      240,
+      320
+    ],
+    "intrinsics_fx_fy_cx_cy": [
+      190.68057512399065,
+      190.68057512399065,
+      159.5,
+      119.5
+    ],
+    "base_from_camera_xyz_m": [
+      0.36,
+      0.0,
+      0.12
+    ],
+    "base_from_camera_rpy_rad": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "depth_model": "planar_z_along_optical_axis",
+    "source": "Kalibre robot (sevde_delivery/worlds/rescue_thermal_world_aerial_odom_calib_v1.sdf): front_camera, thermal_camera, victim_depth_camera pozu 0.36 0 0.12 0 0 0; 320x240, HFOV 1.3962634"
+  },
+  "pose": {
+    "max_interpolation_gap_s": 0.25,
+    "max_extrapolation_s": 0.05,
+    "buffer_horizon_s": 30.0,
+    "note": "Sensor zaman damgasindaki poz iki odometri ornegi arasinda enterpole edilir; aralik disinda en fazla 50 ms en yakin poz."
+  },
+  "observation": {
+    "warm_ck": [
+      30000,
+      31800
+    ],
+    "depth_range_m": [
+      0.1,
+      30.0
+    ],
+    "min_depth_pixels": 12,
+    "depth_inlier_band_m": 0.6,
+    "attach_margin_px": 4,
+    "rgb_core_fraction": 0.5,
+    "in_frame_merge_radius_m": 0.8,
+    "edge_margin_px": 2,
+    "occluder_window_expand": 0.25,
+    "occluder_margin_m": 0.3,
+    "occluder_min_height_m": 0.1,
+    "base_height_above_ground_m": 0.21,
+    "adjacent_ring_m": 0.3,
+    "adjacent_depth_band_m": 0.5,
+    "occluder_min_fraction": 0.15,
+    "center_offset_m": 0.15,
+    "pixel_sigma_px": 2.0,
+    "depth_sigma_base_m": 0.05,
+    "depth_sigma_quadratic_per_m": 0.005,
+    "center_sigma_full_m": 0.25,
+    "center_sigma_partial_m": 0.5,
+    "source": "warm_ck/depth_range/min_depth_pixels: V2 thermal_hypothesis ile ayni. Merkez: gorunen yuzeyden bakis isini boyunca 0.15 m (yatan insan yarim kalinligi ~0.19 m, human_geom.json). Belirsizlik: yarim govde boyu (~0.9 m) / 2 kismi gorunumde. base_height_above_ground_m: kalibre robot sasi z = 0.21 m. Bitisik ortucu halkasi 0.3 m, derinlik bandi 0.5 m (V3 ilk simulasyon kaydindan sonra eklenen mantik duzeltmesi; mevcut esikler degismedi).",
+    "max_human_extent_m": 2.2,
+    "max_human_top_height_m": 2.2,
+    "_geometry_source": "V4: insan icin geometrik uygunluk. Sicak/derinlik bolgesinin metrik boyutu ve zeminden ust yuksekligi <= 2.2 m (config.json ground.depth.max_physical_size_m, V1/evaluate_v4 sabiti). Asan gozlem hedef olusturmaz ('geometry_implausible_for_human'). Test verisine gore ayarlanmadi."
+  },
+  "association": {
+    "gate_chi2": 11.34,
+    "max_distance_m": 1.5,
+    "association_extra_sigma_m": 0.3,
+    "bearing_gate_px": 20,
+    "source": "chi2(3 sd) %99; 1.5 m: insan govde boyu (~1.8 m) icinde ayni hedef"
+  },
+  "lifecycle": {
+    "process_noise_m_per_sqrt_s": 0.03,
+    "lost_after_s": 1.5,
+    "ttl_s": 30.0,
+    "max_visible_misses": 6,
+    "visible_miss_max_range_m": 10.0,
+    "visible_miss_occlusion_margin_m": 0.5,
+    "reid_memory_s": 300.0,
+    "observation_validity_s": 60.0,
+    "report_expired_for_s": 10.0,
+    "max_history": 64,
+    "source": "lost_after_s ~2 Gemstone karesi (0.71 s); 6 gorunur kacirma ~4 s; ttl 30 s; 60 s'den eski gozlem dogrulamaya sayilmaz"
+  },
+  "confirmation": {
+    "min_observations": 3,
+    "min_rgb_thermal_observations": 2,
+    "min_time_span_s": 1.5,
+    "require_viewpoint_change": true,
+    "min_viewpoint_change_deg": 5.0,
+    "min_baseline_m": 0.5,
+    "source": "Esra V3 cevabi: farkli zaman damgalari ve mumkunse farkli gorus acilari; ayni kare tekrar sayilmaz"
+  },
+  "score": {
+    "w_rgb": 0.5,
+    "w_thermal": 0.3,
+    "w_depth": 0.2,
+    "note": "confidence_score = gecerli gozlemlerde ortalama(0.5*rgb_conf + 0.3*termal + 0.2*derinlik) * min(1, n/min_observations). Siralama icin; kalibre olasilik DEGILDIR."
+  },
+  "approach": {
+    "window_frames": 12,
+    "min_distinct_stamps": 12,
+    "min_multimodal_observations": 8,
+    "multimodal_sensors": [
+      "rgb",
+      "thermal",
+      "depth"
+    ],
+    "min_duration_s": 2.0,
+    "stationary_max_translation_m": 0.05,
+    "stationary_max_rotation_deg": 2.0,
+    "distance_band_m": [
+      1.8,
+      2.0
+    ],
+    "confidence_z": 1.96,
+    "_source": "Esra 13.12.2026: ana olcut rescue_ugv/chassis merkezi ile kazazede tahmini merkezi arasindaki yatay XY mesafe; 12 farkli zaman damgali kare, >= 8 gecerli multimodal gozlem, ayni ID, >= 2 s, robot duragan, medyan mesafe 1.8-2.0 m, belirsizlik ayri raporlanir; belirsizlik nedeniyle aralik guvenle soylenemiyorsa kesin ulasim isaretlenmez. Duraganlik esikleri ve multimodal tanimi (RGB+termal+derinlik) baslangic degerleridir; test sonuclarina gore ekiple dogrulanacak.",
+    "calibration_v5_inactive": {
+      "center_distance_bias_m": 0.18,
+      "sigma_a_m": 0.112,
+      "sigma_b_per_m": 0.0,
+      "_source": "V5: sim_test/tools/calib_approach_v5.py; kalibrasyon W1_P + W2_P + D2_P duruslari (18), dogrulama yeni S71 dunyasi P + Q duruslari (kalibrasyonda kullanilmadi): reports/V5_APPROACH_CALIBRATION.json. Medyan merkez mesafesinden bias cikarilir; belirsizlik sqrt(sigma_a^2 + (sigma_b*d)^2) ile pencere dagilimi birlesimi. Gercek robotta yeniden kalibre edilmelidir. V5 S71 dogrulamasi: bas/ayak tarafindan yaklasmada merkez 0.5-0.7 m kisa tahmin edildi ve kalibre sigma kapsamadi; bu yuzden gorunmeyen govde uzunlugu terimi eklendi: sigma_view = max(0, L - gorunen boyut medyani) / (2*sqrt(3)), L = 1.8 m (human_geom.json yatan govde boyu ~1.79 m).",
+      "body_length_prior_m": 1.8
+    },
+    "content_repeat_policy": "v6",
+    "v6": {
+      "enabled": true,
+      "center_distance_bias_m": 0.006,
+      "min_unique_observations": 1,
+      "_source": "V6 varis: mesafe = karenin govde-modeli merkezi (sigma = govde modeli isinsal sigmasi + yalniz benzersiz karelerden yayilim). bias: kalibrasyon kumesi (W1/W2/D2 P, S71 P/Q), 1.5-2.5 m, kenar disi tek kare mesafe hatasi ortalamasi +0.006 m (reports/V6_CENTER_CALIBRATION.json). Icerik tekrari: robot durgunsa durganlik/sure kaniti (bagimsiz olcum degil), hareketliyse donmus sensor. stationary_now: son iki kare arasi hiz <= 0.025 m/s ve <= 1 derece/s (kalibrasyon kayitlarinda durustan kalkista ilk karede varis iddiasi goruldu: reports/dev/V6dev_APPROACH_CAL.json).",
+      "stationary_now_max_speed_mps": 0.025,
+      "stationary_now_max_yaw_rate_dps": 1.0
+    }
+  },
+  "v5": {
+    "edge_guard_px": 16,
+    "edge_observation_can_create_target": false,
+    "min_full_view_extent_m": 1.0,
+    "require_size_verified_for_confirmation": true,
+    "split_rgb_box_by_thermal_components": true,
+    "ambiguous_association_ratio": 3.0,
+    "_source": "V5 (Esra 13.12.2026 V5 istegi). edge_guard_px: goruntu genisliginin %5'i (320 px -> 16 px); kenara bu kadar yakin kutu kismen goruntu disinda sayilir, tek basina yeni hedef acmaz (episode_069: donus sirasinda sol kenarda 4-6 px yuksekliginde kutu). min_full_view_extent_m: yetiskin insanin en kucuk duruşu (yere oturan/kivrilmis) ~1.0 m; tam gorunen (kenar/ortulme yok) bir gozlemde sicak bolgenin metrik boyutu bu degere ulasmadikca hedef MULTI_OBSERVATION_CONFIRMED olmaz. Bolme: bir RGB kutusundaki termal bolgeler birbirinden in_frame_merge_radius_m'den uzaksa ayri gozlem. Belirsiz iliskilendirme: gozlem, atanmamis baska bir hedefe maliyet orani ambiguous_association_ratio icinde yakinsa hicbir hedefi guncellemez. Degerler fiziksel/sensor onbilgisinden secildi; simulasyon test kayitlarina gore ayarlanmadi.",
+    "min_full_view_observations": 3,
+    "_size_rule": "Boyut kurali yalniz olumsuz kanitla calisir: hedef >= min_full_view_observations (3, confirmation.min_observations ile ayni) kez tam gorundu ve hicbirinde boyut >= min_full_view_extent_m olmadiysa TOO_SMALL_FOR_HUMAN -> dogrulanmaz. Hic tam gorunmeyen (ortulu/kenar) hedefte boyut bilinmez, dogrulamayi engellemez. Ilk surum (en az bir tam gorunumde boyut sart) D2'de ortulu gercek kazazedelerin hicbirini dogrulamadigi icin bu bicime getirildi; esik degeri (1.0 m) degistirilmedi.",
+    "split_cell_m": 0.3,
+    "_split_3d": "V5: tek termal bolge icinde 3B (optik x, derinlik) 0.3 m izgarada 8-bagli kumeler; iki kume ancak aralarinda en az ~0.6 m bosluk varsa ayrilir (yan yana yatan iki kazazede arasi ~0.7 m: 1.2 m merkez araligi - ~0.5 m govde genisligi). Merkezleri in_frame_merge_radius_m (0.8 m) icindeki parcalar ayni kazazededir. Ilk deneme 0.15 m idi; tek nesneleri parcaladigi icin (ID degisimi 39 -> 148, yeni dogrulanmis YP) degistirildi: reports/trial_split_cell_0.15/. Ikinci deneme (0.3 m, parca boyutu sarti yok) sicak nesne kirintilarindan dogrulanmis YP uretti (reports/trial_split_cell_0.3_no_min_extent/); bu yuzden 3B parca ancak boyutu >= split_min_part_extent_m (0.5 m = insan alt siniri 1.0 m'nin yarisi) ise ayri sayilir. Ucuncu deneme (0.3 m + 0.5 m parca siniri) W1 pair_a'yi yine ayiramadi ve W1/W2'de ID degisimini 18'den 39'a, dogrulanmis YP'yi 4'ten 7'ye cikardi (reports/trial_ablation_*). Bu nedenle 3B bolme VARSAYILANDA KAPALI (split_3d_enabled=false); yalniz ayri termal bolgelerle bolme acik.",
+    "split_min_part_extent_m": 0.5,
+    "split_3d_enabled": false,
+    "_size_rule_v6": "V6'da min_full_view_extent_m kullanilmaz; human_body_consistency etkin."
+  },
+  "map": {
+    "map_frame_id": "map",
+    "max_interpolation_gap_s": 1.0,
+    "max_extrapolation_s": 0.5,
+    "buffer_horizon_s": 120.0,
+    "tf_sigma_xy_m": 0.05,
+    "tf_sigma_yaw_deg": 1.0,
+    "_source": "map -> rescue_ugv/odom (SLAM) TF'i sensor zaman damgasinda enterpole edilir; SLAM duzeltmesi seyrek yayinlandigi icin aralik 1 s, en yakin poz 0.5 s. TF belirsizligi (SLAM) baslangic degeridir; Sahra/Sevde SLAM kovaryansi geldiginde degistirilmelidir.",
+    "max_tf_age_s": 0.2,
+    "require_validation": true,
+    "_source_v6": "V6: max_tf_age_s = ekibin slam_toolbox transform_timeout degeri (0.2 s); require_validation: SLAM kaynagi set_map_validation(True, neden) ile dogrulanmadikca map konumu reliable degil."
+  },
+  "body_model": {
+    "enabled": true,
+    "length_m": 1.76,
+    "length_sigma_m": 0.08,
+    "width_m": 0.79,
+    "width_sigma_m": 0.06,
+    "side_lying_width_m": 0.37,
+    "side_lying_top_m": 0.55,
+    "upright_top_m": 0.87,
+    "sitting_depth_m": 0.88,
+    "sitting_depth_sigma_m": 0.08,
+    "full_length_fraction": 0.85,
+    "end_on_max_angle_deg": 35.0,
+    "end_on_extra_sigma_m": 0.08,
+    "depth_margin_m": 0.3,
+    "residual_sigma_m": 0.031,
+    "_source": "V6 govde merkezi modeli. Onbilgi: sim insan modelleri (sim_test/sim/human_geom.json): yatan boy 1.73-1.79 m, en 0.76-0.81 m, ust 0.36-0.39 m; yan yatan en 0.36-0.39 m, ust 0.76-0.80 m; oturan 0.66 x 0.88 m, ust 0.95 m. Boy/en std 0.10 m (yetiskin degiskenligi onbilgisi). residual_sigma_m kalibrasyon kumesinde (W1/W2/D2/S71 P-Q) olculur; bagimsiz test S71 A/B/O/F kayitlaridir. Kalibrasyon deneyinden sonra (reports/V6_CENTER_CALIBRATION*.json): oturan gizli derinlik onbilgisi 0.66 -> 0.88 m (oturan modelin onden boyu, human_geom y -0.70..0.18); kisa gorunumde bas/ayak ayrimi bakis isinina dik genislik <= govde eni + 0.10 m ve ortulme yok. Sigma onbilgileri: yetiskin boy std 0.08 m, govde eni std 0.06 m (antropometrik degiskenlik), bas/ayak belirsizligi 0.08 m; residual_sigma_m = kalibrasyon kumesi 1.5-2.5 m tek kare mesafe hatasi std'si (0.031 m).",
+    "end_on_width_margin_m": 0.1
+  },
+  "two_body_split": {
+    "enabled": true,
+    "length_m": 1.76,
+    "width_m": 0.79,
+    "margin_m": 0.15,
+    "_source": "V6: tek sicak bolge tek yatan govdeyle (L x W, body_model onbilgisi) geometrik olarak uyumsuzsa (isin yonu kaplami e_r, isina dik kaplam e_c ile birlikte tek govdenin verebileceginden margin_m fazla) isin boyunca iki sinifa (Otsu) ayrilir; sinif ortalamalari arasi >= min_center_separation_m olmali. margin 0.15 m: 2-98 yuzdelik kaplam + olcum gurultusu payi; kalibrasyon kaydi W1 pair_a tanisinda secildi (e_r 1.9, e_c 2.0; reports/V6_PAIR_DIAG). Bagimsiz test: S71 O ve S71 H pair_b. Gelistirme kumesi ablasyonundan sonra (reports/dev): bolme kazazede + yanindaki sicak nesneyi de ayiriyordu; sicak nesne parcasi 'kisi' kutusunu miras alip dogrulaniyordu. Artik iki parca da human_body_consistency durus modeline uymali.",
+    "min_center_separation_m": 0.6,
+    "require_both_parts_human_consistent": true
+  },
+  "identity": {
+    "merge_m": 0.6,
+    "duplicate_m": 1.0,
+    "ambiguity_hold_s": 3.0,
+    "_source": "V6 kimlik sozlesmesi. merge_m 0.6: iki ayri kazazedenin merkezleri yan yana yatista en az ~1.0 m (govde eni 0.8 m + aralik); 0.6 m icinde ve hic birlikte gorulmemis izler ayni kazazede parcasi kabul edilir. 0.6-1.0 m arasi olasi kopya: birlestirilmez, dogrulama gerekir. ambiguity_hold_s: belirsiz eslesmeden sonra kimligin dogrulama gerektirdigi sure.",
+    "spread_min_observations": 4,
+    "spread_window": 20
+  },
+  "human_body_consistency": {
+    "enabled": true,
+    "postures": {
+      "lying": {
+        "top_m": [
+          0.2,
+          0.55
+        ],
+        "min_horizontal_extent_m": 0.75
+      },
+      "side_lying": {
+        "top_m": [
+          0.55,
+          0.9
+        ],
+        "min_horizontal_extent_m": 1.2
+      },
+      "sitting": {
+        "top_m": [
+          0.85,
+          1.1
+        ],
+        "min_horizontal_extent_m": 0.6
+      }
+    },
+    "_source": "V6: V5'teki tek 1.0 m boyut esigi yerine insan durus modellerine uyum (gorunen sicak bolgenin zeminden ust yuksekligi ve zemindeki izdusum kosegeni). Onbilgi human_geom.json: yatan ust 0.36-0.39 m, boy 1.73-1.79; yan yatan ust 0.76-0.80, boy 1.73-1.79; oturan ust 0.95, 0.66 x 0.88. Kismi/kivrilmis gorunum icin boy alt siniri yatan 0.75 (yaklasik yarim govde), yan yatan 1.2, oturan 0.6; ust yukseklik araliklari onbilgiye +/- pay. Kural yalniz tam gorunen gozlemde degerlendirilir; ortulu/kenar hedefi engellemez (V5 kurali). Kalibrasyon kaydi tanisi: reports/dev/V6dev_SIZE_*.json. Gelistirme kumesi tanisindan sonra (W1/W2; reports/dev): tek tutarli kare dogrulama icin yetmez; tam gorunumlerin >= %50'si ve en az 2'si tutarli olmali (kopek 1/76, su kabi 4/16 tutarliydi). Komsu ortucu halkasinda insan bandindaki sicak pikseller ortucu sayilmaz (bolunmus beton parcalari birbirini ortucu sayiyordu).",
+    "min_consistent_views": 2,
+    "consistent_fraction": 0.5
+  }
+}

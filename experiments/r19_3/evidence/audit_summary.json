@@ -1,0 +1,60 @@
+{
+  "source_archive": "R193_5IUdGxSe(1).zip",
+  "source_sha256": "540e45301c2f9a35ae52d8f2d527efbedd6f2fcbcbb61932fb539d2c05f6695e",
+  "archive_integrity_ok": true,
+  "air_captures": 6,
+  "unique_air_npz_payloads": 1,
+  "confirmed_people": 0,
+  "stop_record_unchanged": true,
+  "stop_locked": true,
+  "stop_status": "STOPPED_ALTERNATIVE_PLANNED",
+  "stop_snapshot_matches": true,
+  "motion_authorized": false,
+  "registration_validated": false,
+  "plans": [
+    {
+      "task": "blind-a0f619e6edee",
+      "status": "PLAN_ONLY_PASSED",
+      "motion_authorized": false,
+      "restart_required": true,
+      "known_footprint_verified": true,
+      "unknown_footprint_samples": 0,
+      "hint_clearance_ok": true,
+      "route_length_m": 1.51,
+      "minimum_clearance_m": 1.967
+    },
+    {
+      "task": "blind-5aba27332192",
+      "status": "PLAN_ONLY_PASSED",
+      "motion_authorized": false,
+      "restart_required": true,
+      "known_footprint_verified": true,
+      "unknown_footprint_samples": 0,
+      "hint_clearance_ok": true,
+      "route_length_m": 1.41,
+      "minimum_clearance_m": 1.967
+    },
+    {
+      "task": "blind-a8c09698b808",
+      "status": "PLAN_ONLY_PASSED",
+      "motion_authorized": false,
+      "restart_required": true,
+      "known_footprint_verified": true,
+      "unknown_footprint_samples": 0,
+      "hint_clearance_ok": true,
+      "route_length_m": 1.498,
+      "minimum_clearance_m": 1.967
+    },
+    {
+      "task": "blind-119db32a133d",
+      "status": "PLAN_ONLY_PASSED",
+      "motion_authorized": false,
+      "restart_required": true,
+      "known_footprint_verified": true,
+      "unknown_footprint_samples": 0,
+      "hint_clearance_ok": true,
+      "route_length_m": 1.203,
+      "minimum_clearance_m": 1.967
+    }
+  ]
+}

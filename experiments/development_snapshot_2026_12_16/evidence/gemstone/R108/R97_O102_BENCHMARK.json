@@ -1,0 +1,122 @@
+[
+  {
+    "model": "hava_320.onnx",
+    "sha256": "6a53d8f2493ef89778b9167338286f93d7c77b81fafb989e5fdd46cc1e4dc47c",
+    "threads": 2,
+    "input_shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "output_shapes": [
+      [
+        1,
+        5,
+        2100
+      ]
+    ],
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "samples": 10,
+    "mean_ms": 359.59,
+    "p50_ms": 359.22,
+    "p95_ms": 361.07,
+    "max_ms": 361.23,
+    "fps": 2.781,
+    "finite_output": true,
+    "input_type": "synthetic_zero",
+    "motion_authorized": false
+  },
+  {
+    "model": "hava_320.onnx",
+    "sha256": "6a53d8f2493ef89778b9167338286f93d7c77b81fafb989e5fdd46cc1e4dc47c",
+    "threads": 4,
+    "input_shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "output_shapes": [
+      [
+        1,
+        5,
+        2100
+      ]
+    ],
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "samples": 10,
+    "mean_ms": 232.21,
+    "p50_ms": 231.5,
+    "p95_ms": 236.55,
+    "max_ms": 237.27,
+    "fps": 4.307,
+    "finite_output": true,
+    "input_type": "synthetic_zero",
+    "motion_authorized": false
+  },
+  {
+    "model": "hava_yolo11n_640.onnx",
+    "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+    "threads": 2,
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "output_shapes": [
+      [
+        1,
+        5,
+        8400
+      ]
+    ],
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "samples": 10,
+    "mean_ms": 1356.94,
+    "p50_ms": 1356.99,
+    "p95_ms": 1358.92,
+    "max_ms": 1359.01,
+    "fps": 0.737,
+    "finite_output": true,
+    "input_type": "synthetic_zero",
+    "motion_authorized": false
+  },
+  {
+    "model": "hava_yolo11n_640.onnx",
+    "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+    "threads": 4,
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "output_shapes": [
+      [
+        1,
+        5,
+        8400
+      ]
+    ],
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "samples": 10,
+    "mean_ms": 837.59,
+    "p50_ms": 836.26,
+    "p95_ms": 845.06,
+    "max_ms": 846.67,
+    "fps": 1.194,
+    "finite_output": true,
+    "input_type": "synthetic_zero",
+    "motion_authorized": false
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "samples": [
+    {
+      "xy_delta_m": 0.04978701697175336,
+      "yaw_delta_deg": 0.23973600680737045,
+      "predicted_world_xy": [
+        -12.811668992216063,
+        -1.2172477915920514
+      ],
+      "gazebo_xy": [
+        -12.77,
+        -1.1900000000000106
+      ],
+      "registration_validated": false,
+      "motion_authorized": false,
+      "stamp_ns": 538136000000,
+      "topic": "/world/rescue_disaster_30x30_v4/dynamic_pose/info"
+    },
+    {
+      "xy_delta_m": 0.04978701697175336,
+      "yaw_delta_deg": 0.23973600680737045,
+      "predicted_world_xy": [
+        -12.811668992216063,
+        -1.2172477915920514
+      ],
+      "gazebo_xy": [
+        -12.77,
+        -1.1900000000000106
+      ],
+      "registration_validated": false,
+      "motion_authorized": false,
+      "stamp_ns": 538359000000,
+      "topic": "/world/rescue_disaster_30x30_v4/dynamic_pose/info"
+    },
+    {
+      "xy_delta_m": 0.04978701697175336,
+      "yaw_delta_deg": 0.23973600680737045,
+      "predicted_world_xy": [
+        -12.811668992216063,
+        -1.2172477915920514
+      ],
+      "gazebo_xy": [
+        -12.77,
+        -1.1900000000000106
+      ],
+      "registration_validated": false,
+      "motion_authorized": false,
+      "stamp_ns": 538572000000,
+      "topic": "/world/rescue_disaster_30x30_v4/dynamic_pose/info"
+    }
+  ],
+  "xy_max_m": 0.04978701697175336,
+  "yaw_max_deg": 0.23973600680737045,
+  "registration_validated": false,
+  "motion_authorized": false
+}

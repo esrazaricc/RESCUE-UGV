@@ -1,0 +1,714 @@
+{
+  "machine": "aarch64",
+  "model_sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "samples": 30,
+  "unique_images": 1,
+  "median_ms": 1378.3801794997999,
+  "mean_ms": 1382.778200633038,
+  "motion_authorized": false,
+  "records": [
+    {
+      "sample": 1,
+      "timestamp_ns": 1797336008978131227,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.17,
+        "RH": 19.26,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 0
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1451.35,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 2,
+      "timestamp_ns": 1797336010358653231,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.17,
+        "RH": 19.24,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 1
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1376.2,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 3,
+      "timestamp_ns": 1797336011743019744,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.19,
+        "RH": 19.22,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1380.04,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 4,
+      "timestamp_ns": 1797336013133353956,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.19,
+        "RH": 19.24,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 3
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1385.9,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 5,
+      "timestamp_ns": 1797336014516694187,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.2,
+        "RH": 19.22,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 4
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1379.05,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 6,
+      "timestamp_ns": 1797336015901535426,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.21,
+        "RH": 19.24,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 5
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1380.61,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 7,
+      "timestamp_ns": 1797336017284502787,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.21,
+        "RH": 19.22,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 6
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1378.2,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 8,
+      "timestamp_ns": 1797336018664497124,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.22,
+        "RH": 19.22,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 7
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1375.58,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 9,
+      "timestamp_ns": 1797336020046643112,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.23,
+        "RH": 19.23,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 8
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.47,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 10,
+      "timestamp_ns": 1797336021426563801,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.24,
+        "RH": 19.2,
+        "status": "REFERANS_TOPLANIYOR",
+        "n": 9
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1375.13,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 11,
+      "timestamp_ns": 1797336022811067862,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.25,
+        "RH": 19.16,
+        "status": "REFERANSA_YAKIN",
+        "n": 10,
+        "score": 0.0251,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.69,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 12,
+      "timestamp_ns": 1797336024195546007,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.25,
+        "RH": 19.2,
+        "status": "REFERANSA_YAKIN",
+        "n": 11,
+        "score": 0.0159,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.18,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 13,
+      "timestamp_ns": 1797336025579778746,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.26,
+        "RH": 19.17,
+        "status": "REFERANSA_YAKIN",
+        "n": 12,
+        "score": 0.0148,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1376.92,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 14,
+      "timestamp_ns": 1797336026966674565,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.27,
+        "RH": 19.2,
+        "status": "REFERANSA_YAKIN",
+        "n": 13,
+        "score": 0.0146,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1379.33,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 15,
+      "timestamp_ns": 1797336028351160401,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.27,
+        "RH": 19.18,
+        "status": "REFERANSA_YAKIN",
+        "n": 14,
+        "score": 0.0076,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1376.11,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 16,
+      "timestamp_ns": 1797336029735513654,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.27,
+        "RH": 19.17,
+        "status": "REFERANSA_YAKIN",
+        "n": 15,
+        "score": 0.0098,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1376.31,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 17,
+      "timestamp_ns": 1797336031120798624,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.28,
+        "RH": 19.17,
+        "status": "REFERANSA_YAKIN",
+        "n": 16,
+        "score": 0.0122,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.11,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 18,
+      "timestamp_ns": 1797336032505895639,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.29,
+        "RH": 19.16,
+        "status": "REFERANSA_YAKIN",
+        "n": 17,
+        "score": 0.0198,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1376.77,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 19,
+      "timestamp_ns": 1797336033897859206,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.3,
+        "RH": 19.12,
+        "status": "REFERANSA_YAKIN",
+        "n": 18,
+        "score": 0.0205,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1383.13,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 20,
+      "timestamp_ns": 1797336035285581680,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.31,
+        "RH": 19.15,
+        "status": "REFERANSA_YAKIN",
+        "n": 19,
+        "score": 0.0223,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1378.72,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 21,
+      "timestamp_ns": 1797336036673497801,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.33,
+        "RH": 19.15,
+        "status": "REFERANSA_YAKIN",
+        "n": 20,
+        "score": 0.0237,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1378.56,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 22,
+      "timestamp_ns": 1797336038067431273,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.35,
+        "RH": 19.12,
+        "status": "REFERANSA_YAKIN",
+        "n": 21,
+        "score": 0.0358,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1384.43,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 23,
+      "timestamp_ns": 1797336039503131649,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.35,
+        "RH": 19.16,
+        "status": "REFERANSA_YAKIN",
+        "n": 22,
+        "score": 0.0241,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1417.4,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 24,
+      "timestamp_ns": 1797336040896625955,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.35,
+        "RH": 19.12,
+        "status": "REFERANSA_YAKIN",
+        "n": 23,
+        "score": 0.0109,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1383.22,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 25,
+      "timestamp_ns": 1797336042288691647,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.38,
+        "RH": 19.12,
+        "status": "REFERANSA_YAKIN",
+        "n": 24,
+        "score": 0.0273,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1381.89,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 26,
+      "timestamp_ns": 1797336043686810531,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.4,
+        "RH": 19.09,
+        "status": "REFERANSA_YAKIN",
+        "n": 25,
+        "score": 0.0411,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1387.26,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 27,
+      "timestamp_ns": 1797336045075526891,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.45,
+        "RH": 19.09,
+        "status": "REFERANSA_YAKIN",
+        "n": 26,
+        "score": 0.0767,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.63,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 28,
+      "timestamp_ns": 1797336046464310107,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.49,
+        "RH": 19.09,
+        "status": "REFERANSA_YAKIN",
+        "n": 27,
+        "score": 0.0806,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.35,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 29,
+      "timestamp_ns": 1797336047853382642,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.53,
+        "RH": 19.07,
+        "status": "REFERANSA_YAKIN",
+        "n": 28,
+        "score": 0.0807,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1377.43,
+      "environment_alert": false,
+      "motion_authorized": false
+    },
+    {
+      "sample": 30,
+      "timestamp_ns": 1797336049244713379,
+      "sensor": {
+        "sensor": "HDC2010",
+        "C": 35.54,
+        "RH": 19.0,
+        "status": "REFERANSA_YAKIN",
+        "n": 29,
+        "score": 0.0499,
+        "limit": 0.2
+      },
+      "camera_mode": "REPLAY",
+      "sensor_mode": "LIVE_IIO",
+      "candidate_count": 3,
+      "scores": [
+        0.9444,
+        0.9386,
+        0.927
+      ],
+      "inference_ms": 1379.35,
+      "environment_alert": false,
+      "motion_authorized": false
+    }
+  ]
+}

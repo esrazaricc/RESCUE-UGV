@@ -1,0 +1,257 @@
+{
+  "motion_authorized": false,
+  "registration_validated": false,
+  "frame": "world",
+  "confirmed_people": 0,
+  "search_complete": false,
+  "candidate_count": 3,
+  "unique_frames": 1,
+  "queue": [
+    {
+      "id": "A001",
+      "samples": [
+        {
+          "xy": [
+            -8.57,
+            10.727
+          ],
+          "radius": 1.814,
+          "camera": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "box": [
+            103.17,
+            472.03,
+            138.69,
+            487.06
+          ],
+          "score": 0.9444,
+          "stamp_ns": 521000000000
+        }
+      ],
+      "state": "NEEDS_GROUND_VIEW",
+      "arrival_verified": false,
+      "xy": [
+        -8.57,
+        10.727
+      ],
+      "observations": 1,
+      "radius95_max_m": 1.814,
+      "views": 1
+    },
+    {
+      "id": "A002",
+      "samples": [
+        {
+          "xy": [
+            9.489,
+            -10.414
+          ],
+          "radius": 1.819,
+          "camera": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "box": [
+            503.08,
+            135.26,
+            526.09,
+            150.29
+          ],
+          "score": 0.9386,
+          "stamp_ns": 521000000000
+        }
+      ],
+      "state": "NEEDS_GROUND_VIEW",
+      "arrival_verified": false,
+      "xy": [
+        9.489,
+        -10.414
+      ],
+      "observations": 1,
+      "radius95_max_m": 1.819,
+      "views": 1
+    },
+    {
+      "id": "A003",
+      "samples": [
+        {
+          "xy": [
+            -11.631,
+            -9.818
+          ],
+          "radius": 1.838,
+          "camera": [
+            0.0,
+            0.0,
+            30.0
+          ],
+          "box": [
+            488.21,
+            531.98,
+            511.95,
+            545.17
+          ],
+          "score": 0.9267,
+          "stamp_ns": 521000000000
+        }
+      ],
+      "state": "NEEDS_GROUND_VIEW",
+      "arrival_verified": false,
+      "xy": [
+        -11.631,
+        -9.818
+      ],
+      "observations": 1,
+      "radius95_max_m": 1.838,
+      "views": 1
+    }
+  ],
+  "frames": [
+    {
+      "stamp": 521000000000,
+      "duplicate": false,
+      "scan320": 3,
+      "verify640": 3,
+      "supported": 3,
+      "hypotheses": [
+        {
+          "candidate_id": "aerial_521000000000_00",
+          "status": "RGB_THERMAL_MATCHED",
+          "priority": 1,
+          "bbox_xyxy": [
+            103.17,
+            472.03,
+            138.69,
+            487.06
+          ],
+          "confidence": 0.9444,
+          "rgb_support": true,
+          "thermal_candidate": true,
+          "thermal_support": true,
+          "thermal_band_fraction": 1.0,
+          "valid_depth_fraction": 1.0,
+          "depth_valid": true,
+          "localization_ready": true,
+          "position_world_m": null,
+          "position_map_m": null,
+          "evidence": {
+            "bbox_from": "rgb_hava_640",
+            "thermal_bbox_xyxy": [
+              103.0,
+              472.0,
+              138.0,
+              487.0
+            ],
+            "thermal_centroid_uv": [
+              119.1,
+              479.6
+            ],
+            "thermal_pixels": 250,
+            "center_distance_px": 1.87
+          },
+          "reasons": []
+        },
+        {
+          "candidate_id": "aerial_521000000000_01",
+          "status": "RGB_THERMAL_MATCHED",
+          "priority": 1,
+          "bbox_xyxy": [
+            503.08,
+            135.26,
+            526.09,
+            150.29
+          ],
+          "confidence": 0.9386,
+          "rgb_support": true,
+          "thermal_candidate": true,
+          "thermal_support": true,
+          "thermal_band_fraction": 1.0,
+          "valid_depth_fraction": 1.0,
+          "depth_valid": true,
+          "localization_ready": true,
+          "position_world_m": null,
+          "position_map_m": null,
+          "evidence": {
+            "bbox_from": "rgb_hava_640",
+            "thermal_bbox_xyxy": [
+              503.0,
+              135.0,
+              526.0,
+              150.0
+            ],
+            "thermal_centroid_uv": [
+              514.2,
+              142.1
+            ],
+            "thermal_pixels": 182,
+            "center_distance_px": 0.81
+          },
+          "reasons": []
+        },
+        {
+          "candidate_id": "aerial_521000000000_02",
+          "status": "RGB_THERMAL_MATCHED",
+          "priority": 1,
+          "bbox_xyxy": [
+            488.21,
+            531.98,
+            511.95,
+            545.17
+          ],
+          "confidence": 0.9267,
+          "rgb_support": true,
+          "thermal_candidate": true,
+          "thermal_support": true,
+          "thermal_band_fraction": 1.0,
+          "valid_depth_fraction": 1.0,
+          "depth_valid": true,
+          "localization_ready": true,
+          "position_world_m": null,
+          "position_map_m": null,
+          "evidence": {
+            "bbox_from": "rgb_hava_640",
+            "thermal_bbox_xyxy": [
+              488.0,
+              532.0,
+              512.0,
+              545.0
+            ],
+            "thermal_centroid_uv": [
+              502.5,
+              536.3
+            ],
+            "thermal_pixels": 40,
+            "center_distance_px": 3.34
+          },
+          "reasons": []
+        }
+      ],
+      "temperature_max_K": 308.4
+    },
+    {
+      "stamp": 522000000000,
+      "duplicate": true
+    },
+    {
+      "stamp": 523000000000,
+      "duplicate": true
+    },
+    {
+      "stamp": 524000000000,
+      "duplicate": true
+    },
+    {
+      "stamp": 525000000000,
+      "duplicate": true
+    },
+    {
+      "stamp": 526000000000,
+      "duplicate": true
+    }
+  ],
+  "source": "GAZEBO_ROS_CAPTURE"
+}
