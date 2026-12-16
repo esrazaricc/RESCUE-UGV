@@ -1,0 +1,48 @@
+{
+  "candidates": [
+    {
+      "id": "A003",
+      "map_hint": [
+        1.2166456702164912,
+        -8.595736799876912
+      ],
+      "world": [
+        -11.631,
+        -9.818
+      ],
+      "radius_m": 1.838,
+      "straight_m": 8.681,
+      "cell": "UNKNOWN"
+    },
+    {
+      "id": "A001",
+      "map_hint": [
+        4.191655093403559,
+        11.96189110151162
+      ],
+      "world": [
+        -8.57,
+        10.727
+      ],
+      "radius_m": 1.814,
+      "straight_m": 12.675,
+      "cell": "OUTSIDE"
+    },
+    {
+      "id": "A002",
+      "map_hint": [
+        22.338954558091498,
+        -9.103361902877792
+      ],
+      "world": [
+        9.489,
+        -10.414
+      ],
+      "radius_m": 1.819,
+      "straight_m": 24.123,
+      "cell": "OUTSIDE"
+    }
+  ],
+  "registration_validated": false,
+  "motion_authorized": false
+}

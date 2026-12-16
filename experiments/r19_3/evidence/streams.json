@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "rgb": 6,
+    "rgb_info": 6,
+    "depth_info": 6,
+    "depth": 6,
+    "thermal": 6,
+    "thermal_info": 6
+  },
+  "loss_events_total": {},
+  "times_ns": {
+    "rgb": [
+      521000000000,
+      522000000000,
+      523000000000,
+      524000000000,
+      525000000000,
+      526000000000
+    ],
+    "thermal": [
+      521000000000,
+      522000000000,
+      523000000000,
+      524000000000,
+      525000000000,
+      526000000000
+    ],
+    "depth": [
+      521000000000,
+      522000000000,
+      523000000000,
+      524000000000,
+      525000000000,
+      526000000000
+    ]
+  },
+  "qos": {
+    "rgb": {
+      "publishers": [
+        "_NODE_NAME_UNKNOWN_"
+      ],
+      "subscription": "RELIABLE"
+    },
+    "thermal": {
+      "publishers": [
+        "rescue_bridge_aerial_thermal"
+      ],
+      "subscription": "RELIABLE"
+    },
+    "depth": {
+      "publishers": [
+        "rescue_bridge_aerial_depth"
+      ],
+      "subscription": "RELIABLE"
+    }
+  },
+  "formats": {
+    "rgb": [
+      640,
+      640,
+      "rgb8"
+    ],
+    "depth": [
+      640,
+      640,
+      "32FC1"
+    ],
+    "thermal": [
+      640,
+      640,
+      "mono16"
+    ]
+  },
+  "motion_authorized": false,
+  "last_wait": "NEXT_TRIPLET",
+  "clock": 526153000000,
+  "matched": 6,
+  "calibrated": 6
+}

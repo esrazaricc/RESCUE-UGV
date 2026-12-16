@@ -1,0 +1,19 @@
+{
+  "publishers": {
+    "/clock": 1,
+    "/map": 1,
+    "/tf": 3,
+    "/rescue_ugv/scan": 1,
+    "/model/rescue_ugv/odometry": 1,
+    "/aerial/rgb": 1,
+    "/aerial/rgb/camera_info": 1,
+    "/aerial/depth": 1,
+    "/aerial/depth/camera_info": 1,
+    "/aerial/thermal": 1,
+    "/aerial/thermal/camera_info": 1
+  },
+  "clock_ok": true,
+  "missing": [],
+  "clock_messages": 2582,
+  "motion_authorized": false
+}
