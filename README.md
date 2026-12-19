@@ -1,5 +1,28 @@
 # RESCUE-UGV
 
+## Son Guncelleme - R66 (19 Aralik 2026)
+
+ESRA VLA modeli, ROS 2 ve Gazebo ortamindan gelen
+canli kara RGB, termal ve derinlik goruntuleriyle
+ONNX tabanli karar uretmektedir.
+
+| Test | Sonuc |
+|---|---|
+| ONNX Replay | 10/10 |
+| Canli VLA cikarimi | 22/22 |
+| Cikarim suresi | 10.62 - 29.77 ms |
+| Calisma modu | Shadow Mode |
+| VLA hareket yetkisi | Kapali |
+
+R66 surumunde otomatik VLA baslatma, sensor koprusu
+ve Sevde izleme paneli entegrasyon kodu eklenmistir.
+
+Hava-kara fuzyonu, temporal hafiza ve VLA tabanli
+otonom navigasyon gelistirme asamasindadir.
+
+[R66 Teknik Dokumantasyonu](integration/r66/README.md)
+
+
 ### Vision-Language-Action Tabanlı Otonom Arama ve Kurtarma Robotu
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)

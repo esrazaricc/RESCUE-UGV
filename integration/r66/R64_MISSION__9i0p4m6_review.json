@@ -1,0 +1,818 @@
+{
+  "motion_authorized": false,
+  "registration_validated": false,
+  "stops": {
+    "V001": {
+      "fit": {
+        "heldout": [
+          {
+            "median": 0.039097907136942014,
+            "p90": 0.0748036146015174,
+            "passed": true
+          },
+          {
+            "median": 0.02875934999079434,
+            "p90": 0.045425195354426136,
+            "passed": true
+          }
+        ],
+        "delta_deg": [
+          -0.3,
+          0.5,
+          0.8,
+          1.2,
+          1.1,
+          1.6,
+          1.2,
+          1.3,
+          0.0,
+          -0.7,
+          -1.4,
+          -1.1,
+          -0.9,
+          -0.2,
+          0.4,
+          0.5,
+          0.5,
+          0.2,
+          0.0,
+          0.1,
+          -0.2,
+          -0.5,
+          -0.1,
+          0.1,
+          0.1
+        ],
+        "scan_ns": [
+          87200000000,
+          87800000000,
+          88400000000,
+          89000000000,
+          89600000000,
+          90200000000,
+          90800000000,
+          91400000000,
+          92000000000,
+          92600000000,
+          93200000000,
+          93800000000,
+          94400000000,
+          95000000000,
+          95600000000,
+          96200000000,
+          96800000000,
+          97400000000,
+          98000000000,
+          98600000000,
+          99200000000,
+          99800000000,
+          100400000000,
+          101000000000,
+          101600000000
+        ]
+      },
+      "consistency": {
+        "source": "V001.zip",
+        "simulation_consistency": true,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "checks": {
+          "view_0": true,
+          "view_1": true,
+          "reject_shifted_map": true,
+          "reject_rotated_map": true,
+          "scan_time": true,
+          "frame_pose": true,
+          "amcl": true,
+          "scan_halves": true,
+          "reject_shifted_scan": true,
+          "reject_rotated_scan": true
+        },
+        "views": [
+          {
+            "iou": 0.7826272189349113,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11906755996950069,
+            "heldout_min_fraction": 0.9269585798816568
+          },
+          {
+            "iou": 0.7811597633136091,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11757323930618147,
+            "heldout_min_fraction": 0.9284260355029585
+          }
+        ],
+        "scan_count": 25,
+        "scan_halves": [
+          {
+            "median": 0.038466014839624106,
+            "p90": 0.07441729123278927,
+            "passed": true
+          },
+          {
+            "median": 0.02899171326160084,
+            "p90": 0.04644468665548398,
+            "passed": true
+          }
+        ]
+      },
+      "registration_validated": false,
+      "motion_authorized": false,
+      "scope": "SIMULATION_REPLAY_ONLY",
+      "status": "SIM_ONLY_TARGET_MATCH",
+      "arrival": {
+        "schema": "rescue_arrival_verification_v9",
+        "target_id": "V001",
+        "stamp_ns": 102000000000,
+        "motion_authorized": false,
+        "victim_id": "V001",
+        "status": "SAME_VICTIM_VERIFIED",
+        "checks": {
+          "CURRENT_GROUND_CONFIRMATION": true,
+          "RGB_THERMAL_DEPTH": true,
+          "FRESH_GROUND_POSITION": true,
+          "SAME_VICTIM": true,
+          "UNAMBIGUOUS": true
+        },
+        "reasons": [],
+        "same_victim": {
+          "d2": 0.018,
+          "dist_m": 0.11,
+          "residual_xy_m": [
+            -0.006,
+            -0.11
+          ],
+          "gate_chi2": 5.991,
+          "euclid_limit_m": 1.0
+        },
+        "other_ground_victims": [],
+        "historical_confirmation_only": false,
+        "window": {
+          "window_s": 2.0,
+          "ground_independent_observations": 7,
+          "ground_rgb_thermal_observations": 7,
+          "sensors": [
+            "depth",
+            "rgb",
+            "thermal"
+          ],
+          "required": 2
+        },
+        "target_xy_map": [
+          -9.677,
+          -9.45
+        ],
+        "ground_xy_map": [
+          -9.683,
+          -9.56
+        ],
+        "ground_track_ids": [
+          "T0001"
+        ],
+        "secondary_tracks": {},
+        "multi_person_evidence": null,
+        "range_to_center_m": 1.902,
+        "world_map_pair": {
+          "victim_id": "V001",
+          "residual_xy_m": [
+            -0.006,
+            -0.11
+          ],
+          "residual_m": 0.11,
+          "d2": 0.018,
+          "within_95": true,
+          "stamp_ns": 102000000000
+        }
+      },
+      "window_stamps_ns": [
+        100000000000,
+        100200000000,
+        100400000000,
+        100600000000,
+        100800000000,
+        101000000000,
+        101200000000
+      ],
+      "margin_ms": 1000.0
+    },
+    "V003": {
+      "fit": {
+        "heldout": [
+          {
+            "median": 0.061341352654033746,
+            "p90": 0.1267638078939358,
+            "passed": true
+          },
+          {
+            "median": 0.06349736923470647,
+            "p90": 0.09469817607108143,
+            "passed": true
+          }
+        ],
+        "delta_deg": [
+          2.4,
+          2.2,
+          2.0,
+          1.8,
+          0.3,
+          -1.1,
+          -1.3,
+          -0.9,
+          -0.5,
+          -0.4,
+          -0.1,
+          0.2,
+          0.2,
+          0.3,
+          0.4,
+          0.2,
+          0.5,
+          0.6,
+          0.6,
+          0.3,
+          0.3,
+          0.3,
+          1.3,
+          0.6
+        ],
+        "scan_ns": [
+          237200000000,
+          237800000000,
+          238400000000,
+          239000000000,
+          239600000000,
+          240200000000,
+          240800000000,
+          241400000000,
+          242000000000,
+          242600000000,
+          243200000000,
+          243800000000,
+          244400000000,
+          245000000000,
+          245600000000,
+          246200000000,
+          246800000000,
+          247400000000,
+          248000000000,
+          248600000000,
+          249200000000,
+          249800000000,
+          250400000000,
+          251000000000
+        ]
+      },
+      "consistency": {
+        "source": "V003.zip",
+        "simulation_consistency": true,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "checks": {
+          "view_0": true,
+          "view_1": true,
+          "reject_shifted_map": true,
+          "reject_rotated_map": true,
+          "scan_time": true,
+          "frame_pose": true,
+          "amcl": true,
+          "scan_halves": true,
+          "reject_shifted_scan": true,
+          "reject_rotated_scan": true
+        },
+        "views": [
+          {
+            "iou": 0.7826272189349113,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11906755996950069,
+            "heldout_min_fraction": 0.9269585798816568
+          },
+          {
+            "iou": 0.7811597633136091,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11757323930618147,
+            "heldout_min_fraction": 0.9284260355029585
+          }
+        ],
+        "scan_count": 24,
+        "scan_halves": [
+          {
+            "median": 0.06048709507830684,
+            "p90": 0.11553152262673398,
+            "passed": true
+          },
+          {
+            "median": 0.059914179033247666,
+            "p90": 0.09198813663776104,
+            "passed": true
+          }
+        ]
+      },
+      "registration_validated": false,
+      "motion_authorized": false,
+      "scope": "SIMULATION_REPLAY_ONLY",
+      "status": "SIM_ONLY_TARGET_MATCH",
+      "arrival": {
+        "schema": "rescue_arrival_verification_v9",
+        "target_id": "V003",
+        "stamp_ns": 251820000000,
+        "motion_authorized": false,
+        "victim_id": "V003",
+        "status": "SAME_VICTIM_VERIFIED",
+        "checks": {
+          "CURRENT_GROUND_CONFIRMATION": true,
+          "RGB_THERMAL_DEPTH": true,
+          "FRESH_GROUND_POSITION": true,
+          "SAME_VICTIM": true,
+          "UNAMBIGUOUS": true
+        },
+        "reasons": [],
+        "same_victim": {
+          "d2": 0.031,
+          "dist_m": 0.144,
+          "residual_xy_m": [
+            0.009,
+            0.144
+          ],
+          "gate_chi2": 5.991,
+          "euclid_limit_m": 1.0
+        },
+        "other_ground_victims": [],
+        "historical_confirmation_only": false,
+        "window": {
+          "window_s": 2.0,
+          "ground_independent_observations": 6,
+          "ground_rgb_thermal_observations": 6,
+          "sensors": [
+            "depth",
+            "rgb",
+            "thermal"
+          ],
+          "required": 2
+        },
+        "target_xy_map": [
+          0.406,
+          11.38
+        ],
+        "ground_xy_map": [
+          0.415,
+          11.524
+        ],
+        "ground_track_ids": [
+          "T0001"
+        ],
+        "secondary_tracks": {},
+        "multi_person_evidence": null,
+        "range_to_center_m": 1.861,
+        "world_map_pair": {
+          "victim_id": "V003",
+          "residual_xy_m": [
+            0.009,
+            0.144
+          ],
+          "residual_m": 0.144,
+          "d2": 0.031,
+          "within_95": true,
+          "stamp_ns": 251820000000
+        }
+      },
+      "window_stamps_ns": [
+        250000000000,
+        250200000000,
+        250400000000,
+        250600000000,
+        250800000000,
+        251000000000
+      ],
+      "margin_ms": 980.0
+    },
+    "V004": {
+      "fit": {
+        "heldout": [
+          {
+            "median": 0.08696216230848414,
+            "p90": 0.12523301128534128,
+            "passed": true
+          },
+          {
+            "median": 0.0727990247367091,
+            "p90": 0.10338468807000237,
+            "passed": true
+          }
+        ],
+        "delta_deg": [
+          1.1,
+          0.5,
+          -0.6,
+          -1.9,
+          -2.6,
+          -2.7,
+          -2.0,
+          -1.3,
+          -0.3,
+          0.1,
+          0.2,
+          0.2,
+          0.0,
+          -0.2,
+          -0.1,
+          -0.2,
+          -0.5,
+          -0.1,
+          0.4,
+          0.2,
+          0.3,
+          0.2,
+          -0.1,
+          -0.2
+        ],
+        "scan_ns": [
+          342600000000,
+          343200000000,
+          343800000000,
+          344400000000,
+          345000000000,
+          345600000000,
+          346200000000,
+          346800000000,
+          347400000000,
+          348000000000,
+          348600000000,
+          349200000000,
+          349800000000,
+          350400000000,
+          351000000000,
+          351600000000,
+          352200000000,
+          352800000000,
+          353400000000,
+          354000000000,
+          354600000000,
+          355200000000,
+          355800000000,
+          356400000000
+        ]
+      },
+      "consistency": {
+        "source": "V004.zip",
+        "simulation_consistency": true,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "checks": {
+          "view_0": true,
+          "view_1": true,
+          "reject_shifted_map": true,
+          "reject_rotated_map": true,
+          "scan_time": true,
+          "frame_pose": true,
+          "amcl": true,
+          "scan_halves": true,
+          "reject_shifted_scan": true,
+          "reject_rotated_scan": true
+        },
+        "views": [
+          {
+            "iou": 0.7826272189349113,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11906755996950069,
+            "heldout_min_fraction": 0.9269585798816568
+          },
+          {
+            "iou": 0.7811597633136091,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11757323930618147,
+            "heldout_min_fraction": 0.9284260355029585
+          }
+        ],
+        "scan_count": 24,
+        "scan_halves": [
+          {
+            "median": 0.08741898339712575,
+            "p90": 0.1258872805357038,
+            "passed": true
+          },
+          {
+            "median": 0.07400783700874447,
+            "p90": 0.12319942541077127,
+            "passed": true
+          }
+        ]
+      },
+      "registration_validated": false,
+      "motion_authorized": false,
+      "scope": "SIMULATION_REPLAY_ONLY",
+      "status": "SIM_ONLY_TARGET_MATCH",
+      "arrival": {
+        "schema": "rescue_arrival_verification_v9",
+        "target_id": "V004",
+        "stamp_ns": 357000000000,
+        "motion_authorized": false,
+        "victim_id": "V004",
+        "status": "SAME_VICTIM_VERIFIED",
+        "checks": {
+          "CURRENT_GROUND_CONFIRMATION": true,
+          "RGB_THERMAL_DEPTH": true,
+          "FRESH_GROUND_POSITION": true,
+          "SAME_VICTIM": true,
+          "UNAMBIGUOUS": true
+        },
+        "reasons": [],
+        "same_victim": {
+          "d2": 0.059,
+          "dist_m": 0.197,
+          "residual_xy_m": [
+            0.185,
+            0.069
+          ],
+          "gate_chi2": 5.991,
+          "euclid_limit_m": 1.0
+        },
+        "other_ground_victims": [
+          {
+            "victim_id": "V002",
+            "d2": 133.207,
+            "dist_m": 10.552,
+            "in_gate": false
+          }
+        ],
+        "historical_confirmation_only": false,
+        "window": {
+          "window_s": 2.0,
+          "ground_independent_observations": 8,
+          "ground_rgb_thermal_observations": 8,
+          "sensors": [
+            "depth",
+            "rgb",
+            "thermal"
+          ],
+          "required": 2
+        },
+        "target_xy_map": [
+          9.326,
+          8.184
+        ],
+        "ground_xy_map": [
+          9.511,
+          8.253
+        ],
+        "ground_track_ids": [
+          "T0002"
+        ],
+        "secondary_tracks": {},
+        "multi_person_evidence": null,
+        "range_to_center_m": 1.724,
+        "world_map_pair": {
+          "victim_id": "V004",
+          "residual_xy_m": [
+            0.185,
+            0.069
+          ],
+          "residual_m": 0.197,
+          "d2": 0.059,
+          "within_95": true,
+          "stamp_ns": 357000000000
+        }
+      },
+      "window_stamps_ns": [
+        355000000000,
+        355200000000,
+        355400000000,
+        355600000000,
+        355800000000,
+        356000000000,
+        356200000000,
+        356400000000
+      ],
+      "margin_ms": 1200.0
+    },
+    "V002": {
+      "fit": {
+        "heldout": [
+          {
+            "median": 0.04351854490169221,
+            "p90": 0.07795916808304966,
+            "passed": true
+          },
+          {
+            "median": 0.058503115104575176,
+            "p90": 0.09273013644416814,
+            "passed": true
+          }
+        ],
+        "delta_deg": [
+          -1.6,
+          -2.0,
+          -2.0,
+          -1.4,
+          -0.5,
+          0.6,
+          1.5000000000000002,
+          1.9,
+          2.2,
+          2.2,
+          2.3000000000000003,
+          2.0,
+          1.4,
+          1.6,
+          1.3,
+          1.6,
+          1.3,
+          1.3,
+          1.4,
+          1.0,
+          0.9,
+          0.9,
+          0.8,
+          0.4
+        ],
+        "scan_ns": [
+          459800000000,
+          460400000000,
+          461000000000,
+          461600000000,
+          462200000000,
+          462800000000,
+          463400000000,
+          464000000000,
+          464600000000,
+          465200000000,
+          465800000000,
+          466400000000,
+          467000000000,
+          467600000000,
+          468200000000,
+          468800000000,
+          469400000000,
+          470000000000,
+          470600000000,
+          471200000000,
+          471800000000,
+          472400000000,
+          473000000000,
+          473600000000
+        ]
+      },
+      "consistency": {
+        "source": "V002.zip",
+        "simulation_consistency": true,
+        "registration_validated": false,
+        "motion_authorized": false,
+        "checks": {
+          "view_0": true,
+          "view_1": true,
+          "reject_shifted_map": true,
+          "reject_rotated_map": true,
+          "scan_time": true,
+          "frame_pose": true,
+          "amcl": true,
+          "scan_halves": true,
+          "reject_shifted_scan": true,
+          "reject_rotated_scan": true
+        },
+        "views": [
+          {
+            "iou": 0.7826272189349113,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11906755996950069,
+            "heldout_min_fraction": 0.9269585798816568
+          },
+          {
+            "iou": 0.7811597633136091,
+            "yaw": 0,
+            "xy": [
+              0.0,
+              0.0
+            ],
+            "other_yaw_gap": 0.11757323930618147,
+            "heldout_min_fraction": 0.9284260355029585
+          }
+        ],
+        "scan_count": 24,
+        "scan_halves": [
+          {
+            "median": 0.04302231338076172,
+            "p90": 0.07762739646375406,
+            "passed": true
+          },
+          {
+            "median": 0.05944124128231781,
+            "p90": 0.08959076357750959,
+            "passed": true
+          }
+        ]
+      },
+      "registration_validated": false,
+      "motion_authorized": false,
+      "scope": "SIMULATION_REPLAY_ONLY",
+      "status": "SIM_ONLY_TARGET_MATCH",
+      "arrival": {
+        "schema": "rescue_arrival_verification_v9",
+        "target_id": "V002",
+        "stamp_ns": 474020000000,
+        "motion_authorized": false,
+        "victim_id": "V002",
+        "status": "SAME_VICTIM_VERIFIED",
+        "checks": {
+          "CURRENT_GROUND_CONFIRMATION": true,
+          "RGB_THERMAL_DEPTH": true,
+          "FRESH_GROUND_POSITION": true,
+          "SAME_VICTIM": true,
+          "UNAMBIGUOUS": true
+        },
+        "reasons": [],
+        "same_victim": {
+          "d2": 0.016,
+          "dist_m": 0.102,
+          "residual_xy_m": [
+            0.093,
+            -0.042
+          ],
+          "gate_chi2": 5.991,
+          "euclid_limit_m": 1.0
+        },
+        "other_ground_victims": [
+          {
+            "victim_id": "V004",
+            "d2": 134.271,
+            "dist_m": 10.724,
+            "in_gate": false
+          }
+        ],
+        "historical_confirmation_only": false,
+        "window": {
+          "window_s": 2.0,
+          "ground_independent_observations": 7,
+          "ground_rgb_thermal_observations": 7,
+          "sensors": [
+            "depth",
+            "rgb",
+            "thermal"
+          ],
+          "required": 2
+        },
+        "target_xy_map": [
+          11.006,
+          -2.432
+        ],
+        "ground_xy_map": [
+          11.099,
+          -2.474
+        ],
+        "ground_track_ids": [
+          "T0002"
+        ],
+        "secondary_tracks": {},
+        "multi_person_evidence": null,
+        "range_to_center_m": 1.809,
+        "world_map_pair": {
+          "victim_id": "V002",
+          "residual_xy_m": [
+            0.093,
+            -0.042
+          ],
+          "residual_m": 0.102,
+          "d2": 0.016,
+          "within_95": true,
+          "stamp_ns": 474020000000
+        }
+      },
+      "window_stamps_ns": [
+        472200000000,
+        472400000000,
+        472600000000,
+        472800000000,
+        473000000000,
+        473200000000,
+        473400000000
+      ],
+      "margin_ms": 1180.0
+    }
+  }
+}

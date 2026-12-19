@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+<title>RESCUE-UGV | Canlı İzleme</title>
+<style>
+*{box-sizing:border-box}
+body{
+ background:#0b1220;color:#e5edf7;
+ font:14px system-ui,sans-serif;
+ margin:0;padding:24px
+}
+main{max-width:1500px;margin:auto}
+header{display:flex;justify-content:space-between;
+ align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:24px;margin:0}
+h2{font-size:17px;margin:24px 0 12px}
+small,.muted{color:#94a3b8}
+.card{
+ background:#131e2e;border:1px solid #29394e;
+ padding:15px;border-radius:10px;min-width:0
+}
+.grid{display:grid;gap:12px;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.cameras{display:grid;gap:12px;
+ grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.ok{color:#4ade80}
+.warn{color:#fbbf24}
+.fail{color:#fb7185}
+.speed{font-size:23px;margin:12px 0;font-weight:600}
+img{width:100%;aspect-ratio:16/9;
+ object-fit:contain;background:#080e18;
+ border-radius:6px;margin-top:10px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;
+ max-height:300px;overflow:auto;font-size:12px}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:10px;
+ border-bottom:1px solid #29394e}
+.scroll{overflow-x:auto}
+#diagnosis{font-size:16px;line-height:1.5}
+.layout{display:grid;grid-template-columns: minmax(300px,40%) 1fr;gap:18px}.cameras{grid-template-columns:repeat(3,1fr)}img{aspect-ratio:1.25}button{color:#daeaff;background:#1e3049;border:1px solid #395272;padding:10px;border-radius:6px;cursor:pointer;margin:3px}button:disabled{opacity:.45;cursor:default}button.selected{border-color:#4ade80}canvas{width:100%;display:block} @media(max-width:950px){.layout{display:block}.cameras{grid-template-columns:repeat(2,1fr)}body{padding:12px}}</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<h1>RESCUE-UGV | Canlı İzleme</h1>
+<small>Sevde • R65 görev izleme</small>
+</div>
+<div>
+<span class="ok">SALT OKUNUR</span>
+<p id="connection" class="muted">Baglanti bekleniyor</p>
+</div>
+</header>
+
+<div id="diagnosis" class="card">Veri bekleniyor</div>
+<div class="layout"><div><h2>Görev haritası</h2><div class="card"><canvas id="map" width="640" height="640"></canvas><p class="muted" id="legend"></p></div></div>
+<div><h2>Etaplar</h2><div id="steps"></div><h2>Telemetri</h2><div id="speeds" class="grid"></div>
+<h2>Hava ve kara kameraları</h2><div id="cameras" class="cameras"></div>
+<p class="muted">Termal ve derinlik görüntüleri kare başına ölçeklenir. Kamera görüntüleri eşzamanlı olmayabilir. Hedefler planlanan gözlem noktalarıdır. Kayıt alınması kimlik doğrulaması anlamına gelmez.</p></div></div></main><script>
+const $=id=>document.getElementById(id);
+const fmt=(v,n=3)=>Number.isFinite(v)?v.toFixed(n):"—";
+const cameraNames={
+ ground_rgb:"Kara RGB",
+ ground_thermal:"Kara termal",
+ ground_depth:"Kara derinlik",
+ aerial_rgb:"Hava RGB",
+ aerial_thermal:"Hava termal",
+ aerial_depth:"Hava derinlik"
+};
+const sensorNames={
+ lidar:"LiDAR",
+ odometry:"Odometri",
+ ...cameraNames
+};
+
+function el(tag,text,cls){
+ const e=document.createElement(tag);
+ e.textContent=text;
+ if(cls)e.className=cls;
+ return e;
+}
+
+function card(root,title,lines){
+ const e=el("div","","card");
+ e.append(el("strong",title));
+ for(const line of lines){
+  e.append(el("div",line[0],line[1]||""));
+ }
+ root.append(e);
+}
+
+for(const [key,name] of Object.entries(cameraNames)){
+ const c=el("div","","card");
+ c.append(el("strong",name));
+ const image=document.createElement("img");
+ image.id="img_"+key;
+ image.alt="Goruntu bekleniyor";
+ c.append(image);
+ c.append(el("div","Veri bekleniyor","muted"));
+ c.lastChild.id="cam_"+key;
+ $("cameras").append(c);
+}
+
+const plan={
+  "simulation_only": true,
+  "motion_authorized": false,
+  "registration_validated": false,
+  "ranking": [
+    [
+      69.15737061097889,
+      [
+        "V001",
+        "V003",
+        "V004",
+        "V002"
+      ]
+    ],
+    [
+      70.19561279991157,
+      [
+        "V001",
+        "V002",
+        "V004",
+        "V003"
+      ]
+    ],
+    [
+      75.4259930665967,
+      [
+        "V003",
+        "V004",
+        "V002",
+        "V001"
+      ]
+    ],
+    [
+      82.9082400966465,
+      [
+        "V001",
+        "V002",
+        "V003",
+        "V004"
+      ]
+    ],
+    [
+      83.8045514793049,
+      [
+        "V001",
+        "V003",
+        "V002",
+        "V004"
+      ]
+    ],
+    [
+      86.03868132533958,
+      [
+        "V003",
+        "V001",
+        "V002",
+        "V004"
+      ]
+    ],
+    [
+      88.51973433065243,
+      [
+        "V002",
+        "V004",
+        "V003",
+        "V001"
+      ]
+    ],
+    [
+      92.87220579477423,
+      [
+        "V002",
+        "V001",
+        "V003",
+        "V004"
+      ]
+    ],
+    [
+      96.83531063725782,
+      [
+        "V003",
+        "V004",
+        "V001",
+        "V002"
+      ]
+    ],
+    [
+      98.49029745425153,
+      [
+        "V001",
+        "V004",
+        "V003",
+        "V002"
+      ]
+    ],
+    [
+      99.19390551788226,
+      [
+        "V004",
+        "V002",
+        "V001",
+        "V003"
+      ]
+    ],
+    [
+      99.71805764923381,
+      [
+        "V001",
+        "V004",
+        "V002",
+        "V003"
+      ]
+    ],
+    [
+      100.4713996847291,
+      [
+        "V004",
+        "V003",
+        "V001",
+        "V002"
+      ]
+    ],
+    [
+      101.26734199464022,
+      [
+        "V003",
+        "V001",
+        "V004",
+        "V002"
+      ]
+    ],
+    [
+      104.2713689913285,
+      [
+        "V003",
+        "V002",
+        "V004",
+        "V001"
+      ]
+    ],
+    [
+      104.50589229431225,
+      [
+        "V004",
+        "V003",
+        "V002",
+        "V001"
+      ]
+    ],
+    [
+      107.55406135049539,
+      [
+        "V004",
+        "V002",
+        "V003",
+        "V001"
+      ]
+    ],
+    [
+      108.6515577344667,
+      [
+        "V002",
+        "V004",
+        "V001",
+        "V003"
+      ]
+    ],
+    [
+      109.13910865300754,
+      [
+        "V002",
+        "V001",
+        "V004",
+        "V003"
+      ]
+    ],
+    [
+      112.5129571184787,
+      [
+        "V003",
+        "V002",
+        "V001",
+        "V004"
+      ]
+    ],
+    [
+      113.61014782259228,
+      [
+        "V002",
+        "V003",
+        "V004",
+        "V001"
+      ]
+    ],
+    [
+      125.25330169423002,
+      [
+        "V002",
+        "V003",
+        "V001",
+        "V004"
+      ]
+    ],
+    [
+      126.45812455932739,
+      [
+        "V004",
+        "V001",
+        "V003",
+        "V002"
+      ]
+    ],
+    [
+      127.14297005995566,
+      [
+        "V004",
+        "V001",
+        "V002",
+        "V003"
+      ]
+    ]
+  ],
+  "legs": [
+    {
+      "source": "START",
+      "target": "V001",
+      "length_m": 12.1786433595284,
+      "points": [
+        [
+          -12.77,
+          -1.19
+        ],
+        [
+          -6.002,
+          -9.45
+        ],
+        [
+          -7.502,
+          -9.45
+        ]
+      ]
+    },
+    {
+      "source": "V001",
+      "target": "V003",
+      "length_m": 24.22061798813888,
+      "points": [
+        [
+          -7.502,
+          -9.45
+        ],
+        [
+          -5.274999999999999,
+          4.875000000000002
+        ],
+        [
+          -4.824999999999999,
+          5.875000000000002
+        ],
+        [
+          -4.174999999999999,
+          11.425000000000002
+        ],
+        [
+          -3.089132697384689,
+          12.515637454327933
+        ],
+        [
+          -1.6625479229419584,
+          12.052111962765512
+        ]
+      ]
+    },
+    {
+      "source": "V003",
+      "target": "V004",
+      "length_m": 15.442220260800651,
+      "points": [
+        [
+          -1.6625479229419584,
+          12.052111962765512
+        ],
+        [
+          -0.17499999999999893,
+          12.725000000000003
+        ],
+        [
+          0.025000000000000355,
+          12.775
+        ],
+        [
+          1.1250000000000018,
+          13.575000000000001
+        ],
+        [
+          1.5250000000000004,
+          13.725000000000003
+        ],
+        [
+          2.3750000000000018,
+          13.725000000000003
+        ],
+        [
+          11.48611080217484,
+          11.15713745432793
+        ],
+        [
+          10.60443292373613,
+          9.943611962765509
+        ]
+      ]
+    },
+    {
+      "source": "V004",
+      "target": "V002",
+      "length_m": 17.31588900251096,
+      "points": [
+        [
+          10.60443292373613,
+          9.943611962765509
+        ],
+        [
+          11.375000000000002,
+          7.475000000000003
+        ],
+        [
+          11.525,
+          7.125000000000002
+        ],
+        [
+          12.925000000000002,
+          1.6250000000000018
+        ],
+        [
+          12.953453296057027,
+          -5.548576753374867
+        ],
+        [
+          12.15857439970722,
+          -4.276504609140227
+        ]
+      ]
+    }
+  ],
+  "approach": {
+    "V001": [
+      -6.002,
+      -9.45
+    ],
+    "V002": [
+      12.953453296057027,
+      -5.548576753374867
+    ],
+    "V003": [
+      -3.089132697384689,
+      12.515637454327933
+    ],
+    "V004": [
+      11.48611080217484,
+      11.15713745432793
+    ]
+  }
+};const bg=new Image();bg.src="data:image/png;base64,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";const rec=/*RECORD*/null;
+let selected=rec?.active,latest,busy=false;
+const c=$('map').getContext('2d');
+const pt=([x,y])=>[320+x*20,320-y*20];
+function line(points,color,width){
+ if(!points.length)return;
+ c.strokeStyle=color;c.lineWidth=width;c.beginPath();points.forEach((v,i)=>i?c.lineTo(...pt(v)):c.moveTo(...pt(v)));c.stroke()
+}
+function draw(s){
+ c.fillStyle='#172739';c.fillRect(0,0,640,640);
+ if(bg.naturalWidth){c.globalAlpha=.28;c.drawImage(bg,0,0);c.globalAlpha=1}
+ const multi=!rec||/^R6[456]_/.test(rec.archive);
+ if(multi)for(const leg of plan.legs){
+ line(leg.points,leg.target==s.active?'#ffcd69':'#83a9ca',4);
+ const [x,y]=pt(leg.points.at(-1));c.fillStyle='#172739';c.fillRect(x-35,y-12,70,26);c.fillStyle='#fff';c.font='bold 18px system-ui';c.fillText(leg.target,x-27,y+7)
+ }
+ line(s.trace||[],'#4ade80',4);
+ if(s.pose){c.save();c.translate(...pt(s.pose));c.rotate(-s.pose[2]);c.fillStyle='#ff8940';c.strokeStyle='#172739';c.lineWidth=2;c.beginPath();c.moveTo(16,0);c.lineTo(-10,10);c.lineTo(-6,0);c.lineTo(-10,-10);c.closePath();c.fill();c.stroke();c.restore()}
+ $('legend').textContent=(multi?'Mavi ve sarı çizgiler planlanan rotayı gösterir. ':'')+'Yeşil çizgi tahmini iz, turuncu ok araç pozudur.'
+}
+function render(data){
+ const r=rec?.stops?.[selected];const s=r?{...data,...r,active:selected,images:{...data.images,...r.images}}:data;
+ latest=s;draw(s);
+ $('connection').textContent=rec?'KAYIT • '+rec.archive:s.running?'CANLI • '+fmt(s.clock,1)+' s':'Saat bekleniyor';
+ $('connection').className=rec||!s.running?'warn':'ok';
+ $('diagnosis').textContent=(rec?'Kayıt incelemesi • ':'')+(s.status||'Bağlanıyor')+'  '+(s.active||'')+'  '+(s.reason||'');
+ $('steps').replaceChildren();
+ for(const leg of plan.legs){
+ const k=leg.target;const b=el('button',k+(s.completed?.includes(k)?' ✓':s.active==k?' •':''));
+ b.disabled=!rec?.stops?.[k];if(s.active===k)b.className='selected';b.onclick=()=>{selected=k;render(rec)};$('steps').append(b)
+ }
+ $('speeds').replaceChildren();
+ let metrics=rec?[['Son sapma',fmt(s.distance,2)+' m'],['Kare sayısı',s.count??'—']]:[['Hız',fmt(s.speed,2)+' m/s'],['Dönüş',fmt(s.turn,2)+' rad/s'],['En yakın LiDAR',fmt(s.lidar,2)+' m']];
+ metrics.push(['Harita X / Y',s.pose?fmt(s.pose[0],2)+' / '+fmt(s.pose[1],2):'—']);
+ for(const [name,x] of metrics)card($('speeds'),name,[[x,'speed']]);
+ for(const k of Object.keys(cameraNames)){
+ const im=$('img_'+k),v=s.images?.[k],msg=$('cam_'+k);
+ if(v)im.src=rec?v:'/api/camera/'+k+'?t='+Date.now();else im.removeAttribute('src');
+ msg.textContent=v?(rec?(k.startsWith('aerial')?'İlk hava görüşü':'Son kayıt'):'Canlı'):'Veri yok / eski';msg.className=v?'ok':'warn';
+ im.onerror=()=>{msg.textContent='Görüntü alınamadı';msg.className='warn'}
+ }
+}
+bg.onload=()=>{if(latest)draw(latest)};
+async function update(){
+ if(busy)return;busy=true;
+ try{
+ const res=await fetch('/api/live',{cache:'no-store',signal:AbortSignal.timeout(2500)});
+ const s=await res.json();if(!s.time||Math.abs(Date.now()/1000-s.time)>4)throw Error();render(s)
+ }catch(e){render({status:'Canlı bağlantı yok',images:{}});$('connection').textContent='BAĞLANTI YOK'}finally{busy=false}
+}
+if(rec){document.title='RESCUE-UGV | Kayıt';document.querySelector('h1').textContent='RESCUE-UGV | Kayıt inceleme';render(rec)}else{update();setInterval(update,650)}
+</script>
+<div id="esra-vla" style="
+position:fixed;bottom:20px;right:20px;
+width:280px;padding:18px;z-index:9999;
+background:#101827;color:white;
+border:1px solid #334155;
+border-radius:12px;font-family:Arial;
+box-shadow:0 5px 25px #0006">
+<h3 style="margin:0 0 12px">ESRA VLA | R66</h3>
+<div id="vla-status">Veri bekleniyor</div>
+<hr>
+<div>MODEL KARARI</div>
+<h2 id="vla-action">---</h2>
+<div id="vla-ms">---</div>
+<div id="vla-seq">---</div>
+<p style="color:#fbbf24">SHADOW MODE</p>
+<div>VLA hareket yetkisi: KAPALI</div>
+</div>
+<script>
+async function updateEsraVLA(){
+  const put=(id,v)=>{
+    document.getElementById(id).textContent=v;
+  };
+  try{
+    const r=await fetch('/api/vla',{cache:'no-store'});
+    if(!r.ok) throw Error('API');
+    const d=await r.json();
+    const age=Date.now()/1000-d.wall_time;
+    const live=Number.isFinite(age)&&age>=0&&age<5;
+    put('vla-status',live?'CANLI':'VERI BEKLENIYOR / ESKI');
+    put('vla-action',live?(d.raw_action||'---'):'---');
+    put('vla-ms',live?'Inference: '+Number(d.inference_ms).toFixed(2)+' ms':'---');
+    put('vla-seq',live?'Sequence: '+d.sequence:'---');
+  }catch(e){
+    put('vla-status','BAGLANTI YOK');
+    put('vla-action','---');
+    put('vla-ms','---');
+    put('vla-seq','---');
+  }
+}
+setInterval(updateEsraVLA,500);
+updateEsraVLA();
+</script>
+</body></html>
