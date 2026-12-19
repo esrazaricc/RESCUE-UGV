@@ -1,0 +1,97 @@
+{
+  "distinct_rows": 8,
+  "n": 15,
+  "stable": true,
+  "trials": [
+    {
+      "action": "VERIFY",
+      "slot": 5,
+      "track": "r50b-22",
+      "margin": 0.0016672387719154358
+    },
+    {
+      "action": "VERIFY",
+      "slot": 4,
+      "track": "r50b-22",
+      "margin": 0.0016671642661094666
+    },
+    {
+      "action": "VERIFY",
+      "slot": 3,
+      "track": "r50b-22",
+      "margin": 0.0016672313213348389
+    },
+    {
+      "action": "VERIFY",
+      "slot": 2,
+      "track": "r50b-22",
+      "margin": 0.0016672462224960327
+    },
+    {
+      "action": "VERIFY",
+      "slot": 1,
+      "track": "r50b-22",
+      "margin": 0.0016672536730766296
+    },
+    {
+      "action": "VERIFY",
+      "slot": 0,
+      "track": "r50b-22",
+      "margin": 0.0016671419143676758
+    },
+    {
+      "action": "VERIFY",
+      "slot": 14,
+      "track": "r50b-22",
+      "margin": 0.001667127013206482
+    },
+    {
+      "action": "VERIFY",
+      "slot": 13,
+      "track": "r50b-22",
+      "margin": 0.0016671866178512573
+    },
+    {
+      "action": "VERIFY",
+      "slot": 12,
+      "track": "r50b-22",
+      "margin": 0.001667216420173645
+    },
+    {
+      "action": "VERIFY",
+      "slot": 11,
+      "track": "r50b-22",
+      "margin": 0.0016672462224960327
+    },
+    {
+      "action": "VERIFY",
+      "slot": 10,
+      "track": "r50b-22",
+      "margin": 0.001667216420173645
+    },
+    {
+      "action": "VERIFY",
+      "slot": 9,
+      "track": "r50b-22",
+      "margin": 0.0016672313213348389
+    },
+    {
+      "action": "VERIFY",
+      "slot": 8,
+      "track": "r50b-22",
+      "margin": 0.0016672685742378235
+    },
+    {
+      "action": "VERIFY",
+      "slot": 7,
+      "track": "r50b-22",
+      "margin": 0.0016672611236572266
+    },
+    {
+      "action": "VERIFY",
+      "slot": 6,
+      "track": "r50b-22",
+      "margin": 0.0016672313213348389
+    }
+  ]
+}

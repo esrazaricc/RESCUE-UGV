@@ -1,0 +1,37 @@
+{
+  "distinct_rows": 5,
+  "n": 5,
+  "stable": true,
+  "trials": [
+    {
+      "action": "VERIFY",
+      "slot": 1,
+      "track": "r50b-19",
+      "margin": 0.004329416900873184
+    },
+    {
+      "action": "VERIFY",
+      "slot": 0,
+      "track": "r50b-19",
+      "margin": 0.004329364746809006
+    },
+    {
+      "action": "VERIFY",
+      "slot": 4,
+      "track": "r50b-19",
+      "margin": 0.004329327493906021
+    },
+    {
+      "action": "VERIFY",
+      "slot": 3,
+      "track": "r50b-19",
+      "margin": 0.00432928279042244
+    },
+    {
+      "action": "VERIFY",
+      "slot": 2,
+      "track": "r50b-19",
+      "margin": 0.004329308867454529
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "rescue_vla_decision_v1",
+ "decision_id": "test-ornek-002",
+ "decision": "APPROACH",
+ "target_id": "V001",
+ "params": {
+  "observation_range": 2.175
+ },
+ "source": "TEST_COMMAND_NOT_VLA",
+ "note": "TEST KOMUTU - gercek VLA karari degildir"
+}

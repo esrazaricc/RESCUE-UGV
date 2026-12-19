@@ -1,0 +1,1045 @@
+{
+  "schema": "rescue_r71_audit_v1",
+  "motion_authorized": false,
+  "decisions": [
+    {
+      "source": "BASE",
+      "frame": 1,
+      "track": "aerial-8",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.5833,
+      "confidence": null,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 2,
+      "track": "aerial-3",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -9.47340538057316,
+        5.441759812302415,
+        0.21039772033691406
+      ],
+      "warm_fraction": 0.4551,
+      "confidence": 0.6697,
+      "matches": [
+        "R71-T001"
+      ],
+      "nearest": [
+        [
+          0.004482246716006208,
+          "R71-T001"
+        ],
+        [
+          5.693279278151486,
+          "R71-T002"
+        ],
+        [
+          14.75695933236631,
+          "R71-T003"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 3,
+      "track": "aerial-6",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        7.691656582773426,
+        7.793447998167682,
+        0.39107322692871094
+      ],
+      "warm_fraction": 0.3312,
+      "confidence": 0.7332,
+      "matches": [
+        "R71-T006"
+      ],
+      "nearest": [
+        [
+          0.0015957354708116488,
+          "R71-T006"
+        ],
+        [
+          3.6190819216650345,
+          "R71-T005"
+        ],
+        [
+          16.64605541853823,
+          "R71-T002"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 4,
+      "track": "aerial-4",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        5.422986818463658,
+        10.619796471709359,
+        0.4262504577636719
+      ],
+      "warm_fraction": 0.3036,
+      "confidence": 0.5753,
+      "matches": [
+        "R71-T005"
+      ],
+      "nearest": [
+        [
+          0.006640409307548508,
+          "R71-T005"
+        ],
+        [
+          3.6250001234026112,
+          "R71-T006"
+        ],
+        [
+          14.059137005866075,
+          "R71-T002"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 5,
+      "track": "aerial-5",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -6.324712323401728,
+        -8.973568801948643,
+        0.4381732940673828
+      ],
+      "warm_fraction": 0.2986,
+      "confidence": 0.4633,
+      "matches": [
+        "R71-T003"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T003"
+        ],
+        [
+          14.75915458348666,
+          "R71-T001"
+        ],
+        [
+          15.286215823091275,
+          "R71-T007"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 6,
+      "track": "aerial-2",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -8.627783626859877,
+        11.07174673872842,
+        0.2503976821899414
+      ],
+      "warm_fraction": 0.2939,
+      "confidence": 0.8871,
+      "matches": [
+        "R71-T002"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T002"
+        ],
+        [
+          5.690792893783237,
+          "R71-T001"
+        ],
+        [
+          14.059603822663995,
+          "R71-T005"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 7,
+      "track": "aerial-7",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        8.872560367125718,
+        -10.619871990506148,
+        0.46952247619628906
+      ],
+      "warm_fraction": 0.0403,
+      "confidence": 0.1812,
+      "matches": [
+        "R71-T007"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T007"
+        ],
+        [
+          15.286215823091275,
+          "R71-T003"
+        ],
+        [
+          18.451320168470456,
+          "R71-T006"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 8,
+      "track": "aerial-9",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.6835,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 9,
+      "track": "aerial-10",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.5902,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 10,
+      "track": "aerial-11",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.5224,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 11,
+      "track": "aerial-12",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.3881,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 12,
+      "track": "aerial-13",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.3141,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 13,
+      "track": "aerial-14",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.1977,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 14,
+      "track": "aerial-15",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.1974,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 15,
+      "track": "aerial-16",
+      "view": "aerial",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.1502,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 19,
+      "track": "r50b-22",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        9.859967630831552,
+        -10.53330833740079,
+        0.4589529037475586
+      ],
+      "warm_fraction": 0.5333,
+      "confidence": null,
+      "matches": [
+        "R71-T008"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T008"
+        ],
+        [
+          0.9682862276675752,
+          "R71-T007"
+        ],
+        [
+          16.25257794199377,
+          "R71-T003"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 20,
+      "track": "r50b-23",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        8.895306600871855,
+        -10.615078606513602,
+        0.47686767578125
+      ],
+      "warm_fraction": 0.5119,
+      "confidence": null,
+      "matches": [
+        "R71-T007"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T007"
+        ],
+        [
+          0.9682862276675752,
+          "R71-T008"
+        ],
+        [
+          15.301007373290494,
+          "R71-T003"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 21,
+      "track": "r50b-18",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -9.482552305653353,
+        5.443336330418825,
+        0.2112722396850586
+      ],
+      "warm_fraction": 0.4296,
+      "confidence": 0.6779,
+      "matches": [
+        "R71-T001"
+      ],
+      "nearest": [
+        [
+          0.01657052540675987,
+          "R71-T001"
+        ],
+        [
+          5.692797293456854,
+          "R71-T002"
+        ],
+        [
+          14.781561008050536,
+          "R71-T003"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 22,
+      "track": "r50b-19",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -6.319543124020958,
+        -8.994047392716695,
+        0.4390220642089844
+      ],
+      "warm_fraction": 0.375,
+      "confidence": 0.5136,
+      "matches": [
+        "R71-T003"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T003"
+        ],
+        [
+          14.779884911631612,
+          "R71-T001"
+        ],
+        [
+          15.301007373290494,
+          "R71-T007"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 23,
+      "track": "r50b-21",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        7.695500620842313,
+        7.799705316358841,
+        0.3888683319091797
+      ],
+      "warm_fraction": 0.3679,
+      "confidence": 0.6613,
+      "matches": [
+        "R71-T006"
+      ],
+      "nearest": [
+        [
+          0.016134336453899428,
+          "R71-T006"
+        ],
+        [
+          3.6018278911087838,
+          "R71-T005"
+        ],
+        [
+          16.64242028828876,
+          "R71-T002"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 24,
+      "track": "r50b-17",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -8.62174974844002,
+        11.070539744804272,
+        0.2505369186401367
+      ],
+      "warm_fraction": 0.2677,
+      "confidence": 0.8474,
+      "matches": [
+        "R71-T002"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T002"
+        ],
+        [
+          5.688515410204264,
+          "R71-T001"
+        ],
+        [
+          14.064476811426324,
+          "R71-T005"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 25,
+      "track": "r50b-20",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        5.426384985056352,
+        10.627732810717353,
+        0.4277973175048828
+      ],
+      "warm_fraction": 0.2473,
+      "confidence": 0.484,
+      "matches": [
+        "R71-T005"
+      ],
+      "nearest": [
+        [
+          0.026180289446599826,
+          "R71-T005"
+        ],
+        [
+          3.616392542416634,
+          "R71-T006"
+        ],
+        [
+          14.056229534279394,
+          "R71-T002"
+        ]
+      ]
+    },
+    {
+      "source": "BASE",
+      "frame": 26,
+      "track": "r50b-24",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.6793,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 27,
+      "track": "r50b-25",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.6434,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 28,
+      "track": "r50b-26",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.5766,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 29,
+      "track": "r50b-27",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.5059,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 30,
+      "track": "r50b-28",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.2753,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 31,
+      "track": "r50b-29",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.2125,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 32,
+      "track": "r50b-30",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.1787,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "BASE",
+      "frame": 33,
+      "track": "r50b-31",
+      "view": "r50b",
+      "reason": "NO_VALID_THERMAL_XYZ",
+      "warm_xyz": null,
+      "warm_fraction": 0.0,
+      "confidence": 0.1412,
+      "matches": [],
+      "nearest": []
+    },
+    {
+      "source": "EXTRA",
+      "frame": 1,
+      "track": "aerial-5",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -9.459970987622125,
+        5.442439005717139,
+        0.20786571502685547
+      ],
+      "warm_fraction": 0.4363,
+      "confidence": 0.4154,
+      "matches": [
+        "R71-T001"
+      ],
+      "nearest": [
+        [
+          0.01872524870799986,
+          "R71-T001"
+        ],
+        [
+          5.717859639593314,
+          "R71-T002"
+        ],
+        [
+          12.68389177988798,
+          "R71-T004"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 2,
+      "track": "aerial-3",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        5.445836149617999,
+        10.552397382307923,
+        0.4751243591308594
+      ],
+      "warm_fraction": 0.4,
+      "confidence": 0.5829,
+      "matches": [
+        "R71-T005"
+      ],
+      "nearest": [
+        [
+          0.04838540869209782,
+          "R71-T005"
+        ],
+        [
+          3.551783687807249,
+          "R71-T006"
+        ],
+        [
+          14.074786721729337,
+          "R71-T002"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 3,
+      "track": "aerial-6",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -6.336330384509235,
+        -9.021440118194928,
+        0.4194221496582031
+      ],
+      "warm_fraction": 0.3438,
+      "confidence": 0.1293,
+      "matches": [
+        "R71-T003"
+      ],
+      "nearest": [
+        [
+          8.881784197001252e-16,
+          "R71-T003"
+        ],
+        [
+          7.246979519898039,
+          "R71-T004"
+        ],
+        [
+          14.8067051705289,
+          "R71-T001"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 4,
+      "track": "aerial-4",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        7.706784935119419,
+        7.8142194836594525,
+        0.39962005615234375
+      ],
+      "warm_fraction": 0.327,
+      "confidence": 0.5073,
+      "matches": [
+        "R71-T006"
+      ],
+      "nearest": [
+        [
+          0.011439001417647329,
+          "R71-T006"
+        ],
+        [
+          3.553268319155837,
+          "R71-T005"
+        ],
+        [
+          14.76055969411739,
+          "R71-T004"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 5,
+      "track": "aerial-2",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -8.61652152203274,
+        11.097618051239161,
+        0.24609947204589844
+      ],
+      "warm_fraction": 0.2841,
+      "confidence": 0.8433,
+      "matches": [
+        "R71-T002"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T002"
+        ],
+        [
+          5.716539996099592,
+          "R71-T001"
+        ],
+        [
+          14.06830203214331,
+          "R71-T005"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 6,
+      "track": "aerial-7",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -1.0589290001655183,
+        -4.0575219910760065,
+        0.1949605941772461
+      ],
+      "warm_fraction": 0.1755,
+      "confidence": 0.2546,
+      "matches": [
+        "R71-T004"
+      ],
+      "nearest": [
+        [
+          0.002754847498934729,
+          "R71-T004"
+        ],
+        [
+          7.248574448407198,
+          "R71-T003"
+        ],
+        [
+          11.88382258501989,
+          "R71-T007"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 7,
+      "track": "aerial-8",
+      "view": "aerial",
+      "reason": "LINKED",
+      "warm_xyz": [
+        8.84757308729992,
+        -10.615243374797506,
+        0.4826164245605469
+      ],
+      "warm_fraction": 0.0372,
+      "confidence": 0.1317,
+      "matches": [
+        "R71-T007"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T007"
+        ],
+        [
+          0.9673487085280355,
+          "R71-T008"
+        ],
+        [
+          11.882127915686944,
+          "R71-T004"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 25,
+      "track": "r50b-18",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        7.758709097445171,
+        7.806498890273991,
+        0.3952217102050781
+      ],
+      "warm_fraction": 0.5,
+      "confidence": 0.1664,
+      "matches": [
+        "R71-T006"
+      ],
+      "nearest": [
+        [
+          0.05050277606885971,
+          "R71-T006"
+        ],
+        [
+          3.5611824061021817,
+          "R71-T005"
+        ],
+        [
+          14.875560078428368,
+          "R71-T004"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 26,
+      "track": "r50b-16",
+      "view": "r50b",
+      "reason": "UNMATCHED",
+      "warm_xyz": [
+        -8.904491042285724,
+        5.514442187435754,
+        0.1328105926513672
+      ],
+      "warm_fraction": 0.4056,
+      "confidence": 0.3003,
+      "matches": [],
+      "nearest": [
+        [
+          5.610611553289496,
+          "R71-T002"
+        ],
+        [
+          12.365858471875603,
+          "R71-T004"
+        ],
+        [
+          14.798766161866464,
+          "R71-T003"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 27,
+      "track": "r50b-20",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        8.93277035831543,
+        -10.575544352934028,
+        0.4670724868774414
+      ],
+      "warm_fraction": 0.369,
+      "confidence": null,
+      "matches": [
+        "R71-T007"
+      ],
+      "nearest": [
+        [
+          0.11775463451706071,
+          "R71-T007"
+        ],
+        [
+          0.8542217905118714,
+          "R71-T008"
+        ],
+        [
+          11.973144648830687,
+          "R71-T004"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 28,
+      "track": "r50b-15",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        5.450685518549273,
+        10.550159968040063,
+        0.4219379425048828
+      ],
+      "warm_fraction": 0.3631,
+      "confidence": 0.4977,
+      "matches": [
+        "R71-T005"
+      ],
+      "nearest": [
+        [
+          0.0319804508973689,
+          "R71-T005"
+        ],
+        [
+          3.547052969674213,
+          "R71-T006"
+        ],
+        [
+          14.06819755365556,
+          "R71-T002"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 29,
+      "track": "r50b-17",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -6.338530285746383,
+        -9.043722005432045,
+        0.4269561767578125
+      ],
+      "warm_fraction": 0.3167,
+      "confidence": 0.2907,
+      "matches": [
+        "R71-T003"
+      ],
+      "nearest": [
+        [
+          0.01923903974313834,
+          "R71-T003"
+        ],
+        [
+          7.168608812490315,
+          "R71-T004"
+        ],
+        [
+          15.246603526352862,
+          "R71-T007"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 30,
+      "track": "r50b-14",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -8.603940722278281,
+        11.10896955017607,
+        0.24703025817871094
+      ],
+      "warm_fraction": 0.3041,
+      "confidence": 0.7699,
+      "matches": [
+        "R71-T002"
+      ],
+      "nearest": [
+        [
+          0.007010492989818675,
+          "R71-T002"
+        ],
+        [
+          14.068027423432813,
+          "R71-T005"
+        ],
+        [
+          16.644770348463737,
+          "R71-T006"
+        ]
+      ]
+    },
+    {
+      "source": "EXTRA",
+      "frame": 31,
+      "track": "r50b-19",
+      "view": "r50b",
+      "reason": "LINKED",
+      "warm_xyz": [
+        -1.1417363754770165,
+        -4.111009302478265,
+        0.20194339752197266
+      ],
+      "warm_fraction": 0.2838,
+      "confidence": 0.3212,
+      "matches": [
+        "R71-T004"
+      ],
+      "nearest": [
+        [
+          0.0,
+          "R71-T004"
+        ],
+        [
+          7.170798928901009,
+          "R71-T003"
+        ],
+        [
+          11.909444848589821,
+          "R71-T007"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+[
+ {
+  "decision_id": "test-001",
+  "decision": "REPORT",
+  "target_id": "V999",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": false,
+  "reason": "UNKNOWN_TARGET_ID",
+  "mission_state": "IDLE",
+  "stamp_ns": 25145000000,
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-002",
+  "decision": "EXPLORE",
+  "target_id": null,
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 25148000000,
+  "result": {
+   "aerial_cmd": {
+    "cmd": "EXPLORE"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-003",
+  "decision": "EXPLORE",
+  "target_id": null,
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 239217000000,
+  "result": {
+   "aerial_cmd": {
+    "cmd": "EXPLORE"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-004",
+  "decision": "REPORT",
+  "target_id": "V001",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": false,
+  "reason": "TARGET_NOT_VERIFIED",
+  "mission_state": "EXPLORING",
+  "stamp_ns": 307331000000,
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-005",
+  "decision": "APPROACH",
+  "target_id": "V001",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "EXPLORING",
+  "stamp_ns": 307334000000,
+  "result": {
+   "r18_task": {
+    "task_id": "vla-vla-V001-001",
+    "target_id": "V001",
+    "target_xy_map": [
+     -13.511,
+     -3.8
+    ],
+    "target_uncertainty": 0.61,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-006",
+  "decision": "VERIFY",
+  "target_id": "V001",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 321400000000,
+  "result": {
+   "dwell_s": 12.0
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-007",
+  "decision": "APPROACH",
+  "target_id": "V001",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 329200000000,
+  "result": {
+   "r18_task": {
+    "task_id": "vla-vla-V001-002",
+    "target_id": "V001",
+    "target_xy_map": [
+     -13.511,
+     -3.8
+    ],
+    "target_uncertainty": 0.61,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-008",
+  "decision": "VERIFY",
+  "target_id": "V001",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 361200000000,
+  "result": {
+   "dwell_s": 12.0
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-009",
+  "decision": "REPORT",
+  "target_id": "V001",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 369855000000,
+  "result": {
+   "report": {
+    "schema": "rescue_vla_report_v1",
+    "target_id": "V001",
+    "decision_id": "test-009",
+    "map_xy": [
+     -13.76,
+     -3.895
+    ],
+    "world_xy": [
+     -13.514,
+     -3.796
+    ],
+    "position_sigma_m": 0.789,
+    "temperature": {
+     "bbox_max_c": 35.25,
+     "human_band_pixels": 4048,
+     "human_band_median_c": 35.25,
+     "human_band_max_c": 35.25,
+     "human_band_k": [
+      298.29,
+      312.25
+     ],
+     "source": "ground",
+     "stamp_ns": 357600000000
+    },
+    "detection_confidence": 0.9372,
+    "verification": {
+     "schema": "rescue_arrival_verification_v9",
+     "target_id": "V001",
+     "stamp_ns": 356954000000,
+     "motion_authorized": false,
+     "victim_id": "V001",
+     "status": "SAME_VICTIM_VERIFIED",
+     "checks": {
+      "CURRENT_GROUND_CONFIRMATION": true,
+      "RGB_THERMAL_DEPTH": true,
+      "FRESH_GROUND_POSITION": true,
+      "SAME_VICTIM": true,
+      "UNAMBIGUOUS": true
+     },
+     "reasons": [],
+     "same_victim": {
+      "d2": 0.181,
+      "dist_m": 0.267,
+      "residual_xy_m": [
+       -0.249,
+       -0.095
+      ],
+      "gate_chi2": 5.991,
+      "euclid_limit_m": 1.0
+     },
+     "other_ground_victims": [
+      {
+       "victim_id": "V003",
+       "d2": 26.609,
+       "dist_m": 3.201,
+       "in_gate": false
+      }
+     ],
+     "historical_confirmation_only": false,
+     "window": {
+      "window_s": 2.0,
+      "ground_independent_observations": 8,
+      "ground_rgb_thermal_observations": 8,
+      "sensors": [
+       "depth",
+       "rgb",
+       "thermal"
+      ],
+      "required": 2
+     },
+     "target_xy_map": [
+      -13.511,
+      -3.8
+     ],
+     "ground_xy_map": [
+      -13.76,
+      -3.895
+     ],
+     "ground_track_ids": [
+      "T0002"
+     ],
+     "secondary_tracks": {},
+     "multi_person_evidence": null,
+     "range_to_center_m": 2.117,
+     "world_map_pair": {
+      "victim_id": "V001",
+      "residual_xy_m": [
+       -0.249,
+       -0.095
+      ],
+      "residual_m": 0.267,
+      "d2": 0.181,
+      "within_95": true,
+      "stamp_ns": 356954000000
+     }
+    },
+    "human_liveness": "NOT_VERIFIED",
+    "stamp_ns": 369855000000,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-010",
+  "decision": "APPROACH",
+  "target_id": "V002",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 369880000000,
+  "result": {
+   "r18_task": {
+    "task_id": "vla-vla-V002-003",
+    "target_id": "V002",
+    "target_xy_map": [
+     13.753,
+     -7.544
+    ],
+    "target_uncertainty": 0.62,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-011",
+  "decision": "STOP",
+  "target_id": null,
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "NAVIGATING",
+  "stamp_ns": 373669000000,
+  "result": {
+   "cancelled_task": "vla-vla-V002-003"
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-012",
+  "decision": "APPROACH",
+  "target_id": "V002",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": false,
+  "reason": "STOPPED_OPERATOR_RESUME_REQUIRED",
+  "mission_state": "STOPPED",
+  "stamp_ns": 373712000000,
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-013",
+  "decision": "APPROACH",
+  "target_id": "V002",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 373715000000,
+  "result": {
+   "r18_task": {
+    "task_id": "vla-vla-V002-004",
+    "target_id": "V002",
+    "target_xy_map": [
+     13.753,
+     -7.544
+    ],
+    "target_uncertainty": 0.62,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-014",
+  "decision": "VERIFY",
+  "target_id": "V002",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 528038000000,
+  "result": {
+   "dwell_s": 12.0
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-015",
+  "decision": "REPORT",
+  "target_id": "V002",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 537430000000,
+  "result": {
+   "report": {
+    "schema": "rescue_vla_report_v1",
+    "target_id": "V002",
+    "decision_id": "test-015",
+    "map_xy": [
+     13.781,
+     -7.824
+    ],
+    "world_xy": [
+     13.732,
+     -7.545
+    ],
+    "position_sigma_m": 1.018,
+    "temperature": {
+     "bbox_max_c": 35.25,
+     "human_band_pixels": 3632,
+     "human_band_median_c": 35.25,
+     "human_band_max_c": 35.25,
+     "human_band_k": [
+      298.29,
+      312.25
+     ],
+     "source": "ground",
+     "stamp_ns": 523800000000
+    },
+    "detection_confidence": 0.7402,
+    "verification": {
+     "schema": "rescue_arrival_verification_v9",
+     "target_id": "V002",
+     "stamp_ns": 523200000000,
+     "motion_authorized": false,
+     "victim_id": "V002",
+     "status": "SAME_VICTIM_VERIFIED",
+     "checks": {
+      "CURRENT_GROUND_CONFIRMATION": true,
+      "RGB_THERMAL_DEPTH": true,
+      "FRESH_GROUND_POSITION": true,
+      "SAME_VICTIM": true,
+      "UNAMBIGUOUS": true
+     },
+     "reasons": [],
+     "same_victim": {
+      "d2": 0.143,
+      "dist_m": 0.281,
+      "residual_xy_m": [
+       0.028,
+       -0.28
+      ],
+      "gate_chi2": 5.991,
+      "euclid_limit_m": 1.0
+     },
+     "other_ground_victims": [],
+     "historical_confirmation_only": false,
+     "window": {
+      "window_s": 2.0,
+      "ground_independent_observations": 10,
+      "ground_rgb_thermal_observations": 10,
+      "sensors": [
+       "depth",
+       "rgb",
+       "thermal"
+      ],
+      "required": 2
+     },
+     "target_xy_map": [
+      13.753,
+      -7.544
+     ],
+     "ground_xy_map": [
+      13.781,
+      -7.824
+     ],
+     "ground_track_ids": [
+      "T0003"
+     ],
+     "secondary_tracks": {},
+     "multi_person_evidence": null,
+     "range_to_center_m": 2.054,
+     "world_map_pair": {
+      "victim_id": "V002",
+      "residual_xy_m": [
+       0.028,
+       -0.28
+      ],
+      "residual_m": 0.281,
+      "d2": 0.143,
+      "within_95": true,
+      "stamp_ns": 523200000000
+     }
+    },
+    "human_liveness": "NOT_VERIFIED",
+    "stamp_ns": 537430000000,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-016",
+  "decision": "APPROACH",
+  "target_id": "V003",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 537448000000,
+  "result": {
+   "r18_task": {
+    "task_id": "vla-vla-V003-005",
+    "target_id": "V003",
+    "target_xy_map": [
+     -11.075,
+     -6.215
+    ],
+    "target_uncertainty": 0.59,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-017",
+  "decision": "VERIFY",
+  "target_id": "V003",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 677482000000,
+  "result": {
+   "dwell_s": 12.0
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-018",
+  "decision": "REPORT",
+  "target_id": "V003",
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 685600000000,
+  "result": {
+   "report": {
+    "schema": "rescue_vla_report_v1",
+    "target_id": "V003",
+    "decision_id": "test-018",
+    "map_xy": [
+     -11.117,
+     -6.259
+    ],
+    "world_xy": [
+     -11.075,
+     -6.215
+    ],
+    "position_sigma_m": 0.585,
+    "temperature": {
+     "bbox_max_c": 35.25,
+     "human_band_pixels": 4209,
+     "human_band_median_c": 35.25,
+     "human_band_max_c": 35.25,
+     "human_band_k": [
+      298.29,
+      312.25
+     ],
+     "source": "ground",
+     "stamp_ns": 674000000000
+    },
+    "detection_confidence": 0.948,
+    "verification": {
+     "schema": "rescue_arrival_verification_v9",
+     "target_id": "V003",
+     "stamp_ns": 673530000000,
+     "motion_authorized": false,
+     "victim_id": "V003",
+     "status": "SAME_VICTIM_VERIFIED",
+     "checks": {
+      "CURRENT_GROUND_CONFIRMATION": true,
+      "RGB_THERMAL_DEPTH": true,
+      "FRESH_GROUND_POSITION": true,
+      "SAME_VICTIM": true,
+      "UNAMBIGUOUS": true
+     },
+     "reasons": [],
+     "same_victim": {
+      "d2": 0.01,
+      "dist_m": 0.061,
+      "residual_xy_m": [
+       -0.042,
+       -0.044
+      ],
+      "gate_chi2": 5.991,
+      "euclid_limit_m": 1.0
+     },
+     "other_ground_victims": [
+      {
+       "victim_id": "V001",
+       "d2": 33.176,
+       "dist_m": 3.42,
+       "in_gate": false
+      }
+     ],
+     "historical_confirmation_only": false,
+     "window": {
+      "window_s": 2.0,
+      "ground_independent_observations": 9,
+      "ground_rgb_thermal_observations": 9,
+      "sensors": [
+       "depth",
+       "rgb",
+       "thermal"
+      ],
+      "required": 2
+     },
+     "target_xy_map": [
+      -11.075,
+      -6.215
+     ],
+     "ground_xy_map": [
+      -11.117,
+      -6.259
+     ],
+     "ground_track_ids": [
+      "T0001"
+     ],
+     "secondary_tracks": {},
+     "multi_person_evidence": null,
+     "range_to_center_m": 2.027,
+     "world_map_pair": {
+      "victim_id": "V003",
+      "residual_xy_m": [
+       -0.042,
+       -0.044
+      ],
+      "residual_m": 0.061,
+      "d2": 0.01,
+      "within_95": true,
+      "stamp_ns": 673530000000
+     }
+    },
+    "human_liveness": "NOT_VERIFIED",
+    "stamp_ns": 685600000000,
+    "session_id": "vla"
+   }
+  },
+  "motion_authorized": false
+ },
+ {
+  "decision_id": "test-019",
+  "decision": "STOP",
+  "target_id": null,
+  "source": "TEST_COMMAND_NOT_VLA",
+  "accepted": true,
+  "reason": null,
+  "mission_state": "IDLE",
+  "stamp_ns": 685600000000,
+  "result": {
+   "cancelled_task": null
+  },
+  "motion_authorized": false
+ }
+]

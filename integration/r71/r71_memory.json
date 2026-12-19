@@ -1,0 +1,1078 @@
+{
+  "schema": "rescue_r71_memory_v1",
+  "mode": "OFFLINE_REPLAY",
+  "status": "HOLD",
+  "motion_authorized": false,
+  "registration_validated": false,
+  "target_selection_validated": false,
+  "temporal_sequence_trained": false,
+  "source_sha256": "87958ee086f11b6a71ea93d0eb4f43d3484fb9ec37d50b4e3471abdfc8a760a1",
+  "candidate_count": 8,
+  "confirmed_count": 0,
+  "visited_count": 0,
+  "association_threshold_m": 0.4,
+  "nearby_review_threshold_m": 1.2,
+  "base_stats": {
+    "frames": 36,
+    "accepted_verify": 30,
+    "linked": 13,
+    "ambiguous": 0,
+    "unmatched": 0,
+    "rejected": 17
+  },
+  "extra_stats": {
+    "frames": 48,
+    "accepted_verify": 14,
+    "linked": 13,
+    "ambiguous": 0,
+    "unmatched": 1,
+    "rejected": 0
+  },
+  "targets": [
+    {
+      "target_id": "R71-T001",
+      "frame": "world_candidate",
+      "world_xyz": [
+        -9.472448445232256,
+        5.44518808865393,
+        0.20673370361328125
+      ],
+      "map_xy": null,
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "r50b"
+      ],
+      "view_count": 3,
+      "mean_pixels": 236.0,
+      "spread_m": 0.012803177598314107,
+      "observations": [
+        {
+          "xyz": [
+            -9.472448445232256,
+            5.444157684656277,
+            0.20673370361328125
+          ],
+          "pixels": 232,
+          "box": [
+            211,
+            478,
+            226,
+            513
+          ],
+          "view": "aerial"
+        },
+        {
+          "xyz": [
+            -9.466133688163353,
+            5.44518808865393,
+            0.21001434326171875
+          ],
+          "pixels": 236,
+          "box": [
+            211,
+            515,
+            226,
+            550
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            -9.478117416336838,
+            5.4465251688244445,
+            0.20571041107177734
+          ],
+          "pixels": 240,
+          "box": [
+            211,
+            589,
+            226,
+            625
+          ],
+          "view": "extra_aerial"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "aerial",
+          "track": "aerial-3",
+          "frame_number": 2,
+          "decision_id": "a6c3e92b035e2d8a",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.004482246716006208,
+          "inference_ms": 10.109206999914022
+        },
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-18",
+          "frame_number": 21,
+          "decision_id": "59d94925fe560a8e",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.01657052540675987,
+          "inference_ms": 9.562810999341309
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-5",
+          "frame_number": 1,
+          "decision_id": "44c883085b47f643",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.01872524870799986,
+          "inference_ms": 14.50770600058604
+        }
+      ],
+      "review_reasons": [],
+      "nearby": [],
+      "status": "VLA_SUPPORTED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 3,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T002",
+      "frame": "world_candidate",
+      "world_xyz": [
+        -8.619135635236379,
+        11.08468239498379,
+        0.24871397018432617
+      ],
+      "map_xy": null,
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "mean_pixels": 220.0,
+      "spread_m": 0.04977234557853303,
+      "observations": [
+        {
+          "xyz": [
+            -8.627783626859877,
+            11.07174673872842,
+            0.2503976821899414
+          ],
+          "pixels": 216,
+          "box": [
+            94,
+            472,
+            127,
+            492
+          ],
+          "view": "aerial"
+        },
+        {
+          "xyz": [
+            -8.62174974844002,
+            11.070539744804272,
+            0.2505369186401367
+          ],
+          "pixels": 212,
+          "box": [
+            94,
+            509,
+            127,
+            529
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            -8.61652152203274,
+            11.097618051239161,
+            0.24609947204589844
+          ],
+          "pixels": 225,
+          "box": [
+            94,
+            584,
+            127,
+            604
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            -8.605044139823963,
+            11.11589266231442,
+            0.24703025817871094
+          ],
+          "pixels": 227,
+          "box": [
+            94,
+            621,
+            127,
+            640
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "aerial",
+          "track": "aerial-2",
+          "frame_number": 6,
+          "decision_id": "9afd30a983b718d0",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 17.440564999560593
+        },
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-17",
+          "frame_number": 24,
+          "decision_id": "252dc5539433a29f",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 8.583754999563098
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-2",
+          "frame_number": 5,
+          "decision_id": "454773cda97909be",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 7.825959997717291
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_r50b",
+          "track": "r50b-14",
+          "frame_number": 30,
+          "decision_id": "457bfc288f0ac4bb",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.007010492989818675,
+          "inference_ms": 10.892663001868641
+        }
+      ],
+      "review_reasons": [],
+      "nearby": [],
+      "status": "VLA_SUPPORTED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T003",
+      "frame": "world_candidate",
+      "world_xyz": [
+        -6.327550225438774,
+        -9.007743755455811,
+        0.42879772186279297
+      ],
+      "map_xy": null,
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "mean_pixels": 86.5,
+      "spread_m": 0.08593477459098786,
+      "observations": [
+        {
+          "xyz": [
+            -6.324712323401728,
+            -8.973568801948643,
+            0.4381732940673828
+          ],
+          "pixels": 86,
+          "box": [
+            483,
+            434,
+            497,
+            446
+          ],
+          "view": "aerial"
+        },
+        {
+          "xyz": [
+            -6.319543124020958,
+            -8.994047392716695,
+            0.4390220642089844
+          ],
+          "pixels": 90,
+          "box": [
+            483,
+            471,
+            497,
+            483
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            -6.3363303845092345,
+            -9.021440118194928,
+            0.4194221496582031
+          ],
+          "pixels": 88,
+          "box": [
+            483,
+            545,
+            497,
+            558
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            -6.3303881274758185,
+            -9.05600986174107,
+            0.4145927429199219
+          ],
+          "pixels": 82,
+          "box": [
+            483,
+            582,
+            497,
+            596
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "aerial",
+          "track": "aerial-5",
+          "frame_number": 5,
+          "decision_id": "ce9e7dbdb0b7e7fa",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 8.699173002241878
+        },
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-19",
+          "frame_number": 22,
+          "decision_id": "c4a70c4e66813e1d",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 10.795025998959318
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-6",
+          "frame_number": 3,
+          "decision_id": "981b80b07205946d",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 8.881784197001252e-16,
+          "inference_ms": 10.844807999092154
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_r50b",
+          "track": "r50b-17",
+          "frame_number": 29,
+          "decision_id": "a6521d14f136df20",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.01923903974313834,
+          "inference_ms": 7.372512998699676
+        }
+      ],
+      "review_reasons": [],
+      "nearby": [],
+      "status": "VLA_SUPPORTED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T004",
+      "frame": "world_candidate",
+      "world_xyz": [
+        -1.1001883314645986,
+        -4.085564143793868,
+        0.19888830184936523
+      ],
+      "map_xy": null,
+      "views": [
+        "extra_aerial",
+        "extra_r50b"
+      ],
+      "view_count": 2,
+      "mean_pixels": 107.5,
+      "spread_m": 0.09763256979718854,
+      "observations": [
+        {
+          "xyz": [
+            -1.0586402874521808,
+            -4.0601189851094714,
+            0.1958332061767578
+          ],
+          "pixels": 89,
+          "box": [
+            388,
+            446,
+            409,
+            457
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            -1.1417363754770165,
+            -4.111009302478265,
+            0.20194339752197266
+          ],
+          "pixels": 126,
+          "box": [
+            388,
+            484,
+            409,
+            495
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-7",
+          "frame_number": 6,
+          "decision_id": "8c698033bc9cbf3e",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.002754847498934729,
+          "inference_ms": 12.586984001245582
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_r50b",
+          "track": "r50b-19",
+          "frame_number": 31,
+          "decision_id": "835f6cbf2619971b",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 7.696826000028523
+        }
+      ],
+      "review_reasons": [],
+      "nearby": [],
+      "status": "VLA_SUPPORTED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 2,
+      "vla_views": [
+        "extra_aerial",
+        "extra_r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T005",
+      "frame": "world_candidate",
+      "world_xyz": [
+        5.436892542625823,
+        10.576499502252808,
+        0.4267463684082031
+      ],
+      "map_xy": null,
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "mean_pixels": 56.0,
+      "spread_m": 0.09898620665394829,
+      "observations": [
+        {
+          "xyz": [
+            5.423237648752992,
+            10.613161600829566,
+            0.42635345458984375
+          ],
+          "pixels": 52,
+          "box": [
+            115,
+            213,
+            127,
+            226
+          ],
+          "view": "aerial"
+        },
+        {
+          "xyz": [
+            5.433818390213641,
+            10.60263378157221,
+            0.4282341003417969
+          ],
+          "pixels": 49,
+          "box": [
+            115,
+            251,
+            128,
+            263
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            5.439966695038004,
+            10.550365222933408,
+            0.4271392822265625
+          ],
+          "pixels": 59,
+          "box": [
+            115,
+            327,
+            129,
+            338
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            5.450640310509473,
+            10.51838078512758,
+            0.41835594177246094
+          ],
+          "pixels": 64,
+          "box": [
+            115,
+            364,
+            129,
+            375
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "aerial",
+          "track": "aerial-4",
+          "frame_number": 4,
+          "decision_id": "b8aff0f60f1eef00",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.006640409307548508,
+          "inference_ms": 7.703145001869416
+        },
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-20",
+          "frame_number": 25,
+          "decision_id": "5d5f720599e05afd",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.026180289446599826,
+          "inference_ms": 7.6811590006400365
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-3",
+          "frame_number": 2,
+          "decision_id": "ed78647389c36705",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.04838540869209782,
+          "inference_ms": 10.346578997996403
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_r50b",
+          "track": "r50b-15",
+          "frame_number": 28,
+          "decision_id": "2e19a1b480e35eff",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0319804508973689,
+          "inference_ms": 8.685532000527019
+        }
+      ],
+      "review_reasons": [],
+      "nearby": [],
+      "status": "VLA_SUPPORTED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T006",
+      "frame": "world_candidate",
+      "world_xyz": [
+        7.7031852168762684,
+        7.8146289769793125,
+        0.4021439552307129
+      ],
+      "map_xy": null,
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "mean_pixels": 106.0,
+      "spread_m": 0.03402308316236447,
+      "observations": [
+        {
+          "xyz": [
+            7.692714535043943,
+            7.793525607539502,
+            0.39226531982421875
+          ],
+          "pixels": 107,
+          "box": [
+            166,
+            169,
+            187,
+            181
+          ],
+          "view": "aerial"
+        },
+        {
+          "xyz": [
+            7.698242338588635,
+            7.814210409015245,
+            0.39538002014160156
+          ],
+          "pixels": 107,
+          "box": [
+            166,
+            207,
+            187,
+            218
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            7.708128095163902,
+            7.815047544943381,
+            0.41094970703125
+          ],
+          "pixels": 104,
+          "box": [
+            166,
+            282,
+            187,
+            293
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            7.711188904029282,
+            7.816748284511926,
+            0.4089078903198242
+          ],
+          "pixels": 106,
+          "box": [
+            166,
+            319,
+            187,
+            331
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "aerial",
+          "track": "aerial-6",
+          "frame_number": 3,
+          "decision_id": "c73964077b02811f",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0015957354708116488,
+          "inference_ms": 10.936972001218237
+        },
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-21",
+          "frame_number": 23,
+          "decision_id": "4fb2e769eb3468c5",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.016134336453899428,
+          "inference_ms": 11.63943599749473
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-4",
+          "frame_number": 4,
+          "decision_id": "dd195a9bd52dbe7f",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.011439001417647329,
+          "inference_ms": 9.149165998678654
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_r50b",
+          "track": "r50b-18",
+          "frame_number": 25,
+          "decision_id": "30c7b1efc33fb718",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.05050277606885971,
+          "inference_ms": 8.350155996595277
+        }
+      ],
+      "review_reasons": [],
+      "nearby": [],
+      "status": "VLA_SUPPORTED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T007",
+      "frame": "world_candidate",
+      "world_xyz": [
+        8.86006672721282,
+        -10.617557682651828,
+        0.47974205017089844
+      ],
+      "map_xy": null,
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "mean_pixels": 44.0,
+      "spread_m": 0.06998677724465224,
+      "observations": [
+        {
+          "xyz": [
+            8.872560367125718,
+            -10.619871990506148,
+            0.46952247619628906
+          ],
+          "pixels": 45,
+          "box": [
+            516,
+            147,
+            522,
+            161
+          ],
+          "view": "aerial"
+        },
+        {
+          "xyz": [
+            8.895306600871855,
+            -10.615078606513602,
+            0.47686767578125
+          ],
+          "pixels": 43,
+          "box": [
+            516,
+            184,
+            522,
+            198
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            8.84757308729992,
+            -10.615243374797506,
+            0.4826164245605469
+          ],
+          "pixels": 43,
+          "box": [
+            516,
+            259,
+            522,
+            274
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            8.826004598581907,
+            -10.622531625222148,
+            0.48317909240722656
+          ],
+          "pixels": 45,
+          "box": [
+            516,
+            297,
+            522,
+            311
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "aerial",
+          "track": "aerial-7",
+          "frame_number": 7,
+          "decision_id": "1eca02de494d95f7",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 13.709146001929184
+        },
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-23",
+          "frame_number": 20,
+          "decision_id": "0f6a1bf284c89bc2",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 8.651223997730995
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_aerial",
+          "track": "aerial-8",
+          "frame_number": 7,
+          "decision_id": "15ac37e6fc3f9efc",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 11.321216999931494
+        },
+        {
+          "run_id": "21c1271239e1",
+          "view": "extra_r50b",
+          "track": "r50b-20",
+          "frame_number": 27,
+          "decision_id": "f210b85d93ab9e4e",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.11775463451706071,
+          "inference_ms": 8.694418997038156
+        }
+      ],
+      "review_reasons": [
+        "NEARBY_CANDIDATE"
+      ],
+      "nearby": [
+        {
+          "target_id": "R71-T008",
+          "distance_m": 0.9550167006348104
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ]
+    },
+    {
+      "target_id": "R71-T008",
+      "frame": "world_candidate",
+      "world_xyz": [
+        9.810962069458299,
+        -10.531402253465728,
+        0.4589529037475586
+      ],
+      "map_xy": null,
+      "views": [
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 3,
+      "mean_pixels": 12.666666666666666,
+      "spread_m": 0.07452504461994193,
+      "observations": [
+        {
+          "xyz": [
+            9.859967630831552,
+            -10.53330833740079,
+            0.4589529037475586
+          ],
+          "pixels": 8,
+          "box": [
+            516,
+            170,
+            519,
+            175
+          ],
+          "view": "r50b"
+        },
+        {
+          "xyz": [
+            9.810962069458299,
+            -10.531402253465728,
+            0.45779991149902344
+          ],
+          "pixels": 13,
+          "box": [
+            516,
+            245,
+            519,
+            252
+          ],
+          "view": "extra_aerial"
+        },
+        {
+          "xyz": [
+            9.78568892176652,
+            -10.528576940248383,
+            0.46273040771484375
+          ],
+          "pixels": 17,
+          "box": [
+            516,
+            283,
+            519,
+            291
+          ],
+          "view": "extra_r50b"
+        }
+      ],
+      "vla_evidence": [
+        {
+          "run_id": "a670ede16816",
+          "view": "r50b",
+          "track": "r50b-22",
+          "frame_number": 19,
+          "decision_id": "e31ef739535a1930",
+          "action": "VERIFY",
+          "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+          "association_distance_m": 0.0,
+          "inference_ms": 10.375752000982175
+        }
+      ],
+      "review_reasons": [
+        "NEARBY_CANDIDATE"
+      ],
+      "nearby": [
+        {
+          "target_id": "R71-T007",
+          "distance_m": 0.9550167006348104
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "visited": false,
+      "victim_confirmed": false,
+      "motion_authorized": false,
+      "vla_verify_count": 1,
+      "vla_views": [
+        "r50b"
+      ]
+    }
+  ],
+  "weak_observations": [
+    {
+      "xyz": [
+        9.881018617918205,
+        -10.532065593783296,
+        0.4627265930175781
+      ],
+      "pixels": 7,
+      "box": [
+        516,
+        133,
+        519,
+        137
+      ],
+      "view": "aerial"
+    },
+    {
+      "xyz": [
+        -0.8272432654643942,
+        -3.905835172433587,
+        0.1402263641357422
+      ],
+      "pixels": 5,
+      "box": [
+        390,
+        371,
+        394,
+        373
+      ],
+      "view": "r50b"
+    },
+    {
+      "xyz": [
+        -8.904491042285724,
+        5.514442187435754,
+        0.1328105926513672
+      ],
+      "pixels": 73,
+      "box": [
+        215,
+        626,
+        224,
+        640
+      ],
+      "view": "extra_r50b"
+    }
+  ]
+}

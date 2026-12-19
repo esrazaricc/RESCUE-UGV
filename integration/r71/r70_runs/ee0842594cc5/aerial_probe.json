@@ -1,0 +1,37 @@
+{
+  "distinct_rows": 5,
+  "n": 5,
+  "stable": true,
+  "trials": [
+    {
+      "action": "VERIFY",
+      "slot": 1,
+      "track": "aerial-3",
+      "margin": 0.009796828031539917
+    },
+    {
+      "action": "VERIFY",
+      "slot": 0,
+      "track": "aerial-3",
+      "margin": 0.009796865284442902
+    },
+    {
+      "action": "VERIFY",
+      "slot": 4,
+      "track": "aerial-3",
+      "margin": 0.009796828031539917
+    },
+    {
+      "action": "VERIFY",
+      "slot": 3,
+      "track": "aerial-3",
+      "margin": 0.009796872735023499
+    },
+    {
+      "action": "VERIFY",
+      "slot": 2,
+      "track": "aerial-3",
+      "margin": 0.009796828031539917
+    }
+  ]
+}

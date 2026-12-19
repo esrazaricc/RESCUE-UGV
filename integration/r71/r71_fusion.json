@@ -1,0 +1,275 @@
+{
+  "schema": "rescue_r71_fusion_v1",
+  "mode": "OFFLINE_REPLAY",
+  "status": "HOLD",
+  "motion_authorized": false,
+  "registration_validated": false,
+  "target_selection_validated": false,
+  "source_hashes": {
+    "memory": "2062c4a7a8bd58961868ddf6340bf5a3827cd31577afbf9898677af47b4d8e23",
+    "audit": "8f59ded168aac5a1fc9c3d3f8c59a146c69e3d33fd8c71b56124d6ab71ff5f53"
+  },
+  "candidate_count": 8,
+  "eligible_count": 6,
+  "review_count": 2,
+  "orphan_count": 1,
+  "eligible": [
+    {
+      "target_id": "R71-T001",
+      "world_xyz": [
+        -9.472448445232256,
+        5.44518808865393,
+        0.20673370361328125
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "r50b"
+      ],
+      "view_count": 3,
+      "spread_m": 0.012803177598314107,
+      "mean_pixels": 236.0,
+      "vla_verify_count": 3,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "r50b"
+      ],
+      "reasons": [],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "ELIGIBLE_FOR_VLA_REPLAY"
+    },
+    {
+      "target_id": "R71-T002",
+      "world_xyz": [
+        -8.619135635236379,
+        11.08468239498379,
+        0.24871397018432617
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "spread_m": 0.04977234557853303,
+      "mean_pixels": 220.0,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "reasons": [],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "ELIGIBLE_FOR_VLA_REPLAY"
+    },
+    {
+      "target_id": "R71-T003",
+      "world_xyz": [
+        -6.327550225438774,
+        -9.007743755455811,
+        0.42879772186279297
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "spread_m": 0.08593477459098786,
+      "mean_pixels": 86.5,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "reasons": [],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "ELIGIBLE_FOR_VLA_REPLAY"
+    },
+    {
+      "target_id": "R71-T004",
+      "world_xyz": [
+        -1.1001883314645986,
+        -4.085564143793868,
+        0.19888830184936523
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "extra_aerial",
+        "extra_r50b"
+      ],
+      "view_count": 2,
+      "spread_m": 0.09763256979718854,
+      "mean_pixels": 107.5,
+      "vla_verify_count": 2,
+      "vla_views": [
+        "extra_aerial",
+        "extra_r50b"
+      ],
+      "reasons": [],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "ELIGIBLE_FOR_VLA_REPLAY"
+    },
+    {
+      "target_id": "R71-T005",
+      "world_xyz": [
+        5.436892542625823,
+        10.576499502252808,
+        0.4267463684082031
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "spread_m": 0.09898620665394829,
+      "mean_pixels": 56.0,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "reasons": [],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "ELIGIBLE_FOR_VLA_REPLAY"
+    },
+    {
+      "target_id": "R71-T006",
+      "world_xyz": [
+        7.7031852168762684,
+        7.8146289769793125,
+        0.4021439552307129
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "spread_m": 0.03402308316236447,
+      "mean_pixels": 106.0,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "reasons": [],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "ELIGIBLE_FOR_VLA_REPLAY"
+    }
+  ],
+  "review": [
+    {
+      "target_id": "R71-T007",
+      "world_xyz": [
+        8.86006672721282,
+        -10.617557682651828,
+        0.47974205017089844
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 4,
+      "spread_m": 0.06998677724465224,
+      "mean_pixels": 44.0,
+      "vla_verify_count": 4,
+      "vla_views": [
+        "aerial",
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "reasons": [
+        "NEARBY_CANDIDATE"
+      ],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "target_id": "R71-T008",
+      "world_xyz": [
+        9.810962069458299,
+        -10.531402253465728,
+        0.4589529037475586
+      ],
+      "map_xy": null,
+      "frame": "world_candidate",
+      "views": [
+        "extra_aerial",
+        "extra_r50b",
+        "r50b"
+      ],
+      "view_count": 3,
+      "spread_m": 0.07452504461994193,
+      "mean_pixels": 12.666666666666666,
+      "vla_verify_count": 1,
+      "vla_views": [
+        "r50b"
+      ],
+      "reasons": [
+        "NEARBY_CANDIDATE"
+      ],
+      "motion_authorized": false,
+      "victim_confirmed": false,
+      "status": "REVIEW_REQUIRED"
+    }
+  ],
+  "orphan_observations": [
+    {
+      "source": "EXTRA",
+      "frame": 26,
+      "track": "r50b-16",
+      "world_xyz": [
+        -8.904491042285724,
+        5.514442187435754,
+        0.1328105926513672
+      ],
+      "related_candidates": [
+        {
+          "target_id": "R71-T001",
+          "distance_m": 0.5769197241333843
+        }
+      ],
+      "status": "REOBSERVATION_REQUIRED",
+      "merged": false,
+      "motion_authorized": false
+    }
+  ]
+}

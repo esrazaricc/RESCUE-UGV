@@ -1,0 +1,49 @@
+{
+  "distinct_rows": 7,
+  "n": 7,
+  "stable": true,
+  "trials": [
+    {
+      "action": "VERIFY",
+      "slot": 3,
+      "track": "aerial-5",
+      "margin": 0.002821706235408783
+    },
+    {
+      "action": "VERIFY",
+      "slot": 2,
+      "track": "aerial-5",
+      "margin": 0.002821721136569977
+    },
+    {
+      "action": "VERIFY",
+      "slot": 1,
+      "track": "aerial-5",
+      "margin": 0.002821732312440872
+    },
+    {
+      "action": "VERIFY",
+      "slot": 0,
+      "track": "aerial-5",
+      "margin": 0.002821754664182663
+    },
+    {
+      "action": "VERIFY",
+      "slot": 6,
+      "track": "aerial-5",
+      "margin": 0.0028217658400535583
+    },
+    {
+      "action": "VERIFY",
+      "slot": 5,
+      "track": "aerial-5",
+      "margin": 0.002821780741214752
+    },
+    {
+      "action": "VERIFY",
+      "slot": 4,
+      "track": "aerial-5",
+      "margin": 0.002821747213602066
+    }
+  ]
+}

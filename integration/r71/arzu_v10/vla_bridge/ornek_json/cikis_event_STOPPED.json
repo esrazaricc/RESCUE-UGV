@@ -1,0 +1,10 @@
+{
+ "decision_id": "test-011",
+ "reason": "VLA_STOP",
+ "cancelled_task": "vla-vla-V002-003",
+ "requires": "OPERATOR_RESUME",
+ "event": "STOPPED",
+ "stamp_ns": 373669000000,
+ "session_id": "vla",
+ "motion_authorized": false
+}

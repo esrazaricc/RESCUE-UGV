@@ -1,0 +1,8 @@
+{
+ "reason": "TEST: operator onayi",
+ "note": "Supervisor/Watchdog kilitleri bu komutla acilmaz",
+ "event": "RESUMED",
+ "stamp_ns": 373713000000,
+ "session_id": "vla",
+ "motion_authorized": false
+}

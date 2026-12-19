@@ -1,0 +1,101 @@
+# Blender 5.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl Jamie_|_anatomical_body.body
+map_Kd textures/young_lightskinned_female_diffuse2.png
+Ns 211.599976
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.eyebrow006
+map_Kd textures/eyebrow006.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.eyelashes01
+map_Kd textures/eyelashes01.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.female_casualsuit02
+map_Kd textures/female_casualsuit02_diffuse.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.low-poly
+map_Kd textures/brown_eye.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.shoes05
+map_Kd textures/shoes05_diffuse.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.short03
+map_Kd textures/short03_diffuse.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_anatomical_body.teeth_base
+map_Kd textures/teeth.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Jamie_|_top
+map_Kd textures/76cfd1a98b895e41.png
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.250000 0.250000 0.250000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2

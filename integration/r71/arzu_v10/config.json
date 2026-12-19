@@ -1,0 +1,147 @@
+{
+  "schema_version": "rescue_perception_runtime_v2",
+  "config_version": "V6.3",
+  "config_changes_v6_1": "V6 -> V6.1: esik, belirsizlik siniri, hareket guvenligi ve YOLO esigi (0.50) DEGISMEDI. Kod: tekrarlanan icerikte TTL uygulanir (victim_tracker._content_repeat; Esra V5.2 duzeltmesi). Kalibrasyon (reports/V61_CALIBRATION.json): model sigma ve yanlilik duzeltmesi degistirilmedi.",
+  "default_profile": "validation",
+  "profiles": {
+    "validation": {
+      "description": "Varsayilan dogrulama profili: V1 ile ayni (asagidaki ground/aerial ayarlari, degistirilmedi)."
+    },
+    "compatibility": {
+      "description": "Eski davranisi korumak icin; yeni esik optimizasyonu degildir. Yalnizca kara tarafini degistirir; hava ayarlari validation ile ayni.",
+      "ground": {
+        "rgb": {
+          "conf": 0.5,
+          "nms_iou": 0.45,
+          "source": "Esra V2 gorevi: kara RGB conf 0.50, NMS IoU 0.45 (eski karsilastirma ayari; STATIONARY_CAPTURE.json ile ayni)"
+        },
+        "fusion": "legacy_fusion_v3",
+        "legacy_fusion_v3": {
+          "warm_ck": [
+            30000,
+            31800
+          ],
+          "min_warm_pixels": 12,
+          "min_warm_box_fraction": 0.03,
+          "depth_range_m": [
+            0.1,
+            30.0
+          ],
+          "min_valid_depth_pixels": 12,
+          "min_valid_depth_ratio": 0.5,
+          "global_spread_flag_m": 0.5,
+          "neighbor_step_m": 0.05,
+          "min_neighbor_pairs": 12,
+          "min_local_continuity": 0.9,
+          "min_local_coverage": 0.7,
+          "source": "RESCUE-UGV fusion_v3_dev/fusion_v3.py evidence_v3 (ac6fbc0'da e53bcb4 ile ayni; tools/reference/fusion_v3_esra.py). Degerler birebir kopyalandi; ayarlanmadi."
+        }
+      }
+    }
+  },
+  "onnx": {
+    "provider": "CPUExecutionProvider",
+    "intra_op_threads": 2,
+    "inter_op_threads": 1,
+    "warmup_runs": 3
+  },
+  "sync": {
+    "max_sensor_skew_ns": 0,
+    "note": "Pilot replay ile ayni: tam zaman eslesmesi. Tolerans degistirilirse raporlanmali."
+  },
+  "ground": {
+    "model": {
+      "name": "v4_kara_320",
+      "path": "models/v4_kara_320.onnx",
+      "sha256": "97d2df64994ed0bdf582e24367a82efa93c35b7b93f2fbe4144a4d095f9c83f5",
+      "imgsz": 320
+    },
+    "image_hw": [
+      240,
+      320
+    ],
+    "rgb": {
+      "conf": 0.5,
+      "nms_iou": 0.3,
+      "source": "Arzu_V4_Teslim/models/v4_kara_320.json secilen_esikler (V4 val izgarasi, en yuksek F1)"
+    },
+    "thermal": {
+      "human_band_k": [
+        298.29,
+        312.25
+      ],
+      "min_band_fraction": 0.2,
+      "source": "Arzu_V4_Teslim/reports/sonuclar_v4.json kara_fuzyon.parametreler_val_secimi (V4 val, 44 goruntu)"
+    },
+    "depth": {
+      "consistency_m": 2.0,
+      "max_physical_size_m": 2.2,
+      "hfov_rad": 1.3962634,
+      "source": "consistency_m: sonuclar_v4.json kara_fuzyon val secimi; max_physical_size_m ve hfov: evaluate_v4.py sabitleri"
+    },
+    "fusion": "validation_v1",
+    "thermal_hypothesis": {
+      "warm_ck": [
+        30000,
+        31800
+      ],
+      "connectivity": 8,
+      "depth_range_m": [
+        0.1,
+        30.0
+      ],
+      "min_valid_depth_pixels": 12,
+      "min_valid_depth_ratio": 0.5,
+      "source": "Esra V2 cevabi: aerial_candidates_v2.detect bolge kurali (300-318 K, 8-bagli, >=12 gecerli derinlikli piksel, >=%50) kara tarafina; derinlik araligi fusion_v3 (0.1 < d < 30 m). Iki profilde ayni. Kara icin bagimsiz dogrulanmadi; replay uzerinde ayarlanmadi."
+    }
+  },
+  "aerial": {
+    "model": {
+      "name": "hava_yolo11n_640",
+      "path": "models/hava_yolo11n_640.onnx",
+      "sha256": "2a875a1c974ae4d6dc6957dd691b30e109dff98615c738a665a7266b954ece70",
+      "imgsz": 640
+    },
+    "image_hw": [
+      640,
+      640
+    ],
+    "rgb": {
+      "conf": 0.1,
+      "nms_iou": 0.3,
+      "source": "Arzu_V3_Hava_Teslim/models/hava_yolo11n_640.json secilen_esikler (V3 hava val izgarasi, en yuksek F1)"
+    },
+    "thermal": {
+      "warm_k": 300.0,
+      "group_kernel_px": 9,
+      "min_pixels": 6,
+      "human_band_k": [
+        298.29,
+        312.25
+      ],
+      "min_band_fraction": 0.5,
+      "source": "Arzu_V4_Teslim/tools/v4_data.thermal_candidates_from ve evaluate_v4.aerial_frame_units mevcut tanimi (degistirilmedi; test uzerinde ayarlanmadi)"
+    },
+    "match": {
+      "method": "hungarian_one_to_one",
+      "center_gate_px": 15.0,
+      "source": "Arzu_V4_Teslim/tools/aerial_verify.pair_one_to_one (RADIUS_PX = 15)"
+    },
+    "depth": {
+      "focal_px": 554.26,
+      "area_m2": [
+        0.03,
+        1.5
+      ],
+      "height_m": [
+        -0.2,
+        1.3
+      ],
+      "ring_inner_px": 7,
+      "ring_outer_px": 15,
+      "source": "Arzu_V4_Teslim/tools/evaluate_v4.aerial_depth_ok (degistirilmedi)"
+    }
+  },
+  "config_changes_v6_2": "V6.1 -> V6.2: config.json degerleri DEGISMEDI; degisiklik yalniz takip gecmisi (tracking_config.json config_changes_v6_2).",
+  "config_changes_v6_3": "V6.2 -> V6.3: config.json degerleri DEGISMEDI; degisiklik takip/merkez kestiriminde (tracking_config.json config_changes_v6_3)."
+}

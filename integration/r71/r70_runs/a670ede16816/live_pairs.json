@@ -1,0 +1,507 @@
+{
+  "model_actions": {
+    "VERIFY": 36
+  },
+  "accepted_verify_slots": {
+    "6": 1,
+    "1": 5,
+    "3": 1,
+    "0": 20,
+    "5": 2,
+    "2": 1
+  },
+  "geometry": {
+    "dy": 37,
+    "overlap": 0.9174,
+    "ok": true
+  },
+  "dy_px": 37,
+  "tracks": {
+    "aerial-2": {
+      "view": "aerial",
+      "box": [
+        94.18,
+        471.95,
+        128.05,
+        491.74
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.8871,
+      "warm_fraction": 0.2939,
+      "depth_fraction": 1.0
+    },
+    "aerial-3": {
+      "view": "aerial",
+      "box": [
+        213.5,
+        477.15,
+        226.81,
+        511.76
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.6697,
+      "warm_fraction": 0.4551,
+      "depth_fraction": 1.0
+    },
+    "aerial-4": {
+      "view": "aerial",
+      "box": [
+        114.6,
+        213.72,
+        125.44,
+        226.74
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.5753,
+      "warm_fraction": 0.3036,
+      "depth_fraction": 1.0
+    },
+    "aerial-5": {
+      "view": "aerial",
+      "box": [
+        483.31,
+        429.87,
+        498.87,
+        446.48
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.4633,
+      "warm_fraction": 0.2986,
+      "depth_fraction": 1.0
+    },
+    "aerial-6": {
+      "view": "aerial",
+      "box": [
+        167.48,
+        169.32,
+        187.0,
+        184.44
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.7332,
+      "warm_fraction": 0.3312,
+      "depth_fraction": 1.0
+    },
+    "aerial-7": {
+      "view": "aerial",
+      "box": [
+        502.86,
+        144.1,
+        532.2,
+        179.52
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.1812,
+      "warm_fraction": 0.0403,
+      "depth_fraction": 1.0
+    },
+    "aerial-8": {
+      "view": "aerial",
+      "box": [
+        516.0,
+        133.0,
+        519.0,
+        137.0
+      ],
+      "frames": 18,
+      "scored_frames": 0,
+      "warm_fraction": 0.5833,
+      "depth_fraction": 1.0
+    },
+    "aerial-9": {
+      "view": "aerial",
+      "box": [
+        373.81,
+        319.28,
+        382.05,
+        326.2
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.6835,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-10": {
+      "view": "aerial",
+      "box": [
+        333.31,
+        345.29,
+        340.54,
+        356.85
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.5902,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-11": {
+      "view": "aerial",
+      "box": [
+        465.12,
+        138.71,
+        474.72,
+        152.86
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.5224,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-12": {
+      "view": "aerial",
+      "box": [
+        130.33,
+        155.74,
+        147.4,
+        172.45
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.3881,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-13": {
+      "view": "aerial",
+      "box": [
+        501.78,
+        175.27,
+        508.8,
+        181.6
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.3139,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-14": {
+      "view": "aerial",
+      "box": [
+        231.49,
+        283.2,
+        247.75,
+        299.13
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.1976,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-15": {
+      "view": "aerial",
+      "box": [
+        153.4,
+        111.13,
+        160.75,
+        119.07
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.1973,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "aerial-16": {
+      "view": "aerial",
+      "box": [
+        143.31,
+        454.24,
+        153.21,
+        466.14
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.1502,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-17": {
+      "view": "r50b",
+      "box": [
+        93.82,
+        508.49,
+        128.97,
+        529.15
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.8474,
+      "warm_fraction": 0.2677,
+      "depth_fraction": 1.0
+    },
+    "r50b-18": {
+      "view": "r50b",
+      "box": [
+        212.29,
+        514.73,
+        226.02,
+        549.51
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.6779,
+      "warm_fraction": 0.4296,
+      "depth_fraction": 1.0
+    },
+    "r50b-19": {
+      "view": "r50b",
+      "box": [
+        483.52,
+        469.94,
+        498.03,
+        483.81
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.5136,
+      "warm_fraction": 0.375,
+      "depth_fraction": 1.0
+    },
+    "r50b-20": {
+      "view": "r50b",
+      "box": [
+        112.58,
+        251.69,
+        124.74,
+        264.92
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.484,
+      "warm_fraction": 0.2473,
+      "depth_fraction": 1.0
+    },
+    "r50b-21": {
+      "view": "r50b",
+      "box": [
+        167.75,
+        208.1,
+        186.88,
+        221.57
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.6613,
+      "warm_fraction": 0.3679,
+      "depth_fraction": 1.0
+    },
+    "r50b-22": {
+      "view": "r50b",
+      "box": [
+        516.0,
+        170.0,
+        519.0,
+        175.0
+      ],
+      "frames": 18,
+      "scored_frames": 0,
+      "warm_fraction": 0.5333,
+      "depth_fraction": 1.0
+    },
+    "r50b-23": {
+      "view": "r50b",
+      "box": [
+        516.0,
+        184.0,
+        522.0,
+        198.0
+      ],
+      "frames": 18,
+      "scored_frames": 0,
+      "warm_fraction": 0.5119,
+      "depth_fraction": 1.0
+    },
+    "r50b-24": {
+      "view": "r50b",
+      "box": [
+        464.14,
+        175.75,
+        474.98,
+        190.71
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.6793,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-25": {
+      "view": "r50b",
+      "box": [
+        373.61,
+        359.03,
+        382.09,
+        366.83
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.6434,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-26": {
+      "view": "r50b",
+      "box": [
+        102.25,
+        208.95,
+        108.76,
+        217.25
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.5766,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-27": {
+      "view": "r50b",
+      "box": [
+        332.53,
+        387.63,
+        340.16,
+        398.2
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.5059,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-28": {
+      "view": "r50b",
+      "box": [
+        130.45,
+        193.43,
+        147.88,
+        212.69
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.2753,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-29": {
+      "view": "r50b",
+      "box": [
+        142.06,
+        495.85,
+        152.76,
+        507.5
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.2125,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-30": {
+      "view": "r50b",
+      "box": [
+        144.44,
+        217.85,
+        152.54,
+        224.42
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.1787,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    },
+    "r50b-31": {
+      "view": "r50b",
+      "box": [
+        145.57,
+        121.77,
+        152.86,
+        129.53
+      ],
+      "frames": 18,
+      "scored_frames": 18,
+      "confidence": 0.1412,
+      "warm_fraction": 0.0,
+      "depth_fraction": 1.0
+    }
+  },
+  "possible_pairs": [
+    {
+      "a": "aerial-2",
+      "b": "r50b-17",
+      "iou": 0.923
+    },
+    {
+      "a": "aerial-3",
+      "b": "r50b-18",
+      "iou": 0.832
+    },
+    {
+      "a": "aerial-4",
+      "b": "r50b-20",
+      "iou": 0.679
+    },
+    {
+      "a": "aerial-5",
+      "b": "r50b-19",
+      "iou": 0.746
+    },
+    {
+      "a": "aerial-6",
+      "b": "r50b-21",
+      "iou": 0.857
+    },
+    {
+      "a": "aerial-8",
+      "b": "r50b-22",
+      "iou": 0.8
+    },
+    {
+      "a": "aerial-9",
+      "b": "r50b-25",
+      "iou": 0.387
+    },
+    {
+      "a": "aerial-10",
+      "b": "r50b-27",
+      "iou": 0.35
+    },
+    {
+      "a": "aerial-11",
+      "b": "r50b-24",
+      "iou": 0.833
+    },
+    {
+      "a": "aerial-12",
+      "b": "r50b-28",
+      "iou": 0.777
+    },
+    {
+      "a": "aerial-16",
+      "b": "r50b-29",
+      "iou": 0.397
+    }
+  ],
+  "unresolved": [
+    "aerial-13",
+    "aerial-14",
+    "aerial-15",
+    "aerial-7",
+    "r50b-23",
+    "r50b-26",
+    "r50b-30",
+    "r50b-31"
+  ],
+  "confirmed_victim_count": null,
+  "motion_authorized": false
+}

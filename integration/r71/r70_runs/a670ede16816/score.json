@@ -1,0 +1,105 @@
+{
+  "scope": "post-run aerial positions vs mesh box centers only",
+  "tests": [
+    {
+      "tolerance_m": 0.5,
+      "pairs": [
+        {
+          "ids": [
+            "aerial-2",
+            "r50b-17"
+          ],
+          "label": "victim_lying_04",
+          "distance_m": 0.19414699105008726
+        },
+        {
+          "ids": [
+            "aerial-3",
+            "r50b-18"
+          ],
+          "label": "victim_lying_03",
+          "distance_m": 0.04746011964983485
+        },
+        {
+          "ids": [
+            "aerial-4",
+            "r50b-20"
+          ],
+          "label": "victim_sitting_02",
+          "distance_m": 0.05064646974109924
+        },
+        {
+          "ids": [
+            "aerial-5",
+            "r50b-19"
+          ],
+          "label": "victim_sitting_01",
+          "distance_m": 0.1681007759950795
+        },
+        {
+          "ids": [
+            "aerial-6",
+            "r50b-21"
+          ],
+          "label": "victim_sitting_03",
+          "distance_m": 0.15488209077705145
+        }
+      ],
+      "unmatched_predictions": 0,
+      "missed": [
+        "victim_lying_01",
+        "victim_lying_02"
+      ]
+    },
+    {
+      "tolerance_m": 1.0,
+      "pairs": [
+        {
+          "ids": [
+            "aerial-2",
+            "r50b-17"
+          ],
+          "label": "victim_lying_04",
+          "distance_m": 0.19414699105008726
+        },
+        {
+          "ids": [
+            "aerial-3",
+            "r50b-18"
+          ],
+          "label": "victim_lying_03",
+          "distance_m": 0.04746011964983485
+        },
+        {
+          "ids": [
+            "aerial-4",
+            "r50b-20"
+          ],
+          "label": "victim_sitting_02",
+          "distance_m": 0.05064646974109924
+        },
+        {
+          "ids": [
+            "aerial-5",
+            "r50b-19"
+          ],
+          "label": "victim_sitting_01",
+          "distance_m": 0.1681007759950795
+        },
+        {
+          "ids": [
+            "aerial-6",
+            "r50b-21"
+          ],
+          "label": "victim_sitting_03",
+          "distance_m": 0.15488209077705145
+        }
+      ],
+      "unmatched_predictions": 0,
+      "missed": [
+        "victim_lying_01",
+        "victim_lying_02"
+      ]
+    }
+  ]
+}

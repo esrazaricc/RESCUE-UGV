@@ -1,5 +1,26 @@
 # RESCUE-UGV
 
+## Son Güncelleme — R71.4 (19 Aralık 2026)
+
+Gerçek ONNX VLA, kalıcı görev hafızası ve
+canlı hedef uygunluk mekanizması entegre edilmiştir.
+
+| Test | Sonuç |
+|---|---|
+| Canlı ONNX çıkarımı | 48/48 |
+| Aday sıralama kararlılığı | 10/10 |
+| Kalıcı aday hafızası | 8 aday |
+| Canlı seçime uygun aday | 6 |
+| İki görüşlü eşleşme | 5 |
+| Hareket yetkisi | Kapalı |
+
+Yarı otonom navigasyon ve operatör onay mekanizması
+Sahra tarafından geliştirilecektir.
+
+[R71.4 Teknik Dokümantasyonu](integration/r71/README.md)
+
+
+
 ## Son Guncelleme - R66 (19 Aralik 2026)
 
 ESRA VLA modeli, ROS 2 ve Gazebo ortamindan gelen
