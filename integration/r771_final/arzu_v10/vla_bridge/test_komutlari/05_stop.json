@@ -1,0 +1,9 @@
+{
+ "schema": "rescue_vla_decision_v1",
+ "decision_id": "test-ornek-005",
+ "decision": "STOP",
+ "target_id": null,
+ "params": {},
+ "source": "TEST_COMMAND_NOT_VLA",
+ "note": "TEST KOMUTU - gercek VLA karari degildir"
+}

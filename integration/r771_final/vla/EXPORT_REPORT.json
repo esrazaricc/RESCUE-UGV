@@ -1,0 +1,29 @@
+{
+  "status": "MASKED_V2_EXPORT_PASS",
+  "model_sha256": "c504bc1adf775df5c444338e32d61fbc545ffe32f836eeaaf2cad724d7783427",
+  "replay_sha256": "5057cbe7866d9793d5c3112e681443eeb32ab708c93e178f51974c6887ea7a01",
+  "checkpoint_sha256": "cb1f0eff1927674e967f964960fa10fc3b476a4d961a357d67d14be025483487",
+  "parameters": 244336,
+  "legacy_replay_rows": 60,
+  "board_cases": [
+    "case_00_0",
+    "case_06_0",
+    "case_09_1",
+    "v4_current",
+    "v4_unknown",
+    "v4_permuted",
+    "v4_history",
+    "v4_reset_history",
+    "v4_blank",
+    "v4_no_context"
+  ],
+  "v4_prediction": "VERIFY",
+  "max_abs_error": 8.106231689453125e-06,
+  "mask_branch_trained": false,
+  "unique_new_joint_inputs": 1,
+  "temporal_sequence_trained": false,
+  "registration_validated": false,
+  "target_selection_validated": false,
+  "motion_authorized": false,
+  "deployment_ready": false
+}

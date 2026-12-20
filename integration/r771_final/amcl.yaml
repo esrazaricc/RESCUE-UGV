@@ -1,0 +1,17 @@
+amcl:
+  ros__parameters:
+    use_sim_time: true
+    global_frame_id: map
+    odom_frame_id: rescue_ugv/odom
+    base_frame_id: rescue_ugv/chassis
+    scan_topic: /rescue_ugv/scan
+    map_topic: /map
+    tf_broadcast: true
+    transform_tolerance: 0.25
+    laser_model_type: likelihood_field
+    max_beams: 120
+    min_particles: 500
+    max_particles: 2000
+    update_min_d: 0.03
+    update_min_a: 0.04
+    resample_interval: 1

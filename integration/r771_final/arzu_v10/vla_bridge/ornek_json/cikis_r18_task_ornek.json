@@ -1,0 +1,14 @@
+{
+ "task_id": "vla-vla-V001-001",
+ "target_id": "V001",
+ "target_xy_map": [
+  -13.511,
+  -3.8
+ ],
+ "target_uncertainty": 0.61,
+ "observation_range": 2.175,
+ "deadline": null,
+ "map_stamp": null,
+ "session_id": "vla",
+ "motion_authorized": false
+}

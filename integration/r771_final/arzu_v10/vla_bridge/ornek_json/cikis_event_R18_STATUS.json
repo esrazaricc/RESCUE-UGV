@@ -1,0 +1,18 @@
+{
+ "target_id": "V001",
+ "task_id": "vla-vla-V001-001",
+ "status": "READY",
+ "reason": null,
+ "next_action": null,
+ "navigation_result": null,
+ "metrics": {},
+ "robot_pose": [
+  -12.773,
+  -1.192,
+  0.0008
+ ],
+ "event": "R18_STATUS",
+ "stamp_ns": 307378000000,
+ "session_id": "vla",
+ "motion_authorized": false
+}

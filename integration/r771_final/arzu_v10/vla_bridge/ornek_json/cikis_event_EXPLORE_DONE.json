@@ -1,0 +1,7 @@
+{
+ "sweep_id": 1,
+ "event": "EXPLORE_DONE",
+ "stamp_ns": 94400000000,
+ "session_id": "vla",
+ "motion_authorized": false
+}

@@ -1,0 +1,1892 @@
+{
+ "W1": {
+  "distractor": {
+   "kind": "hayvan_kopek",
+   "x": -4.569,
+   "y": -10.875,
+   "yaw": -2.879793
+  },
+  "victims": [
+   {
+    "id": "W1V7_lie",
+    "kind": "marcus_toz",
+    "pose": "sirtustu",
+    "center": [
+     -4.0,
+     -13.0
+    ],
+    "approach_unit": [
+     -0.965926,
+     -0.258819
+    ],
+    "start": [
+     4.307,
+     -10.774,
+     -2.879793
+    ],
+    "cmds": [
+     [
+      "goto",
+      3.727,
+      -10.929
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      1.796,
+      -11.447
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      0.83,
+      -11.706
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -0.136,
+      -11.965
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -1.102,
+      -12.224
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -2.068,
+      -12.482
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -2.261,
+      -12.534
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -4.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ]
+    ],
+    "tags": [
+     null,
+     null,
+     [
+      "turn_to_target",
+      8.0
+     ],
+     [
+      "observation_window",
+      8.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      6.0
+     ],
+     [
+      "observation_window",
+      6.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      5.0
+     ],
+     [
+      "observation_window",
+      5.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      4.0
+     ],
+     [
+      "observation_window",
+      4.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      3.0
+     ],
+     [
+      "observation_window",
+      3.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      2.0
+     ],
+     [
+      "observation_window",
+      2.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      1.8
+     ],
+     [
+      "observation_window",
+      1.8
+     ]
+    ],
+    "views": {
+     "on": {
+      "victim": {
+       "id": "W1V7_lie",
+       "kind": "marcus_toz",
+       "pose": "sirtustu",
+       "x": -4.8574,
+       "y": -13.2267,
+       "yaw": -1.308997,
+       "view": "on"
+      },
+      "center_gt": [
+       -4.000005150943789,
+       -13.000015863343114,
+       0.1935
+      ],
+      "wall": null
+     },
+     "arka": {
+      "victim": {
+       "id": "W1V7_lie",
+       "kind": "marcus_toz",
+       "pose": "sirtustu",
+       "x": -3.1426,
+       "y": -12.7733,
+       "yaw": 1.832596,
+       "view": "arka"
+      },
+      "center_gt": [
+       -3.99999477053046,
+       -12.999984433667201,
+       0.1935
+      ],
+      "wall": null
+     },
+     "yan": {
+      "victim": {
+       "id": "W1V7_lie",
+       "kind": "marcus_toz",
+       "pose": "sirtustu",
+       "x": -4.2267,
+       "y": -12.1426,
+       "yaw": -2.879793,
+       "view": "yan"
+      },
+      "center_gt": [
+       -4.000015583150864,
+       -12.999994774976948,
+       0.1935
+      ],
+      "wall": null
+     },
+     "ortulu": {
+      "victim": {
+       "id": "W1V7_lie",
+       "kind": "marcus_toz",
+       "pose": "sirtustu",
+       "x": -4.2267,
+       "y": -12.1426,
+       "yaw": -2.879793,
+       "view": "ortulu"
+      },
+      "center_gt": [
+       -4.000015583150864,
+       -12.999994774976948,
+       0.1935
+      ],
+      "wall": {
+       "idx": 0,
+       "x": -3.624,
+       "y": -12.2781,
+       "z": 0.3,
+       "yaw": -1.308997,
+       "tilt": 1.5707963267948966,
+       "size": [
+        1.2,
+        0.6,
+        0.12
+       ],
+       "lateral_sign": -1.0
+      }
+     }
+    },
+    "kinematic_check": {
+     "v_max": 0.4000000000000122,
+     "w_max": 0.5000000000000071,
+     "lin_acc_max": 0.8000000000004706,
+     "ang_acc_max": 1.000000000000334,
+     "duration_s": 58.04,
+     "ok": true
+    },
+    "collisions": 0
+   },
+   {
+    "id": "W1V7_sit",
+    "kind": "sitting_kirmizi",
+    "pose": "oturan",
+    "center": [
+     3.0,
+     -5.5
+    ],
+    "approach_unit": [
+     0.965926,
+     0.258819
+    ],
+    "start": [
+     -5.307,
+     -7.726,
+     0.261799
+    ],
+    "cmds": [
+     [
+      "goto",
+      -4.727,
+      -7.571
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -2.796,
+      -7.053
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -1.83,
+      -6.794
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -0.864,
+      -6.535
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      0.102,
+      -6.276
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      1.068,
+      -6.018
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      1.261,
+      -5.966
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      3.0,
+      -5.5
+     ],
+     [
+      "wait",
+      2.0
+     ]
+    ],
+    "tags": [
+     null,
+     null,
+     [
+      "turn_to_target",
+      8.0
+     ],
+     [
+      "observation_window",
+      8.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      6.0
+     ],
+     [
+      "observation_window",
+      6.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      5.0
+     ],
+     [
+      "observation_window",
+      5.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      4.0
+     ],
+     [
+      "observation_window",
+      4.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      3.0
+     ],
+     [
+      "observation_window",
+      3.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      2.0
+     ],
+     [
+      "observation_window",
+      2.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      1.8
+     ],
+     [
+      "observation_window",
+      1.8
+     ]
+    ],
+    "views": {
+     "on": {
+      "victim": {
+       "id": "W1V7_sit",
+       "kind": "sitting_kirmizi",
+       "pose": "oturan",
+       "x": 3.2514,
+       "y": -5.4326,
+       "yaw": -1.308997,
+       "view": "on"
+      },
+      "center_gt": [
+       3.000017799599167,
+       -5.499957641152548,
+       0.4745
+      ],
+      "wall": null
+     },
+     "arka": {
+      "victim": {
+       "id": "W1V7_sit",
+       "kind": "sitting_kirmizi",
+       "pose": "oturan",
+       "x": 2.7486,
+       "y": -5.5674,
+       "yaw": 1.832596,
+       "view": "arka"
+      },
+      "center_gt": [
+       2.9999821770674435,
+       -5.500042271766096,
+       0.4745
+      ],
+      "wall": null
+     },
+     "yan": {
+      "victim": {
+       "id": "W1V7_sit",
+       "kind": "sitting_kirmizi",
+       "pose": "oturan",
+       "x": 3.0674,
+       "y": -5.7514,
+       "yaw": -2.879793,
+       "view": "yan"
+      },
+      "center_gt": [
+       3.0000422766970356,
+       -5.500017821611314,
+       0.4745
+      ],
+      "wall": null
+     },
+     "ortulu": {
+      "victim": {
+       "id": "W1V7_sit",
+       "kind": "sitting_kirmizi",
+       "pose": "oturan",
+       "x": 3.0674,
+       "y": -5.7514,
+       "yaw": -2.879793,
+       "view": "ortulu"
+      },
+      "center_gt": [
+       3.0000422766970356,
+       -5.500017821611314,
+       0.4745
+      ],
+      "wall": {
+       "idx": 0,
+       "x": 2.3134,
+       "y": -5.0628,
+       "z": 0.3,
+       "yaw": 1.832596,
+       "tilt": 1.5707963267948966,
+       "size": [
+        1.2,
+        0.6,
+        0.12
+       ],
+       "lateral_sign": 1.0
+      }
+     }
+    },
+    "kinematic_check": {
+     "v_max": 0.4000000000000162,
+     "w_max": 0.5000000000000027,
+     "lin_acc_max": 0.8000000000004481,
+     "ang_acc_max": 1.0000000000000675,
+     "duration_s": 58.04,
+     "ok": true
+    },
+    "collisions": 0
+   }
+  ]
+ },
+ "W2": {
+  "distractor": {
+   "kind": "kukla_ten_308",
+   "x": -12.0,
+   "y": -10.4,
+   "yaw": 3.141593
+  },
+  "victims": [
+   {
+    "id": "W2V7_lie",
+    "kind": "carlos_toz",
+    "pose": "yuzustu",
+    "center": [
+     -12.0,
+     -13.0
+    ],
+    "approach_unit": [
+     -1.0,
+     0.0
+    ],
+    "start": [
+     -3.4,
+     -13.0,
+     3.141593
+    ],
+    "cmds": [
+     [
+      "goto",
+      -4.0,
+      -13.0
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -6.0,
+      -13.0
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -7.0,
+      -13.0
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -8.0,
+      -13.0
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -9.0,
+      -13.0
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -10.0,
+      -13.0
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -10.2,
+      -13.0
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -12.0,
+      -13.0
+     ],
+     [
+      "wait",
+      2.0
+     ]
+    ],
+    "tags": [
+     null,
+     null,
+     [
+      "turn_to_target",
+      8.0
+     ],
+     [
+      "observation_window",
+      8.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      6.0
+     ],
+     [
+      "observation_window",
+      6.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      5.0
+     ],
+     [
+      "observation_window",
+      5.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      4.0
+     ],
+     [
+      "observation_window",
+      4.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      3.0
+     ],
+     [
+      "observation_window",
+      3.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      2.0
+     ],
+     [
+      "observation_window",
+      2.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      1.8
+     ],
+     [
+      "observation_window",
+      1.8
+     ]
+    ],
+    "views": {
+     "on": {
+      "victim": {
+       "id": "W2V7_lie",
+       "kind": "carlos_toz",
+       "pose": "yuzustu",
+       "x": -12.8539,
+       "y": -13.0038,
+       "yaw": -1.570796,
+       "view": "on"
+      },
+      "center_gt": [
+       -11.999950001241867,
+       -12.999999720933499,
+       0.178
+      ],
+      "wall": null
+     },
+     "arka": {
+      "victim": {
+       "id": "W2V7_lie",
+       "kind": "carlos_toz",
+       "pose": "yuzustu",
+       "x": -11.1461,
+       "y": -12.9962,
+       "yaw": 1.570796,
+       "view": "arka"
+      },
+      "center_gt": [
+       -12.000050001241775,
+       -12.999999720933499,
+       0.178
+      ],
+      "wall": null
+     },
+     "yan": {
+      "victim": {
+       "id": "W2V7_lie",
+       "kind": "carlos_toz",
+       "pose": "yuzustu",
+       "x": -12.0038,
+       "y": -12.1461,
+       "yaw": 3.141593,
+       "view": "yan"
+      },
+      "center_gt": [
+       -11.999999704183004,
+       -13.00004999868359,
+       0.178
+      ],
+      "wall": null
+     },
+     "ortulu": {
+      "victim": {
+       "id": "W2V7_lie",
+       "kind": "carlos_toz",
+       "pose": "yuzustu",
+       "x": -12.0038,
+       "y": -12.1461,
+       "yaw": 3.141593,
+       "view": "ortulu"
+      },
+      "center_gt": [
+       -11.999999704183004,
+       -13.00004999868359,
+       0.178
+      ],
+      "wall": {
+       "idx": 0,
+       "x": -11.45,
+       "y": -12.4,
+       "z": 0.3,
+       "yaw": -1.570796,
+       "tilt": 1.5707963267948966,
+       "size": [
+        1.2,
+        0.6,
+        0.12
+       ],
+       "lateral_sign": -1.0
+      }
+     }
+    },
+    "kinematic_check": {
+     "v_max": 0.400000000000027,
+     "w_max": 0.5000000000000071,
+     "lin_acc_max": 0.8000000000006224,
+     "ang_acc_max": 1.000000000000334,
+     "duration_s": 57.68,
+     "ok": true
+    },
+    "collisions": 0
+   },
+   {
+    "id": "W2V7_sit",
+    "kind": "sitting_toz",
+    "pose": "oturan",
+    "center": [
+     -1.0,
+     6.0
+    ],
+    "approach_unit": [
+     0.707107,
+     0.707107
+    ],
+    "start": [
+     -7.081,
+     -0.081,
+     0.785398
+    ],
+    "cmds": [
+     [
+      "goto",
+      -6.657,
+      0.343
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -5.243,
+      1.757
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -4.536,
+      2.464
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -3.828,
+      3.172
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -3.121,
+      3.879
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -2.414,
+      4.586
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -2.273,
+      4.727
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -1.0,
+      6.0
+     ],
+     [
+      "wait",
+      2.0
+     ]
+    ],
+    "tags": [
+     null,
+     null,
+     [
+      "turn_to_target",
+      8.0
+     ],
+     [
+      "observation_window",
+      8.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      6.0
+     ],
+     [
+      "observation_window",
+      6.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      5.0
+     ],
+     [
+      "observation_window",
+      5.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      4.0
+     ],
+     [
+      "observation_window",
+      4.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      3.0
+     ],
+     [
+      "observation_window",
+      3.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      2.0
+     ],
+     [
+      "observation_window",
+      2.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      1.8
+     ],
+     [
+      "observation_window",
+      1.8
+     ]
+    ],
+    "views": {
+     "on": {
+      "victim": {
+       "id": "W2V7_sit",
+       "kind": "sitting_toz",
+       "pose": "oturan",
+       "x": -0.816,
+       "y": 6.184,
+       "yaw": -0.785398,
+       "view": "on"
+      },
+      "center_gt": [
+       -1.0000245097346563,
+       5.999975430127064,
+       0.4745
+      ],
+      "wall": null
+     },
+     "arka": {
+      "victim": {
+       "id": "W2V7_sit",
+       "kind": "sitting_toz",
+       "pose": "oturan",
+       "x": -1.184,
+       "y": 5.816,
+       "yaw": 2.356194,
+       "view": "arka"
+      },
+      "center_gt": [
+       -0.9999753699888024,
+       6.000024449596356,
+       0.4745
+      ],
+      "wall": null
+     },
+     "yan": {
+      "victim": {
+       "id": "W2V7_sit",
+       "kind": "sitting_toz",
+       "pose": "oturan",
+       "x": -0.816,
+       "y": 5.816,
+       "yaw": -2.356194,
+       "view": "yan"
+      },
+      "center_gt": [
+       -1.0000246300111977,
+       6.000024449596356,
+       0.4745
+      ],
+      "wall": null
+     },
+     "ortulu": {
+      "victim": {
+       "id": "W2V7_sit",
+       "kind": "sitting_toz",
+       "pose": "oturan",
+       "x": -0.816,
+       "y": 5.816,
+       "yaw": -2.356194,
+       "view": "ortulu"
+      },
+      "center_gt": [
+       -1.0000246300111977,
+       6.000024449596356,
+       0.4745
+      ],
+      "wall": {
+       "idx": 0,
+       "x": -1.8132,
+       "y": 6.0354,
+       "z": 0.3,
+       "yaw": 2.356194,
+       "tilt": 1.5707963267948966,
+       "size": [
+        1.2,
+        0.6,
+        0.12
+       ],
+       "lateral_sign": 1.0
+      }
+     }
+    },
+    "kinematic_check": {
+     "v_max": 0.4000000000000143,
+     "w_max": 0.5000000000000027,
+     "lin_acc_max": 0.8000000000005314,
+     "ang_acc_max": 1.0000000000001563,
+     "duration_s": 57.67,
+     "ok": true
+    },
+    "collisions": 0
+   }
+  ]
+ },
+ "D2": {
+  "distractor": {
+   "kind": "radyator_sicak",
+   "x": 5.057,
+   "y": 5.087,
+   "yaw": -1.308997
+  },
+  "victims": [
+   {
+    "id": "D2V7_lie",
+    "kind": "marcus_kirmizi",
+    "pose": "sirtustu",
+    "center": [
+     1.0,
+     4.0
+    ],
+    "approach_unit": [
+     0.258819,
+     -0.965926
+    ],
+    "start": [
+     -1.226,
+     12.307,
+     -1.308997
+    ],
+    "cmds": [
+     [
+      "goto",
+      -1.071,
+      11.727
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -0.553,
+      9.796
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -0.294,
+      8.83
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -0.035,
+      7.864
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      0.224,
+      6.898
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      0.482,
+      5.932
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      0.534,
+      5.739
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      1.0,
+      4.0
+     ],
+     [
+      "wait",
+      2.0
+     ]
+    ],
+    "tags": [
+     null,
+     null,
+     [
+      "turn_to_target",
+      8.0
+     ],
+     [
+      "observation_window",
+      8.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      6.0
+     ],
+     [
+      "observation_window",
+      6.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      5.0
+     ],
+     [
+      "observation_window",
+      5.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      4.0
+     ],
+     [
+      "observation_window",
+      4.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      3.0
+     ],
+     [
+      "observation_window",
+      3.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      2.0
+     ],
+     [
+      "observation_window",
+      2.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      1.8
+     ],
+     [
+      "observation_window",
+      1.8
+     ]
+    ],
+    "views": {
+     "on": {
+      "victim": {
+       "id": "D2V7_lie",
+       "kind": "marcus_kirmizi",
+       "pose": "sirtustu",
+       "x": 1.2267,
+       "y": 3.1426,
+       "yaw": 0.261799,
+       "view": "on"
+      },
+      "center_gt": [
+       1.0000161435353871,
+       3.9999949231353837,
+       0.1935
+      ],
+      "wall": null
+     },
+     "arka": {
+      "victim": {
+       "id": "D2V7_lie",
+       "kind": "marcus_kirmizi",
+       "pose": "sirtustu",
+       "x": 0.7733,
+       "y": 4.8574,
+       "yaw": -2.879793,
+       "view": "arka"
+      },
+      "center_gt": [
+       0.9999844168491352,
+       4.000005225023054,
+       0.1935
+      ],
+      "wall": null
+     },
+     "yan": {
+      "victim": {
+       "id": "D2V7_lie",
+       "kind": "marcus_kirmizi",
+       "pose": "sirtustu",
+       "x": 0.1426,
+       "y": 3.7733,
+       "yaw": -1.308997,
+       "view": "yan"
+      },
+      "center_gt": [
+       0.9999948490562107,
+       3.9999841366568862,
+       0.1935
+      ],
+      "wall": null
+     },
+     "ortulu": {
+      "victim": {
+       "id": "D2V7_lie",
+       "kind": "marcus_kirmizi",
+       "pose": "sirtustu",
+       "x": 0.1426,
+       "y": 3.7733,
+       "yaw": -1.308997,
+       "view": "ortulu"
+      },
+      "center_gt": [
+       0.9999948490562107,
+       3.9999841366568862,
+       0.1935
+      ],
+      "wall": {
+       "idx": 0,
+       "x": 0.2781,
+       "y": 4.376,
+       "z": 0.3,
+       "yaw": 0.261799,
+       "tilt": 1.5707963267948966,
+       "size": [
+        1.2,
+        0.6,
+        0.12
+       ],
+       "lateral_sign": -1.0
+      }
+     }
+    },
+    "kinematic_check": {
+     "v_max": 0.40000000000002983,
+     "w_max": 0.5000000000000027,
+     "lin_acc_max": 0.8000000000009733,
+     "ang_acc_max": 1.0000000000001563,
+     "duration_s": 58.04,
+     "ok": true
+    },
+    "collisions": 0
+   },
+   {
+    "id": "D2V7_sit",
+    "kind": "sitting",
+    "pose": "oturan",
+    "center": [
+     -5.5,
+     -2.5
+    ],
+    "approach_unit": [
+     0.965926,
+     -0.258819
+    ],
+    "start": [
+     -13.807,
+     -0.274,
+     -0.261799
+    ],
+    "cmds": [
+     [
+      "goto",
+      -13.227,
+      -0.429
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -11.296,
+      -0.947
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -10.33,
+      -1.206
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -9.364,
+      -1.465
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -8.398,
+      -1.724
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -7.432,
+      -1.982
+     ],
+     [
+      "turn",
+      -30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ],
+     [
+      "goto",
+      -7.239,
+      -2.034
+     ],
+     [
+      "turn",
+      30.0
+     ],
+     [
+      "face",
+      -5.5,
+      -2.5
+     ],
+     [
+      "wait",
+      2.0
+     ]
+    ],
+    "tags": [
+     null,
+     null,
+     [
+      "turn_to_target",
+      8.0
+     ],
+     [
+      "observation_window",
+      8.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      6.0
+     ],
+     [
+      "observation_window",
+      6.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      5.0
+     ],
+     [
+      "observation_window",
+      5.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      4.0
+     ],
+     [
+      "observation_window",
+      4.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      3.0
+     ],
+     [
+      "observation_window",
+      3.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      2.0
+     ],
+     [
+      "observation_window",
+      2.0
+     ],
+     null,
+     null,
+     [
+      "turn_to_target",
+      1.8
+     ],
+     [
+      "observation_window",
+      1.8
+     ]
+    ],
+    "views": {
+     "on": {
+      "victim": {
+       "id": "D2V7_sit",
+       "kind": "sitting",
+       "pose": "oturan",
+       "x": -5.2486,
+       "y": -2.5674,
+       "yaw": -1.832596,
+       "view": "on"
+      },
+      "center_gt": [
+       -5.4999821770674435,
+       -2.5000422717660964,
+       0.4745
+      ],
+      "wall": null
+     },
+     "arka": {
+      "victim": {
+       "id": "D2V7_sit",
+       "kind": "sitting",
+       "pose": "oturan",
+       "x": -5.7514,
+       "y": -2.4326,
+       "yaw": 1.308997,
+       "view": "arka"
+      },
+      "center_gt": [
+       -5.500017799599167,
+       -2.4999576411525477,
+       0.4745
+      ],
+      "wall": null
+     },
+     "yan": {
+      "victim": {
+       "id": "D2V7_sit",
+       "kind": "sitting",
+       "pose": "oturan",
+       "x": -5.5674,
+       "y": -2.7514,
+       "yaw": 2.879793,
+       "view": "yan"
+      },
+      "center_gt": [
+       -5.500042276697036,
+       -2.500017821611314,
+       0.4745
+      ],
+      "wall": null
+     },
+     "ortulu": {
+      "victim": {
+       "id": "D2V7_sit",
+       "kind": "sitting",
+       "pose": "oturan",
+       "x": -5.5674,
+       "y": -2.7514,
+       "yaw": 2.879793,
+       "view": "ortulu"
+      },
+      "center_gt": [
+       -5.500042276697036,
+       -2.500017821611314,
+       0.4745
+      ],
+      "wall": {
+       "idx": 0,
+       "x": -5.876,
+       "y": -1.7781,
+       "z": 0.3,
+       "yaw": 1.308997,
+       "tilt": 1.5707963267948966,
+       "size": [
+        1.2,
+        0.6,
+        0.12
+       ],
+       "lateral_sign": 1.0
+      }
+     }
+    },
+    "kinematic_check": {
+     "v_max": 0.40000000000002983,
+     "w_max": 0.5000000000000027,
+     "lin_acc_max": 0.800000000000961,
+     "ang_acc_max": 1.0000000000000675,
+     "duration_s": 58.03,
+     "ok": true
+    },
+    "collisions": 0
+   }
+  ]
+ }
+}

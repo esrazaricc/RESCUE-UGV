@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+<title>RESCUE-UGV | Canli Izleme</title>
+<style>
+*{box-sizing:border-box}
+body{
+ background:#0b1220;color:#e5edf7;
+ font:14px system-ui,sans-serif;
+ margin:0;padding:24px
+}
+main{max-width:1500px;margin:auto}
+header{display:flex;justify-content:space-between;
+ align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:24px;margin:0}
+h2{font-size:17px;margin:24px 0 12px}
+small,.muted{color:#94a3b8}
+.card{
+ background:#131e2e;border:1px solid #29394e;
+ padding:15px;border-radius:10px;min-width:0
+}
+.grid{display:grid;gap:12px;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.cameras{display:grid;gap:12px;
+ grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.ok{color:#4ade80}
+.warn{color:#fbbf24}
+.fail{color:#fb7185}
+.speed{font-size:23px;margin:12px 0;font-weight:600}
+img{width:100%;aspect-ratio:16/9;
+ object-fit:contain;background:#080e18;
+ border-radius:6px;margin-top:10px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;
+ max-height:300px;overflow:auto;font-size:12px}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:10px;
+ border-bottom:1px solid #29394e}
+.scroll{overflow-x:auto}
+#diagnosis{font-size:16px;line-height:1.5}
+
+.vla-heading{display:flex;align-items:center;
+ justify-content:space-between;gap:12px;flex-wrap:wrap}
+.vla-label{font-size:11px;letter-spacing:1.8px;
+ color:#94a3b8;font-weight:700;text-transform:uppercase}
+.vla-main{font-size:clamp(24px,3vw,40px);
+ font-weight:750;margin:12px 0;overflow-wrap:anywhere}
+.vla-model{border-top:3px solid #38bdf8}
+.vla-action{border-top:3px solid #a78bfa}
+.vla-metric{font-size:28px;font-weight:700;margin:10px 0}
+.vla-layout{display:grid;gap:12px;
+ grid-template-columns:1fr 1fr;margin-top:12px}
+.vla-panel{margin-top:20px}
+.vla-panel .card{margin-bottom:0}
+.vla-map{width:100%;height:310px;background:#080e18;
+ border-radius:8px;display:block}
+.vla-legend{display:flex;gap:16px;flex-wrap:wrap;
+ font-size:12px;margin-top:10px}
+.vla-history{max-height:330px;overflow:auto}
+.vla-history th{position:sticky;top:0;background:#131e2e}
+.vla-tag{display:inline-block;padding:6px 12px;
+ border:1px solid #334155;border-radius:6px}
+details.tech>summary{cursor:pointer;padding:18px;
+ background:#131e2e;border-radius:8px;margin-top:24px}
+#cameras .card img{margin-top:6px}
+@media(max-width:850px){
+ .vla-layout{grid-template-columns:1fr}
+ body{padding:12px}
+}
+
+
+#cameras {
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:14px;
+}
+#cameras img {
+ display:block;
+ width:100%;
+ aspect-ratio:16/9;
+ object-fit:contain;
+ background:#080e18;
+ border-radius:8px;
+ margin:10px 0;
+ color:#94a3b8;
+ text-align:center;
+}
+@media(max-width:850px){
+ #cameras{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:500px){
+ #cameras{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<h1>RESCUE-UGV | Canli Izleme</h1>
+<small>UAV / UGV Telemetri ve Guvenlik</small>
+</div>
+<div>
+<span class="ok">SALT OKUNUR</span>
+<p id="connection" class="muted">Baglanti bekleniyor</p>
+</div>
+</header>
+
+
+<section class="vla-panel">
+<div class="vla-heading">
+ <div>
+  <div class="vla-label">Multimodal autonomous rescue</div>
+  <h2 style="font-size:25px;margin:6px 0 14px">
+   VLA Live Monitor
+  </h2>
+ </div>
+ <span id="vl-status" class="vla-tag warn">Veri bekleniyor</span>
+</div>
+
+<div class="grid">
+ <div class="card vla-model">
+  <div class="vla-label">Ham model karari</div>
+  <div id="vl-decision" class="vla-main">—</div>
+  <small>ONNX VLA ciktisi</small>
+ </div>
+ <div class="card vla-action">
+  <div class="vla-label">Uygulanan gorev aksiyonu</div>
+  <div id="vl-action" class="vla-main">—</div>
+  <small id="vl-action-note">Yurutme kaniti bekleniyor</small>
+ </div>
+ <div class="card">
+  <div class="vla-label">Model cikarim suresi</div>
+  <div id="vl-ms" class="vla-metric">— ms</div>
+  <small>Model tarafindan bildirilen sure</small>
+ </div>
+ <div class="card">
+  <div class="vla-label">Secilen hedef</div>
+  <div id="vl-target" class="vla-metric">—</div>
+  <small id="vl-coord">Koordinat bekleniyor</small>
+ </div>
+</div>
+
+<h2>Canli RGB / Termal / Derinlik</h2>
+<div class="cameras" id="cameras"></div>
+<p class="muted">
+ Termal ve derinlik goruntuleri normalize edilmistir.
+ Olcum skalasi degildir.
+</p>
+
+<div class="grid">
+ <div class="card">
+  <div class="vla-label">Kazazede adaylari</div>
+  <div id="vl-count" class="vla-metric">—</div>
+ </div>
+ <div class="card">
+  <div class="vla-label">Ziyaret edilen</div>
+  <div id="vl-visited" class="vla-metric">—</div>
+ </div>
+ <div class="card">
+  <div class="vla-label">Dogrulanan</div>
+  <div id="vl-confirmed" class="vla-metric">—</div>
+ </div>
+ <div class="card">
+  <div class="vla-label">Raporlanan</div>
+  <div id="vl-reported" class="vla-metric">—</div>
+ </div>
+</div>
+
+<div class="vla-layout">
+ <div class="card">
+  <strong>Kazazede adaylari ve model skorlari</strong>
+  <div class="scroll">
+   <table>
+    <thead><tr>
+     <th>Hedef</th><th>Model logiti</th>
+     <th>Konum</th><th>Durum</th>
+    </tr></thead>
+    <tbody id="vl-candidates"></tbody>
+   </table>
+  </div>
+  <small id="vl-candidate-note">Veri bekleniyor</small>
+ </div>
+ <div class="card">
+  <strong>Robot konumu ve izlenen yol</strong>
+  <p id="vl-pose" class="muted">Odometri bekleniyor</p>
+  <canvas id="vl-map" class="vla-map"></canvas>
+  <div class="vla-legend">
+   <span style="color:#38bdf8">● Robot</span>
+   <span style="color:#4ade80">━ Izlenen yol</span>
+   <span style="color:#a78bfa">┄ Planlanan rota</span>
+  </div>
+  <p id="vl-map-note" class="muted"></p>
+ </div>
+</div>
+
+<div class="card" style="margin-top:12px">
+ <strong>Gorev yoneticisi komutu</strong>
+ <p id="vl-command" class="vla-metric">—</p>
+ <small id="vl-ack">Komut onayi bekleniyor</small>
+</div>
+
+<h2>Zaman damgali karar gecmisi</h2>
+<div class="card vla-history">
+ <table>
+  <thead><tr>
+   <th>Alim zamani</th><th>Kaynak</th>
+   <th>Karar / Olay</th><th>Hedef</th>
+  </tr></thead>
+  <tbody id="vl-history"></tbody>
+ </table>
+</div>
+</section>
+
+<details class="tech">
+<summary>Teknik telemetri, Nav2 ve guvenlik kontrolleri</summary>
+
+<h2>Hareket engeli teshisi</h2>
+<div class="card" id="diagnosis">Veri bekleniyor</div>
+
+<h2>Hiz iletim zinciri</h2>
+<div class="grid" id="speeds"></div>
+
+<h2>ROS 2 baglanti ve QoS durumu</h2>
+<div class="card scroll">
+<table>
+<thead><tr>
+<th>Topic</th><th>Yayinci</th><th>Abone</th>
+<th>Durum</th><th>Sorun</th>
+</tr></thead>
+<tbody id="graph"></tbody>
+</table>
+</div>
+
+<h2>Sensor guncelligi</h2>
+<div class="grid" id="sensors"></div>
+
+<h2>TF donusumleri</h2>
+<div class="grid" id="transforms"></div>
+
+
+
+<h2>Nav2 ve guvenlik mesajlari</h2>
+<div class="grid">
+<div class="card">
+<strong>Nav2 gorev durumu</strong>
+<pre id="goals"></pre>
+</div>
+<div class="card">
+<strong>Son sistem mesajlari</strong>
+<pre id="logs"></pre>
+</div>
+</div>
+
+<h2>Kayitli VLA sonuclari (CANLI DEGIL)</h2>
+<div class="grid">
+<div class="card">
+<strong>VLA kararlari</strong>
+<pre id="vla"></pre>
+</div>
+<div class="card">
+<strong>Kazazede bilgileri</strong>
+<pre id="victims"></pre>
+</div>
+<div class="card">
+<strong>Mevcut gorev sonucu</strong>
+<pre id="mission"></pre>
+</div>
+</div>
+</details>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const fmt=(v,n=3)=>Number.isFinite(v)?v.toFixed(n):"—";
+const speedNames={
+ controller:"Controller / Behavior",
+ smoother:"Velocity Smoother",
+ collision_monitor:"Collision Monitor",
+ gate:"Gate",
+ watchdog:"Safety Watchdog",
+ odom:"Gercek odometri"
+};
+const cameraNames={
+ ground_rgb:"Kara RGB",
+ ground_thermal:"Kara termal",
+ ground_depth:"Kara derinlik",
+ aerial_rgb:"Hava RGB",
+ aerial_thermal:"Hava termal",
+ aerial_depth:"Hava derinlik"
+};
+const sensorNames={
+ lidar:"LiDAR",
+ odometry:"Odometri",
+ ...cameraNames
+};
+
+function el(tag,text,cls){
+ const e=document.createElement(tag);
+ e.textContent=text;
+ if(cls)e.className=cls;
+ return e;
+}
+
+function card(root,title,lines){
+ const e=el("div","","card");
+ e.append(el("strong",title));
+ for(const line of lines){
+  e.append(el("div",line[0],line[1]||""));
+ }
+ root.append(e);
+}
+
+for(const [key,name] of Object.entries(cameraNames)){
+ const c=el("div","","card");
+ c.append(el("strong",name));
+ const image=document.createElement("img");
+ image.id="img_"+key;
+ image.alt="Goruntu bekleniyor";
+ c.append(image);
+ c.append(el("div","Veri bekleniyor","muted"));
+ c.lastChild.id="cam_"+key;
+ $("cameras").append(c);
+}
+
+
+function vlText(id,value){
+ $(id).textContent=value??"—";
+}
+function vlXY(v){
+ return Array.isArray(v)&&v.length>=2&&
+ v.slice(0,2).every(Number.isFinite)
+ ?v.slice(0,2).map(x=>x.toFixed(2)).join(", ")+" m":"—";
+}
+function vlRow(root,values){
+ const tr=document.createElement("tr");
+ for(const value of values)
+  tr.append(el("td",String(value??"—")));
+ root.append(tr);
+}
+function vlMap(v){
+ const canvas=$("vl-map");
+ const w=canvas.clientWidth||500;
+ const h=310;
+ const dpr=window.devicePixelRatio||1;
+ canvas.width=w*dpr;
+ canvas.height=h*dpr;
+ const ctx=canvas.getContext("2d");
+ ctx.scale(dpr,dpr);
+ ctx.fillStyle="#080e18";
+ ctx.fillRect(0,0,w,h);
+
+ const pose=v.robot_pose;
+ const route=v.planned_path;
+ const track=v.travelled_path||[];
+
+ if(!pose?.fresh){
+  ctx.fillStyle="#94a3b8";
+  ctx.font="14px system-ui";
+  ctx.fillText("Guncel odometri bekleniyor",20,35);
+  vlText("vl-pose","Odometri yok / eski");
+  vlText("vl-map-note","Guncel konum kullanilamiyor");
+  return;
+ }
+
+ const compatible=route?.fresh&&
+ route.frame===pose.frame&&Boolean(pose.frame);
+ const plan=compatible?route.points:[];
+ const all=[...track,...plan,[pose.x,pose.y]];
+ const xs=all.map(p=>p[0]);
+ const ys=all.map(p=>p[1]);
+ const cx=(Math.min(...xs)+Math.max(...xs))/2;
+ const cy=(Math.min(...ys)+Math.max(...ys))/2;
+ const scale=Math.min(
+  (w-50)/Math.max(4,Math.max(...xs)-Math.min(...xs)),
+  (h-50)/Math.max(4,Math.max(...ys)-Math.min(...ys))
+ );
+ const project=p=>[
+  w/2+(p[0]-cx)*scale,
+  h/2-(p[1]-cy)*scale
+ ];
+
+ ctx.strokeStyle="#1e293b";
+ ctx.lineWidth=1;
+ for(let x=0;x<w;x+=30){
+  ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke();
+ }
+ for(let y=0;y<h;y+=30){
+  ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke();
+ }
+
+ function draw(points,color,dashed){
+  if(!points.length)return;
+  ctx.beginPath();
+  ctx.strokeStyle=color;
+  ctx.lineWidth=2.5;
+  ctx.setLineDash(dashed?[6,5]:[]);
+  points.forEach((p,i)=>{
+   const [x,y]=project(p);
+   if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+  });
+  ctx.stroke();ctx.setLineDash([]);
+ }
+ draw(track,"#4ade80",false);
+ draw(plan,"#a78bfa",true);
+
+ const [x,y]=project([pose.x,pose.y]);
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(-pose.yaw_rad);
+ ctx.fillStyle="#38bdf8";
+ ctx.beginPath();
+ ctx.moveTo(12,0);ctx.lineTo(-8,-7);
+ ctx.lineTo(-8,7);ctx.closePath();ctx.fill();
+ ctx.restore();
+
+ vlText("vl-pose",
+  "X: "+fmt(pose.x,2)+" m | Y: "+fmt(pose.y,2)+
+  " m | Frame: "+pose.frame);
+
+ vlText("vl-map-note",compatible?
+  "Plan ve odometri ayni koordinat sisteminde.":
+  "Plan yok, eski veya farkli frame. Yalniz odometri yolu.");
+}
+
+function vlScore(m,id){
+ if(m?.score_available!==true)return "—";
+ const slot=m.target_slots?.find(s=>s.target_id===id)?.slot;
+ if(!Number.isInteger(slot)||slot<0)return "—";
+ if(m.target_mask?.[slot]!==true)return "—";
+ const score=m.target_logits?.[slot];
+ return Number.isFinite(score)?fmt(score,4):"—";
+}
+
+function updateVLA(v){
+ v=v||{};
+ const streams=v.streams||{};
+ const live=k=>streams[k]?.status==="LIVE"?
+  streams[k].data:null;
+
+ const m=live("model");
+ const mission=live("mission");
+ const victims=live("victims");
+ const cmd=live("decision");
+ const ack=live("ack");
+
+ vlText("vl-status",m?"CANLI MODEL MESAJI":
+  streams.model?.status==="STALE"?
+  "MODEL VERISI ESKI":"VLA VERISI BEKLENIYOR");
+ $("vl-status").className="vla-tag "+(m?"ok":"warn");
+
+ vlText("vl-decision",m?.raw_action);
+ const ms=m?.inference_ms;
+ vlText("vl-ms",Number.isFinite(ms)?fmt(ms,2)+" ms":"— ms");
+
+ const target=m?.selected_target;
+ vlText("vl-target",target?.target_id);
+ vlText("vl-coord",target?
+  "Gecici map: "+vlXY(target.map_xy_provisional):
+  "Hedef verisi yok");
+
+ // Requested command is not execution evidence.
+ const log=v.command_log;
+ vlText("vl-command",
+  log?.status==="LOG_RECORD"?
+  log.decision+" (son log kaydi)":
+  "Gorev logu bekleniyor");
+ vlText("vl-ack",
+  log?.status==="LOG_RECORD"?
+  "Log yasi: "+fmt(log.age_s,1)+
+  " s | Oturum eslesmesi dogrulanmadi":
+  "RESCUE_VLA_COMMAND_LOG ayarlanmalidir");
+
+ // Only explicit execution field is accepted.
+ const state=mission?.state;
+ vlText("vl-action",
+  state==="NAVIGATING"?"APPROACH":
+  state==="STOPPED"?"STOP":state);
+ vlText("vl-action-note",state?
+  "Gorev durumu: "+state+" (Supervisor bildirimi)":
+  "Gorev durumu bekleniyor");
+
+ const rows=Array.isArray(victims?.victims)?
+  victims.victims:Array.isArray(victims?.targets)?
+  victims.targets:Array.isArray(victims?.candidates)?
+  victims.candidates:null;
+
+ vlText("vl-count",rows?.length);
+ vlText("vl-visited",
+  v.session_id && mission &&
+  Array.isArray(v.visited_targets)?
+  v.visited_targets.length:null);
+ vlText("vl-confirmed",rows?
+  rows.filter(r=>r?.mission?.visit_verified===true&&
+  !r.mission?.visit_contradicted_by).length:null);
+ vlText("vl-reported",Array.isArray(mission?.reported)?
+  new Set(mission.reported).size:null);
+
+ $("vl-candidates").replaceChildren();
+
+ for(const r of rows||[]){
+  if(!r||typeof r!=="object")continue;
+  vlRow($("vl-candidates"),[
+   r.target_id,
+   vlScore(m,r.target_id),
+   vlXY(r.map_xy),
+   r.reported===true?"RAPORLANDI":
+   r.mission?.visit_contradicted_by?"CELISKILI":
+   r.mission?.visit_verified===true?"DOGRULANDI":
+   r.eligible_for_visit===true?"ZIYARETE UYGUN":"ADAY"
+  ]);
+ }
+
+ vlText("vl-candidate-note",rows?
+  "Gecerli model logitleri; olasilik yuzdesi degildir.":
+  "Aday listesi veya uyumlu veri formati bekleniyor");
+
+ $("vl-history").replaceChildren();
+ for(const row of [...(v.history||[])].reverse()){
+  const d=row.data||{};
+  vlRow($("vl-history"),[
+   new Date(row.received_at*1000).toLocaleTimeString("tr-TR"),
+   row.source==="model"?"HAM MODEL":
+   row.source==="decision"?"POLITIKA KOMUTU":
+   row.source==="ack"?"ACK":row.source==="reports"?"RAPOR":"OLAY",
+   d.raw_action??d.decision??d.event??d.status,
+   d.selected_target?.target_id??d.target_id
+  ]);
+ }
+
+ vlMap(v);
+}
+
+let busy=false;
+
+async function update(){
+ if(busy)return;
+ busy=true;
+
+ try{
+  const r=await fetch("/api/live",{
+   cache:"no-store",
+   signal:AbortSignal.timeout(3000)
+  });
+
+  if(!r.ok)throw Error("HTTP");
+
+  const s=await r.json();
+
+  if(!s.time||Date.now()/1000-s.time>3){
+   throw Error("Eski telemetri");
+  }
+
+  $("connection").textContent="Canli baglanti";
+  $("connection").className="ok";
+     $("diagnosis").textContent=s.diagnosis;
+   updateVLA(s.vla_live);
+
+  const values=s.values||{};
+  $("speeds").replaceChildren();
+
+  for(const [key,name] of Object.entries(speedNames)){
+   const v=values[key]||{};
+   const fresh=key==="gate"?
+    v.age_s<=4:v.fresh===true;
+
+   card($("speeds"),name,[
+    [fresh?fmt(v.linear)+" m/s":"— m/s","speed"],
+    [fresh?fmt(v.angular)+" rad/s":"— rad/s"],
+    [fresh?"Guncel":"Veri yok / eski",
+     fresh?"ok":"warn"],
+    ["Yas: "+fmt(v.age_s,2)+" s","muted"],
+    [key==="gate"?
+     "Log orneklemesi": "ROS 2 topic","muted"]
+   ]);
+  }
+
+  $("graph").replaceChildren();
+
+  for(const [topic,v] of Object.entries(s.connections||{})){
+   const tr=document.createElement("tr");
+
+   for(const text of [
+    topic,v.publishers.length,v.subscribers.length,
+    v.status,v.issues.join(", ")||"—"
+   ]){
+    tr.append(el("td",String(text)));
+   }
+
+   tr.children[3].className=
+    v.status==="PASS"?"ok":
+    v.status==="FAIL"?"fail":"warn";
+
+   $("graph").append(tr);
+  }
+
+  $("sensors").replaceChildren();
+
+  for(const [key,name] of Object.entries(sensorNames)){
+   const v=values[key]||{};
+   const stampOK=Number.isFinite(v.stamp_age_s)
+    &&v.stamp_age_s>=-0.1
+    &&v.stamp_age_s<=2;
+
+   const good=v.fresh&&stampOK;
+
+   card($("sensors"),name,[
+    [good?"Guncel":"Kontrol gerekli",good?"ok":"warn"],
+    ["Alim yasi: "+fmt(v.age_s,2)+" s"],
+    ["Simulasyon damgasi yasi: "+
+     fmt(v.stamp_age_s,2)+" s","muted"],
+    [v.decode_error||"","warn"]
+   ]);
+  }
+
+  $("transforms").replaceChildren();
+
+  for(const [name,v] of Object.entries(s.tf||{})){
+   const good=v.valid&&(
+    v.static_or_zero_stamp||
+    (Number.isFinite(v.age_s)&&
+     v.age_s>=-(v.future_tolerance_s??0.1)&&v.age_s<=2)
+   );
+
+   card($("transforms"),name,[
+    [good?"Gecerli":"Kontrol gerekli",good?"ok":"warn"],
+    [v.static_or_zero_stamp?
+     "Statik / sifir damga":
+     "Yas: "+fmt(v.age_s,2)+" s"],
+    [v.error||"","muted"]
+   ]);
+  }
+
+  for(const key of Object.keys(cameraNames)){
+   const available=s.camera_available?.[key];
+   const image=$("img_"+key);
+
+   if(available){
+    image.src="/api/camera/"+key+"?t="+Date.now();
+   }else{
+    image.removeAttribute("src");
+   }
+
+   $("cam_"+key).textContent=
+    available?"Canli goruntu":"Goruntu yok / eski";
+
+   $("cam_"+key).className=available?"ok":"warn";
+  }
+
+  const statuses={
+   0:"UNKNOWN",1:"ACCEPTED",2:"EXECUTING",
+   3:"CANCELING",4:"SUCCEEDED",
+   5:"CANCELED",6:"ABORTED"
+  };
+
+  const goals=Object.entries(s.goals||{}).map(
+   ([name,row])=>name+": "+
+   (row.statuses.map(x=>statuses[x]||x).join(", ")
+    ||"Aktif hedef listesi bos")+
+   " | son mesaj "+fmt(row.age_s,1)+" s once"
+  );
+
+  $("goals").textContent=
+   goals.join("\n")||"Gorev mesaji bekleniyor";
+
+  $("logs").textContent=
+   Object.entries(s.logs||{}).map(
+    ([name,row])=>name+": "+row.message+
+    " ["+fmt(row.age_s,1)+" s once]"
+   ).join("\n\n")||"Mesaj bekleniyor";
+
+  $("vla").textContent=
+   JSON.stringify(s.vla_result,null,2);
+
+  $("victims").textContent=
+   JSON.stringify(s.victim_result,null,2);
+
+  $("mission").textContent=
+   JSON.stringify(s.mission_result,null,2);
+
+ }catch(e){
+   updateVLA(null);
+  $("connection").textContent="Canli baglanti kesildi";
+  $("connection").className="fail";
+  $("diagnosis").textContent=
+   "Guncel telemetri alinamiyor. Onceki veriler gecersiz.";
+
+  for(const id of ["speeds","graph","sensors","transforms"]){
+   $(id).replaceChildren();
+  }
+
+  for(const key of Object.keys(cameraNames)){
+   $("img_"+key).removeAttribute("src");
+   $("cam_"+key).textContent="Baglanti yok";
+  }
+
+  for(const id of ["goals","logs","vla","victims","mission"]){
+   $(id).textContent="Guncel veri yok";
+  }
+
+ }finally{
+  busy=false;
+ }
+}
+
+update();
+setInterval(update,500);
+</script>
+</body>
+</html>

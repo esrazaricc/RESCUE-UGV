@@ -1,0 +1,23 @@
+{
+ "schema": "rescue_vla_mission_status_v1",
+ "state": "STOPPED",
+ "active_target": null,
+ "active_r18_task": null,
+ "aerial": {
+  "state": "HOLDING",
+  "progress": 1.0
+ },
+ "reported": [
+  "V001",
+  "V002",
+  "V003"
+ ],
+ "verified": [
+  "V001",
+  "V002",
+  "V003"
+ ],
+ "session_id": "vla",
+ "stamp_ns": 687000000000,
+ "motion_authorized": false
+}

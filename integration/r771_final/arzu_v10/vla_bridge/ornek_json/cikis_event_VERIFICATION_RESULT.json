@@ -1,0 +1,274 @@
+[
+ {
+  "target_id": "V001",
+  "decision_id": "test-006",
+  "status": "NOT_OBSERVED_BY_GROUND",
+  "verification": {
+   "schema": "rescue_arrival_verification_v9",
+   "target_id": "V001",
+   "stamp_ns": 328600000000,
+   "motion_authorized": false,
+   "victim_id": "V001",
+   "status": "NOT_OBSERVED_BY_GROUND",
+   "checks": {
+    "CURRENT_GROUND_CONFIRMATION": false,
+    "RGB_THERMAL_DEPTH": false,
+    "FRESH_GROUND_POSITION": false,
+    "SAME_VICTIM": false,
+    "UNAMBIGUOUS": true
+   },
+   "reasons": [
+    "CURRENT_GROUND_CONFIRMATION",
+    "RGB_THERMAL_DEPTH",
+    "FRESH_GROUND_POSITION",
+    "SAME_VICTIM"
+   ],
+   "same_victim": null,
+   "other_ground_victims": [],
+   "historical_confirmation_only": false,
+   "window": {
+    "window_s": 2.0,
+    "ground_independent_observations": 0,
+    "ground_rgb_thermal_observations": 0,
+    "sensors": [],
+    "required": 2
+   },
+   "target_xy_map": [
+    -13.511,
+    -3.8
+   ],
+   "ground_xy_map": null,
+   "ground_track_ids": [
+    "T0002"
+   ],
+   "secondary_tracks": {},
+   "multi_person_evidence": null,
+   "range_to_center_m": 1.938
+  },
+  "visit_verified": false,
+  "visit_contradicted_by": null,
+  "note": "yeni bagimsiz kara gozlemi yok (duragan tekrar kareler bagimsiz sayilmaz); ziyaret dogrulamasi korunur",
+  "ground_observation": {
+   "frames": 48,
+   "frames_target_seen": 0,
+   "rgb_seen": false,
+   "thermal_seen": false,
+   "depth_seen": false,
+   "max_rgb_thermal_obs": 0,
+   "max_independent_obs": 0,
+   "max_detection_confidence": 0,
+   "visible_body_ratio_max": 0,
+   "last_map_xy": null,
+   "last_sigma_h_m": null
+  },
+  "n_results": 12,
+  "event": "VERIFICATION_RESULT",
+  "stamp_ns": 329200000000,
+  "session_id": "vla",
+  "motion_authorized": false
+ },
+ {
+  "target_id": "V001",
+  "decision_id": "test-008",
+  "status": "NOT_OBSERVED_BY_GROUND",
+  "verification": {
+   "schema": "rescue_arrival_verification_v9",
+   "target_id": "V001",
+   "stamp_ns": 369184000000,
+   "motion_authorized": false,
+   "victim_id": "V001",
+   "status": "NOT_OBSERVED_BY_GROUND",
+   "checks": {
+    "CURRENT_GROUND_CONFIRMATION": false,
+    "RGB_THERMAL_DEPTH": false,
+    "FRESH_GROUND_POSITION": false,
+    "SAME_VICTIM": false,
+    "UNAMBIGUOUS": true
+   },
+   "reasons": [
+    "CURRENT_GROUND_CONFIRMATION",
+    "RGB_THERMAL_DEPTH",
+    "FRESH_GROUND_POSITION",
+    "SAME_VICTIM"
+   ],
+   "same_victim": null,
+   "other_ground_victims": [],
+   "historical_confirmation_only": true,
+   "window": {
+    "window_s": 2.0,
+    "ground_independent_observations": 0,
+    "ground_rgb_thermal_observations": 0,
+    "sensors": [],
+    "required": 2
+   },
+   "target_xy_map": [
+    -13.511,
+    -3.8
+   ],
+   "ground_xy_map": null,
+   "ground_track_ids": [
+    "T0002"
+   ],
+   "secondary_tracks": {},
+   "multi_person_evidence": null,
+   "range_to_center_m": 2.044
+  },
+  "visit_verified": true,
+  "visit_contradicted_by": null,
+  "note": "yeni bagimsiz kara gozlemi yok (duragan tekrar kareler bagimsiz sayilmaz); ziyaret dogrulamasi korunur",
+  "ground_observation": {
+   "frames": 53,
+   "frames_target_seen": 0,
+   "rgb_seen": false,
+   "thermal_seen": false,
+   "depth_seen": false,
+   "max_rgb_thermal_obs": 0,
+   "max_independent_obs": 0,
+   "max_detection_confidence": 0,
+   "visible_body_ratio_max": 0,
+   "last_map_xy": null,
+   "last_sigma_h_m": null
+  },
+  "n_results": 12,
+  "event": "VERIFICATION_RESULT",
+  "stamp_ns": 369849000000,
+  "session_id": "vla",
+  "motion_authorized": false
+ },
+ {
+  "target_id": "V002",
+  "decision_id": "test-014",
+  "status": "NOT_OBSERVED_BY_GROUND",
+  "verification": {
+   "schema": "rescue_arrival_verification_v9",
+   "target_id": "V002",
+   "stamp_ns": 536678000000,
+   "motion_authorized": false,
+   "victim_id": "V002",
+   "status": "NOT_OBSERVED_BY_GROUND",
+   "checks": {
+    "CURRENT_GROUND_CONFIRMATION": false,
+    "RGB_THERMAL_DEPTH": false,
+    "FRESH_GROUND_POSITION": false,
+    "SAME_VICTIM": false,
+    "UNAMBIGUOUS": true
+   },
+   "reasons": [
+    "CURRENT_GROUND_CONFIRMATION",
+    "RGB_THERMAL_DEPTH",
+    "FRESH_GROUND_POSITION",
+    "SAME_VICTIM"
+   ],
+   "same_victim": null,
+   "other_ground_victims": [],
+   "historical_confirmation_only": true,
+   "window": {
+    "window_s": 2.0,
+    "ground_independent_observations": 0,
+    "ground_rgb_thermal_observations": 0,
+    "sensors": [],
+    "required": 2
+   },
+   "target_xy_map": [
+    13.753,
+    -7.544
+   ],
+   "ground_xy_map": null,
+   "ground_track_ids": [
+    "T0003"
+   ],
+   "secondary_tracks": {},
+   "multi_person_evidence": null,
+   "range_to_center_m": 2.05
+  },
+  "visit_verified": true,
+  "visit_contradicted_by": null,
+  "note": "yeni bagimsiz kara gozlemi yok (duragan tekrar kareler bagimsiz sayilmaz); ziyaret dogrulamasi korunur",
+  "ground_observation": {
+   "frames": 56,
+   "frames_target_seen": 0,
+   "rgb_seen": false,
+   "thermal_seen": false,
+   "depth_seen": false,
+   "max_rgb_thermal_obs": 0,
+   "max_independent_obs": 0,
+   "max_detection_confidence": 0,
+   "visible_body_ratio_max": 0,
+   "last_map_xy": null,
+   "last_sigma_h_m": null
+  },
+  "n_results": 12,
+  "event": "VERIFICATION_RESULT",
+  "stamp_ns": 537416000000,
+  "session_id": "vla",
+  "motion_authorized": false
+ },
+ {
+  "target_id": "V003",
+  "decision_id": "test-017",
+  "status": "NOT_OBSERVED_BY_GROUND",
+  "verification": {
+   "schema": "rescue_arrival_verification_v9",
+   "target_id": "V003",
+   "stamp_ns": 684969000000,
+   "motion_authorized": false,
+   "victim_id": "V003",
+   "status": "NOT_OBSERVED_BY_GROUND",
+   "checks": {
+    "CURRENT_GROUND_CONFIRMATION": false,
+    "RGB_THERMAL_DEPTH": false,
+    "FRESH_GROUND_POSITION": false,
+    "SAME_VICTIM": false,
+    "UNAMBIGUOUS": true
+   },
+   "reasons": [
+    "CURRENT_GROUND_CONFIRMATION",
+    "RGB_THERMAL_DEPTH",
+    "FRESH_GROUND_POSITION",
+    "SAME_VICTIM"
+   ],
+   "same_victim": null,
+   "other_ground_victims": [],
+   "historical_confirmation_only": true,
+   "window": {
+    "window_s": 2.0,
+    "ground_independent_observations": 0,
+    "ground_rgb_thermal_observations": 0,
+    "sensors": [],
+    "required": 2
+   },
+   "target_xy_map": [
+    -11.075,
+    -6.215
+   ],
+   "ground_xy_map": null,
+   "ground_track_ids": [
+    "T0001"
+   ],
+   "secondary_tracks": {},
+   "multi_person_evidence": null,
+   "range_to_center_m": 2.006
+  },
+  "visit_verified": true,
+  "visit_contradicted_by": null,
+  "note": "yeni bagimsiz kara gozlemi yok (duragan tekrar kareler bagimsiz sayilmaz); ziyaret dogrulamasi korunur",
+  "ground_observation": {
+   "frames": 49,
+   "frames_target_seen": 0,
+   "rgb_seen": false,
+   "thermal_seen": false,
+   "depth_seen": false,
+   "max_rgb_thermal_obs": 0,
+   "max_independent_obs": 0,
+   "max_detection_confidence": 0,
+   "visible_body_ratio_max": 0,
+   "last_map_xy": null,
+   "last_sigma_h_m": null
+  },
+  "n_results": 12,
+  "event": "VERIFICATION_RESULT",
+  "stamp_ns": 685600000000,
+  "session_id": "vla",
+  "motion_authorized": false
+ }
+]
