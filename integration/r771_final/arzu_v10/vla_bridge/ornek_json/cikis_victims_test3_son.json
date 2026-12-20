@@ -1,0 +1,309 @@
+{
+ "schema": "rescue_vla_target_candidates_v1",
+ "scenario": "canli",
+ "stamp_ns": 685920000000,
+ "frame_id": "map",
+ "motion_authorized": false,
+ "world_map": {
+  "validation_status": "VALIDATED",
+  "runtime_consistency": null,
+  "common_offset": null
+ },
+ "target_count": 3,
+ "eligible_target_ids": [],
+ "targets": [
+  {
+   "target_id": "V001",
+   "map_xy": [
+    -13.511,
+    -3.812
+   ],
+   "world_xy": [
+    -13.511,
+    -3.812
+   ],
+   "frame_id": "map",
+   "center_reference": "geometric_body_center",
+   "position_sigma_m": 0.96,
+   "position_source": "current",
+   "aerial": {
+    "status": "AERIAL_CONFIRMED",
+    "map_xy": [
+     -13.511,
+     -3.8
+    ],
+    "sigma_h_m": 0.603,
+    "observations": 2,
+    "detection_confidence_max": 0.92
+   },
+   "ground": {
+    "track_ids": [
+     "T0002"
+    ],
+    "current_confirmation": false,
+    "historical_confirmation": true,
+    "xy_map": [
+     -13.76,
+     -3.895
+    ],
+    "aerial_ground_distance_m": 0.267,
+    "sensors_in_window": [
+     "depth",
+     "rgb",
+     "thermal"
+    ]
+   },
+   "thermal": {
+    "median_c": 35.25,
+    "max_c": 35.25,
+    "source": "ground"
+   },
+   "detection_confidence": 0.84,
+   "confidence_score": 0.839,
+   "tracking_status": "REPORTED",
+   "verification": {
+    "status": "SAME_VICTIM_VERIFIED",
+    "reasons": [],
+    "reobserve_hint": null,
+    "multi_person_evidence": null
+   },
+   "r18_task": {
+    "task_id": "auto-V001-001",
+    "target_id": "V001",
+    "target_xy_map": [
+     -13.511,
+     -3.8
+    ],
+    "target_uncertainty": 0.61,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "auto"
+   },
+   "reported": true,
+   "eligible_for_visit": false,
+   "eligibility_reasons": [
+    "ALREADY_VERIFIED_AND_REPORTED"
+   ],
+   "suggested_action": "REPORT_VERIFIED",
+   "images": {
+    "thermal": "V001/ground_thermal.png",
+    "ground_thermal": "V001/ground_thermal.png",
+    "rgb": "V001/ground_rgb.png",
+    "ground_rgb": "V001/ground_rgb.png",
+    "depth": "V001/ground_depth.png",
+    "ground_depth": "V001/ground_depth.png",
+    "aerial_thermal": "V001/aerial_thermal.png",
+    "aerial_rgb": "V001/aerial_rgb.png",
+    "aerial_depth": "V001/aerial_depth.png"
+   },
+   "mission": {
+    "approach_attempts": 2,
+    "last_r18": "ARRIVED",
+    "verified": true,
+    "reported": true,
+    "last_verification": "NOT_OBSERVED_BY_GROUND",
+    "visit_since_ns": 329200000000,
+    "visit_verified": true,
+    "visit_contradicted_by": null
+   }
+  },
+  {
+   "target_id": "V002",
+   "map_xy": [
+    13.84,
+    -7.605
+   ],
+   "world_xy": [
+    13.84,
+    -7.605
+   ],
+   "frame_id": "map",
+   "center_reference": "geometric_body_center",
+   "position_sigma_m": 1.858,
+   "position_source": "current",
+   "aerial": {
+    "status": "AERIAL_CONFIRMED",
+    "map_xy": [
+     13.753,
+     -7.544
+    ],
+    "sigma_h_m": 0.611,
+    "observations": 2,
+    "detection_confidence_max": 0.911
+   },
+   "ground": {
+    "track_ids": [
+     "T0003"
+    ],
+    "current_confirmation": false,
+    "historical_confirmation": true,
+    "xy_map": [
+     13.781,
+     -7.824
+    ],
+    "aerial_ground_distance_m": 0.281,
+    "sensors_in_window": [
+     "depth",
+     "rgb",
+     "thermal"
+    ]
+   },
+   "thermal": {
+    "median_c": 35.25,
+    "max_c": 35.25,
+    "source": "ground"
+   },
+   "detection_confidence": 0.796,
+   "confidence_score": 0.462,
+   "tracking_status": "REPORTED",
+   "verification": {
+    "status": "SAME_VICTIM_VERIFIED",
+    "reasons": [],
+    "reobserve_hint": null,
+    "multi_person_evidence": null
+   },
+   "r18_task": {
+    "task_id": "auto-V002-018",
+    "target_id": "V002",
+    "target_xy_map": [
+     13.753,
+     -7.544
+    ],
+    "target_uncertainty": 0.62,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "auto"
+   },
+   "reported": true,
+   "eligible_for_visit": false,
+   "eligibility_reasons": [
+    "ALREADY_VERIFIED_AND_REPORTED"
+   ],
+   "suggested_action": "REPORT_VERIFIED",
+   "images": {
+    "thermal": "V002/ground_thermal.png",
+    "ground_thermal": "V002/ground_thermal.png",
+    "rgb": "V002/ground_rgb.png",
+    "ground_rgb": "V002/ground_rgb.png",
+    "depth": "V002/ground_depth.png",
+    "ground_depth": "V002/ground_depth.png",
+    "aerial_thermal": "V002/aerial_thermal.png",
+    "aerial_rgb": "V002/aerial_rgb.png",
+    "aerial_depth": "V002/aerial_depth.png"
+   },
+   "mission": {
+    "approach_attempts": 2,
+    "last_r18": "ARRIVED",
+    "verified": true,
+    "reported": true,
+    "last_verification": "NOT_OBSERVED_BY_GROUND",
+    "visit_since_ns": 373715000000,
+    "visit_verified": true,
+    "visit_contradicted_by": null
+   }
+  },
+  {
+   "target_id": "V003",
+   "map_xy": [
+    -11.114,
+    -6.257
+   ],
+   "world_xy": [
+    -11.114,
+    -6.257
+   ],
+   "frame_id": "map",
+   "center_reference": "geometric_body_center",
+   "position_sigma_m": 0.963,
+   "position_source": "current",
+   "aerial": {
+    "status": "AERIAL_CONFIRMED",
+    "map_xy": [
+     -11.075,
+     -6.215
+    ],
+    "sigma_h_m": 0.585,
+    "observations": 2,
+    "detection_confidence_max": 0.8556
+   },
+   "ground": {
+    "track_ids": [
+     "T0001"
+    ],
+    "current_confirmation": false,
+    "historical_confirmation": true,
+    "xy_map": [
+     -11.117,
+     -6.259
+    ],
+    "aerial_ground_distance_m": 0.061,
+    "sensors_in_window": [
+     "depth",
+     "rgb",
+     "thermal"
+    ]
+   },
+   "thermal": {
+    "median_c": 35.25,
+    "max_c": 35.25,
+    "source": "ground"
+   },
+   "detection_confidence": 0.948,
+   "confidence_score": 0.787,
+   "tracking_status": "REPORTED",
+   "verification": {
+    "status": "SAME_VICTIM_VERIFIED",
+    "reasons": [],
+    "reobserve_hint": null,
+    "multi_person_evidence": null
+   },
+   "r18_task": {
+    "task_id": "auto-V003-002",
+    "target_id": "V003",
+    "target_xy_map": [
+     -11.075,
+     -6.215
+    ],
+    "target_uncertainty": 0.59,
+    "observation_range": 2.175,
+    "deadline": null,
+    "map_stamp": null,
+    "session_id": "auto"
+   },
+   "reported": true,
+   "eligible_for_visit": false,
+   "eligibility_reasons": [
+    "ALREADY_VERIFIED_AND_REPORTED"
+   ],
+   "suggested_action": "REPORT_VERIFIED",
+   "images": {
+    "thermal": "V003/ground_thermal.png",
+    "ground_thermal": "V003/ground_thermal.png",
+    "rgb": "V003/ground_rgb.png",
+    "ground_rgb": "V003/ground_rgb.png",
+    "depth": "V003/ground_depth.png",
+    "ground_depth": "V003/ground_depth.png",
+    "aerial_thermal": "V003/aerial_thermal.png",
+    "aerial_rgb": "V003/aerial_rgb.png",
+    "aerial_depth": "V003/aerial_depth.png"
+   },
+   "mission": {
+    "approach_attempts": 1,
+    "last_r18": "ARRIVED",
+    "verified": true,
+    "reported": true,
+    "last_verification": "NOT_OBSERVED_BY_GROUND",
+    "visit_since_ns": 537448000000,
+    "visit_verified": true,
+    "visit_contradicted_by": null
+   }
+  }
+ ],
+ "note": "Karar ve hareket izni VLA gorev yoneticisi + Supervisor'dadir. Hava konumu navigasyon hedefidir; dogrulama yalniz kara robotunun guncel RGB+termal+derinlik kanitiyla yapilir.",
+ "mission_state": "STOPPED",
+ "active_target": null,
+ "session_id": "vla",
+ "source": "perception_runtime V10 (V9.2 algilama, degistirilmedi)"
+}

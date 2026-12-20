@@ -1,0 +1,13 @@
+{
+ "schema": "rescue_vla_decision_v1",
+ "decision_id": "test-ornek-001",
+ "decision": "EXPLORE",
+ "target_id": null,
+ "params": {
+  "lanes": "-16,-6,16,-6;16,-3,-16,-3",
+  "alt": 15,
+  "speed": 1.0
+ },
+ "source": "TEST_COMMAND_NOT_VLA",
+ "note": "TEST KOMUTU - gercek VLA karari degildir"
+}

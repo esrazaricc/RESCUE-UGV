@@ -1,0 +1,11 @@
+newmtl material0
+Kd 0.8 0.8 0.8
+map_Kd stone_texture_0.jpg
+
+newmtl material1
+Kd 0.8 0.8 0.8
+map_Kd stone_texture_1.jpg
+
+newmtl material2
+Kd 0.8 0.8 0.8
+map_Kd stone_texture_2.jpg

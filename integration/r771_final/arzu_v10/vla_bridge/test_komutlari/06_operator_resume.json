@@ -1,0 +1,5 @@
+{
+ "cmd": "RESUME",
+ "reason": "TEST: operator onayi",
+ "source": "TEST_COMMAND_NOT_VLA"
+}

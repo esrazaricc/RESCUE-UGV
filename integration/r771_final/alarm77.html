@@ -1,0 +1,81 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEVDE • Konum alarmı</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08131f;color:#ebf5fc;font:15px/1.5 system-ui}main{max-width:1180px;padding:28px;margin:auto}header,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #294052;padding-bottom:18px}small,.dim{color:#a7bfd1}h1{margin:5px 0;font-size:clamp(22px,4vw,34px);letter-spacing:-.6px}h2{font-size:18px;margin:0 0 10px}button{font:inherit;color:inherit;cursor:pointer;border:1px solid #34536a;border-radius:9px;background:#173043;padding:9px 14px}button:hover,button:focus,.active{border-color:#66dfcf;background:#173d49}#sound{background:#77e5d1;color:#06222a;font-weight:bold}.bar{background:#112a3a;border-left:4px solid #fec05b;padding:18px;margin:20px 0}#notice{font-size:20px}.layout{display:grid;grid-template-columns:1fr 1.05fr;gap:18px}section{border:1px solid #273f51;background:#0e1e2d;padding:18px;border-radius:12px;min-width:0}.tag{font:600 12px monospace;color:#6be1cd;letter-spacing:1px}svg{width:100%;display:block}#list button{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;margin-top:6px;width:100%;text-align:left;font-size:14px}#list span:last-child{text-align:right;font-variant-numeric:tabular-nums}#list small{display:block}#photo{width:100%;max-width:320px;border-radius:8px}#info{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:16px}#info div{flex:1;min-width:210px}details{margin-top:20px}summary{cursor:pointer}#log{max-height:240px;overflow:auto}p{margin:8px 0}#notice{font-variant-numeric:tabular-nums}#live{color:#ffd38a}footer{margin-top:16px;color:#a7bfd1} @media(max-width:800px){main{padding:14px}.layout{grid-template-columns:1fr}#notice{font-size:16px}}
+</style>
+<main><header><div><div class="tag">SEVDE　/　R77　·　GAZEBO</div><h1>Konum alarmı</h1><div id="live">Veri bekleniyor</div></div><div class="row"><button id="sound">Sesi etkinleştir</button><button id="play" hidden>Kaydı oynat</button><button id="test">Alarmı dene</button></div></header>
+<div class="bar" role="status"><b id="notice">Kamera taraması bekleniyor</b><span id="count"></span></div>
+<div class="layout"><section><h2>Konumlar <small> · map / metre</small></h2><svg id="plot" viewBox="0 0 400 400"></svg><small>Yerel koordinatlar. Sağa doğru +X, yukarı doğru +Y. Bir hedefi seçerek son yer görüntüsünü inceleyebilirsin.</small></section>
+<section><h2 id="title">Hedefler</h2><div id="list"></div><p class="dim" id="phase"></p></section></div>
+<section id="info"><img id="photo" hidden alt="Kaydedilen son yer görüntüsü"><div><h2 id="selected">Hedef seçilmedi</h2><p id="why"></p><button id="copy" hidden>Konumu kopyala</button></div></section>
+<details><summary>Alarm geçmişi</summary><div id="log"></div></details>
+<footer>Simülasyon verisi · Harita koordinatları GPS değildir. Sensör eşleşmesi, kesin insan doğrulaması anlamına gelmez. Her aday için tek kayıt oluşturulur. Aynı anda gelen alarmlar tek ses dizisinde gruplanır.</footer></main>
+<script>
+const archive=/*DATA*/null, $=id=>document.getElementById(id);
+const title={CANDIDATE:'Aday tespit edildi',SIM_VERIFIED:'Sensör eşleşmesi',REVIEW:'İnceleme gerekli',CARRIED:'Önceki ziyaret'};
+const color={CANDIDATE:'#ffcb70',SIM_VERIFIED:'#6be1cd',REVIEW:'#ff9279',CARRIED:'#a8c7ff'};
+let ctx,enabled=false,last=0,session='',chosen='',data,signature='';
+const coord=t=>'X '+t.xy[0].toFixed(2)+' m   Y '+t.xy[1].toFixed(2)+' m';
+async function activate(){
+ ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();enabled=true;$('sound').textContent='Sesi kapat';
+}
+function tone(kind){
+ if(!ctx||!enabled)return;
+ let notes=kind==='SIM_VERIFIED'?[523,659,784]:kind==='REVIEW'?[520,410]:[760,960];
+ notes.forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+i*.23;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.13,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.19);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.2)})
+}
+$('sound').onclick=async()=>{if(enabled){enabled=false;$('sound').textContent='Sesi etkinleştir';return}try{await activate();tone('CANDIDATE')}catch{$('sound').textContent='Ses izni gerekli'}};
+$('test').onclick=async()=>{try{await activate();tone('SIM_VERIFIED')}catch{$('test').textContent='Ses izni gerekli'}};
+function choose(id){
+ chosen=id;let t=data.targets[id],p=t.evidence;if(!t)return;
+ $('selected').textContent=t.target+'  ·  '+coord(t);
+ let msg=title[t.kind];
+ if(p){msg+=' · '+p.unique_inputs+' benzersiz yer görüntüsü';if(p.matches.length)msg+=' · Hava ve yer tahminleri arasındaki fark '+p.matches[0].error_m.toFixed(2)+' m';
+ if(p.reason==='NO_BOX')msg+=' · Yer modelinde kutu yok. Başka açıdan incele.'}
+ $('why').textContent=msg;$('copy').hidden=false;$('copy').textContent='Konumu kopyala';
+ $('photo').hidden=!t.picture;if(t.picture)$('photo').src=t.picture;
+ for(const el of $('list').children)el.classList.toggle('active',el.dataset.id===id)
+}
+$('copy').onclick=async()=>{let value=chosen+' | map | '+coord(data.targets[chosen]);try{await navigator.clipboard.writeText(value);$('copy').textContent='Kopyalandı'}catch{prompt('Konum',value)}};
+function draw(d){
+ data=d;
+ if(session!==d.session){last=0;chosen='';session=d.session;signature=''}
+ $('live').textContent=(d.mode==='LIVE'?'CANLI':d.mode==='REPLAY'?'KAYITTAN ANALİZ · R75.5':'OTURUM ARŞİVİ')+'  /  '+session;
+ const key=d.phase+'-'+d.events.length;if(signature===key)return;signature=key;
+ const fresh=d.events.slice(last),t=d.events.at(-1),all=Object.values(d.targets);
+ last=d.events.length;
+ if(fresh.length&&d.mode==='LIVE'&&fresh.some(e=>e.kind!=='CARRIED'))tone(fresh.filter(e=>e.kind!=='CARRIED').at(-1).kind);
+ if(t){$('notice').textContent=title[t.kind]+' · '+t.target+' · '+coord(t);$('notice').style.color=color[t.kind]}
+ $('count').textContent=all.length+' aday   /   '+d.confirmed_count+' eşleşme';
+ $('phase').textContent=d.mode==='REPLAY'?'Kayıtlar yeni kurallarla tekrar değerlendirildi.':d.phase;
+ let grid='';for(let i=-16;i<=16;i+=4){let x=200+i*10;grid+='<path d="M'+x+' 40v320 M40 '+x+'h320" stroke="'+(i?'#274154':'#61849b')+'"/><text x="'+x+'" y="380">'+i+'</text><text x="20" y="'+(x+4)+'">'+(-i)+'</text>'}
+ $('plot').innerHTML='<g fill="#a7bfd1" font-size="11" text-anchor="middle">'+grid+'</g>';
+ $('list').replaceChildren();$('log').replaceChildren();
+ for(const a of all.sort((a,b)=>a.target.localeCompare(b.target))){
+ let b=document.createElement('button'),l=document.createElement('span'),s=document.createElement('small'),r=document.createElement('span');
+ l.textContent=a.target;s.textContent=title[a.kind];s.style.color=color[a.kind];l.append(s);r.textContent=coord(a);b.append(l,r);b.dataset.id=a.target;b.onclick=()=>choose(a.target);$('list').append(b);
+ const dot=document.createElementNS('http://www.w3.org/2000/svg','g');dot.setAttribute('transform','translate('+(200+10*a.xy[0])+','+(200-10*a.xy[1])+')');dot.style.cursor='pointer';dot.onclick=b.onclick;
+ dot.innerHTML='<circle r="8" fill="'+color[a.kind]+'"/><text x="12" y="4" font-size="13" fill="#ebf5fc"></text>';dot.lastChild.textContent=a.target.slice(-3);$('plot').append(dot)}
+ for(const a of [...d.events].reverse()){let e=document.createElement('p');e.textContent=(a.time?a.time.slice(11,19):'#'+a.seq)+' · '+a.target+' · '+title[a.kind]+' · '+coord(a);$('log').append(e)}
+ if(t)choose(fresh.length?t.target:chosen||t.target)
+}
+async function poll(){try{let r=await fetch('/data',{cache:'no-store'});if(!r.ok)throw Error();draw(await r.json())}catch{$('live').textContent='Bağlantı yok · Son veri gösteriliyor'}finally{setTimeout(poll,900)}}
+if(archive){
+ draw(archive);
+ const play=$('play');play.hidden=false;
+ play.onclick=async()=>{
+   if(play.disabled)return;
+   play.disabled=true;
+   try{await activate()}catch{$('sound').textContent='Ses izni gerekli'}
+   const sim={...archive,events:[],targets:{},confirmed_count:0,phase:'Kayıt oynatılıyor'};
+   last=0;signature='';chosen='';
+   for(const e of archive.events){
+     sim.events.push(e);sim.targets[e.target]=e.kind==='CANDIDATE'?e:archive.targets[e.target];
+     sim.confirmed_count=Object.values(sim.targets).filter(t=>t.kind==='SIM_VERIFIED').length;
+     draw(sim);tone(e.kind);
+     await new Promise(resolve=>setTimeout(resolve,1400))
+   }
+   play.disabled=false;draw(archive);
+ }
+}else poll();
+</script></html>

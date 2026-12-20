@@ -1,0 +1,10 @@
+{
+ "target_id": "V002",
+ "status": "STOPPED",
+ "reason": "CANCEL",
+ "next_action": "OPERATOR_REVIEW",
+ "event": "NAVIGATION_FAILED",
+ "stamp_ns": 373700000000,
+ "session_id": "vla",
+ "motion_authorized": false
+}

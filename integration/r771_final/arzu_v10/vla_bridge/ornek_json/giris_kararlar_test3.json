@@ -1,0 +1,181 @@
+[
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-001",
+  "decision": "REPORT",
+  "target_id": "V999",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-002",
+  "decision": "EXPLORE",
+  "target_id": null,
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-003",
+  "decision": "EXPLORE",
+  "target_id": null,
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-004",
+  "decision": "REPORT",
+  "target_id": "V001",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-005",
+  "decision": "APPROACH",
+  "target_id": "V001",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-006",
+  "decision": "VERIFY",
+  "target_id": "V001",
+  "params": {
+   "dwell_s": 12
+  },
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-007",
+  "decision": "APPROACH",
+  "target_id": "V001",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-008",
+  "decision": "VERIFY",
+  "target_id": "V001",
+  "params": {
+   "dwell_s": 12
+  },
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-009",
+  "decision": "REPORT",
+  "target_id": "V001",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-010",
+  "decision": "APPROACH",
+  "target_id": "V002",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-011",
+  "decision": "STOP",
+  "target_id": null,
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-012",
+  "decision": "APPROACH",
+  "target_id": "V002",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-013",
+  "decision": "APPROACH",
+  "target_id": "V002",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-014",
+  "decision": "VERIFY",
+  "target_id": "V002",
+  "params": {
+   "dwell_s": 12
+  },
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-015",
+  "decision": "REPORT",
+  "target_id": "V002",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-016",
+  "decision": "APPROACH",
+  "target_id": "V003",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-017",
+  "decision": "VERIFY",
+  "target_id": "V003",
+  "params": {
+   "dwell_s": 12
+  },
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-018",
+  "decision": "REPORT",
+  "target_id": "V003",
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ },
+ {
+  "schema": "rescue_vla_decision_v1",
+  "decision_id": "test-019",
+  "decision": "STOP",
+  "target_id": null,
+  "params": {},
+  "source": "TEST_COMMAND_NOT_VLA",
+  "note": "TEST KOMUTU - gercek VLA karari degildir"
+ }
+]

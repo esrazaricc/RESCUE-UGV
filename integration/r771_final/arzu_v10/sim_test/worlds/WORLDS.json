@@ -1,0 +1,47 @@
+{
+ "W1": {
+  "source": "RESCUE-UGV origin/main ac6fbc0: worlds/rescue_disaster_world_v6.sdf",
+  "source_sha256": "a72c99a5d7aff839ab1fd53e51378a207b0cc0a8ac8169dbe7beafe9f46b310d",
+  "world_name": "rescue_disaster_world_v5",
+  "changes": [
+   "/home/esra/rescue_ugv/assets -> repo assets (same files)",
+   "atmosphere 293.15 K added (same as team world)",
+   "victim_dummy_01 visual: Thermal 308.0 K added (same as team world victims)"
+  ]
+ },
+ "W2": {
+  "source": "arzu_v4/sim/worlds/yeni_test_dunyaD_sahra_esra_B2.sdf (Sahra-Esra B2 city ruins)",
+  "source_sha256": "5b79661cf07c67e6ce6afcadebb7ece38eb9d659c3ee6137ff454933cdb281b5",
+  "world_name": "rescue_disaster_30x30_v4",
+  "changes": []
+ },
+ "D2_sevde_dunya2_v5_derived.sdf": {
+  "source": "Sevde_Navigasyon_v5_Teslim.zip -> Sevde_Navigasyon_v5/dunyalar/dunya2_v5.sdf (Sevde: birinci dunyadan bagimsiz ikinci test dunyasi)",
+  "source_sha256": "dc218b7c300949884663a10f68dffcea3e478ef78619b4423c89cefa03cc9977",
+  "changes": [
+   "../assets/ -> esra_main_ac6fbc0/sevde_delivery/assets (repo), ../models/victim/ -> esra_main_ac6fbc0/sevde_delivery/models/victim (repo); yerel mutlak yol",
+   "sensor tasiyan modeller cikarildi: rescue_ugv (robot; kayit sensor duzenegiyle yapilir), aerial_recon, kayit_kamerasi",
+   "enkaz, kazazedeler (victim_01..03, 308 K), zemin, gorev siniri ve isik degismedi"
+  ],
+  "world_name": "rescue_disaster_30x30_v4_dunya2"
+ },
+ "*_lowlight.sdf": {
+  "source": "ayni dunya dosyalari",
+  "changes": [
+   "scene ambient 0.8 (W1: varsayilan) -> 0.15, background -> 0.1",
+   "sun diffuse 0.9 -> 0.15, specular 0.2 -> 0.03",
+   "geometri, nesneler ve termal degismedi"
+  ],
+  "purpose": "Esra V4: dusuk aydinlatma"
+ },
+ "S71_sahra_v71_derived.sdf": {
+  "source": "SAHRA_RESCUE_WORLD_V71_171013.zip -> worlds/rescue_thermal_world_optimized_v1.sdf (Sahra: aktif ortak dunya)",
+  "source_sha256": "2d30bca34dec2614de1e5133c37f4b70569c0385131ac78bfda6dfd119ecdef5",
+  "changes": [
+   "../assets/ ve ../models/ goreli yollari yerel mutlak yola (v5_inputs/sahra_world_v71) cevrildi",
+   "sensor tasiyan modeller cikarildi: rescue_ugv (kayit sensor duzenegiyle yapilir), aerial_recon",
+   "enkaz, kazazedeler (victim_01..03), zemin, gorev siniri ve isik degismedi"
+  ],
+  "world_name": "rescue_disaster_30x30_v4"
+ }
+}

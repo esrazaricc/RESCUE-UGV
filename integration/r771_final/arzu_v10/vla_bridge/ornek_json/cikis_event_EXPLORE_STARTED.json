@@ -1,0 +1,10 @@
+{
+ "decision_id": "test-002",
+ "aerial_cmd": {
+  "cmd": "EXPLORE"
+ },
+ "event": "EXPLORE_STARTED",
+ "stamp_ns": 25148000000,
+ "session_id": "vla",
+ "motion_authorized": false
+}
